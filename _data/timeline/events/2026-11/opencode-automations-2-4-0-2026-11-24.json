@@ -1,0 +1,90 @@
+{
+  "id": "opencode-automations-2-4-0-2026-11-24",
+  "order": 7,
+  "title": {
+    "zh": "OpenCode 2.4.0 让代理自己建自动化，并可导入桌面浏览器登录态",
+    "en": "OpenCode 2.4.0 lets the agent create automations and import a desktop browser profile"
+  },
+  "short": {
+    "zh": "OpenCode 自动化",
+    "en": "OpenCode automations"
+  },
+  "summary": {
+    "zh": "代理可以创建按日程运行、或对 MCP 事件作出反应的自动化，进而触发提示词、shell 命令，或能调用 MCP 工具的 Code Mode 脚本。同一版还加入内置桌面浏览器：可从 Chrome、Edge、Firefox 或 Safari 导入登录态和浏览历史，保存在持久的桌面配置里。权限和误操作边界仍然要先想清楚；shell 类动作在创建时需要一次批准。",
+    "en": "The agent can create automations that run on a schedule or react to MCP events, then fire a prompt, a shell command, or a Code Mode script that can call MCP tools. The same release added a built-in desktop browser that can import sign-in state and history from Chrome, Edge, Firefox, or Safari into a persistent desktop profile. Permissions and mistaken actions still need care; shell actions require an approval when they are created."
+  },
+  "brief": {
+    "zh": "OpenCode 2.4.0 让代理创建按日程运行或响应 MCP 事件的自动化，并可以从桌面浏览器导入登录态，在已登录的页面上继续操作。",
+    "en": "OpenCode 2.4.0 lets the agent create automations on a schedule or from MCP events, and can import a desktop browser profile so it can keep working in signed-in pages."
+  },
+  "why": {
+    "zh": "把“代理做完一件事”变成“代理可以在你不盯着的时候接着做”。",
+    "en": "Moves the agent from finishing one task to continuing work when you are not watching."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2124886266835505473",
+      "label": {
+        "zh": "OpenCode 官方介绍",
+        "en": "OpenCode announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://opencode.ai/changelog/v2.4.0",
+      "label": {
+        "zh": "2.4.0 更新说明",
+        "en": "2.4.0 changelog"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2127112496519528559",
+      "label": {
+        "zh": "Desktop 的 Automations 视图",
+        "en": "Automations view on Desktop"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://opencode.ai/changelog",
+      "label": {
+        "zh": "OpenCode 更新说明",
+        "en": "OpenCode changelog"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Desktop 的 Automations 视图",
+        "en": "Automations view on Desktop"
+      },
+      "note": {
+        "zh": "2026-11-30 日报：v2.4.3 把 Automations 视图做到所有 Desktop 构建的侧边栏、标题栏和 Home，用来查看、暂停、恢复或删除定时和事件驱动的自动化。自动化能力本身是 2.4.0 已加入的，这次铺开的是桌面端管理界面。",
+        "en": "2026-11-30 digest: v2.4.3 puts an Automations view in the sidebar, title bar, and Home of all Desktop builds, so you can inspect, pause, resume, or delete scheduled and event-driven automations. The automation capability itself shipped in 2.4.0; this release is the desktop management UI."
+      }
+    }
+  ]
+}

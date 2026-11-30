@@ -1,0 +1,71 @@
+{
+  "id": "claude-plugins-2026-11-24",
+  "order": 4,
+  "title": {
+    "zh": "Claude 把连接器和技能收进统一的插件入口",
+    "en": "Claude folds connectors and skills into a single plugins entry"
+  },
+  "short": {
+    "zh": "Claude 插件入口",
+    "en": "Claude plugins"
+  },
+  "summary": {
+    "zh": "官方帮助中心写明 Team 计划从 2026 年 11 月 30 日开始滚动，Enterprise 在随后数周跟进。用户可在插件目录浏览，官方宣称超过 10,000 项，目录规模是可浏览数量，并不等于每一项都在所有计划里同样可用。",
+    "en": "The help center says Team starts rolling out on 30 November 2026, with Enterprise in the following weeks. The plugins directory is officially described as more than 10,000 items; that is a browseable catalog size, not a guarantee that every item is equally available on every plan."
+  },
+  "brief": {
+    "zh": "连接器与技能被收进插件，入口已在 Free、Pro、Max 和 Ultra 上线；Team 从 2026 年 11 月 30 日开始滚动，Enterprise 在随后数周跟进。",
+    "en": "Connectors and skills now live under plugins. The entry is live on Free, Pro, Max, and Ultra; Team starts rolling out on 30 November 2026, with Enterprise in the following weeks."
+  },
+  "why": {
+    "zh": "把原来分散的扩展方式收成一个入口，并先放到个人档套餐。",
+    "en": "Folds previously separate extension surfaces into one entry, starting with individual plans."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2124970294523945328",
+      "label": {
+        "zh": "Claude 官方宣布",
+        "en": "Claude announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://claude.ai/plugins",
+      "label": {
+        "zh": "插件目录",
+        "en": "Plugins directory"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page",
+      "label": {
+        "zh": "帮助中心说明",
+        "en": "Help center"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

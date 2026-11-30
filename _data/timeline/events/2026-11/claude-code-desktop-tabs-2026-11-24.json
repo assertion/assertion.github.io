@@ -1,0 +1,55 @@
+{
+  "id": "claude-code-desktop-tabs-2026-11-24",
+  "order": 5,
+  "title": {
+    "zh": "Claude Code 桌面版重做侧栏：文件、改动和终端改成标签页",
+    "en": "Claude Code on desktop rebuilds the side panel into tabs"
+  },
+  "short": {
+    "zh": "桌面侧栏标签页",
+    "en": "Desktop sidebar tabs"
+  },
+  "summary": {
+    "zh": "目前范围仍是 Mac 先发，还不能把它读成所有桌面平台已经同步到位。",
+    "en": "This is a Mac-first rollout and should not be read as already shipping on every desktop platform."
+  },
+  "brief": {
+    "zh": "Claude Code 桌面版把 Files、Changes、Terminal 等改成会话旁的标签页，可并排或弹出为独立窗口；先在 Mac 上滚动发布，Windows 和 Linux 稍后跟进。",
+    "en": "Claude Code on desktop opens Files, Changes, the terminal, and other tools as tabs beside the session, side by side or popped out. Mac rolls out first; Windows and Linux follow."
+  },
+  "why": {
+    "zh": "侧栏改的是看代理正在改什么的工作流，而不只是视觉装修。",
+    "en": "The sidebar change is about watching what the agent is editing, not only a visual refresh."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2124978802006851961",
+      "label": {
+        "zh": "ClaudeDevs 宣布",
+        "en": "ClaudeDevs announcement"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

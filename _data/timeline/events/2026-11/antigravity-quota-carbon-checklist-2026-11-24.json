@@ -1,0 +1,108 @@
+{
+  "id": "antigravity-quota-carbon-checklist-2026-11-24",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 重置 Gemini 额度，开放 Carbon 与进度清单",
+    "en": "Antigravity resets Gemini quotas, opens Carbon, and ships progress checklists"
+  },
+  "short": {
+    "zh": "额度重置与 Carbon",
+    "en": "Quota reset and Carbon"
+  },
+  "summary": {
+    "zh": "Varun Mohan 宣布，因为要在各档升级模型，Antigravity 上的 Gemini 额度会对所有人重置。付费 Pro 将可以使用 Carbon；Hydrogen 按此前承诺面向所有用户开放。付费 Pro 原先单独的 Argon 额度桶取消，容量并入通用 Gemini 桶。同一天 Orchestrator 可以显式指定要搭配的模型与努力程度。官方随后宣布进度清单上线，可在任务进行中跟踪每一步并展开完整分解。讨论侧的个人体验与第三方增长率不写入 brief。",
+    "en": "Varun Mohan said Gemini quota on Antigravity would reset for everyone because models were being upgraded across tiers. Paid Pro would get Carbon; Hydrogen opened to all users as previously promised. The separate Argon bucket for paid Pro was removed and merged into the shared Gemini pool. The same day, Orchestrator could explicitly choose the paired model and effort. Official accounts then shipped a progress checklist for long tasks. Personal anecdotes and third-party growth rates do not belong in the brief."
+  },
+  "brief": {
+    "zh": "因各档模型升级，Antigravity 对所有用户重置 Gemini 额度；付费 Pro 可用 Carbon，Hydrogen 面向所有用户；独立 Argon 桶并入通用额度，并上线任务进度清单。Orchestrator 也可指定搭配的模型与努力程度。",
+    "en": "Antigravity reset all Gemini quota as models upgraded. Paid Pro gets Carbon; Hydrogen for all; Argon joins shared quota; checklist shipped; Orchestrator can set model and effort."
+  },
+  "why": {
+    "zh": "这是一次把额度、模型档位和长任务体验绑在一起的产品调整，不是一次新模型评测。",
+    "en": "A product change that ties quota, model tiers, and long-task visibility together, not a new model review."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2124960419429458207",
+      "label": {
+        "zh": "重置额度",
+        "en": "Quota reset"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2124971131312734707",
+      "label": {
+        "zh": "取消独立 Argon 桶",
+        "en": "Separate Argon bucket removed"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2125032843550028030",
+      "label": {
+        "zh": "进度清单上线",
+        "en": "Progress checklists"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2125851902009311306",
+      "label": {
+        "zh": "感恩节额度重置",
+        "en": "Thanksgiving quota reset"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2126722791189660143",
+      "label": {
+        "zh": "Orchestrator 设置",
+        "en": "Orchestrator settings"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "感恩节额度重置",
+        "en": "Thanksgiving quota reset"
+      },
+      "note": {
+        "zh": "2026-11-27 日报：Varun Mohan 宣布为所有 Antigravity 用户重置感恩节的 Gemini 配额。帖文没有说明重置幅度或再次用尽的时间，需以产品里实际显示的用量为准。这是同一产品线上的另一次额度重置，不是新模型。",
+        "en": "2026-11-27 digest: Varun Mohan reset Gemini quota for all Antigravity users for Thanksgiving. The post did not state the size of the reset or when it would run out; the in-product meter is the source of truth. This is another quota reset on the same product, not a new model."
+      }
+    },
+    {
+      "label": {
+        "zh": "Orchestrator 与执行模型配对",
+        "en": "Orchestrator and executor pairing"
+      },
+      "note": {
+        "zh": "2026-11-29 日报：官方宣布可在 Settings / Models / Orchestrator Settings 里自定义 Orchestrator 如何拆分工作，并建议用顶级模型做规划与审查，用更快更便宜的模型执行。这是 11 月 24 日已宣布的 Orchestrator 模型搭配的设置入口，不是另一次发布。",
+        "en": "2026-11-29 digest: Officially, Settings / Models / Orchestrator Settings can customize how work is split, with a top-tier model for planning and review and a faster, cheaper model for execution. This is the settings entry for the Orchestrator pairing already announced on 24 November, not a second launch."
+      }
+    }
+  ]
+}

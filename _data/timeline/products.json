@@ -118,5 +118,83 @@
     "name": "Inkling 2 Mini",
     "aliases": ["Inkling 2 Mini"],
     "category": "model"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "aliases": ["Claude.ai", "Claude Ship", "Anthropic Claude"],
+    "category": "platform"
+  },
+  {
+    "id": "glm-5-4",
+    "name": "GLM-5.4",
+    "aliases": ["GLM 5.4", "GLM-5.4", "Zhipu GLM-5.4"],
+    "category": "model"
+  },
+  {
+    "id": "swe-2-1",
+    "name": "SWE-2.1",
+    "aliases": ["SWE-2.1 Lightning", "SWE-2.1 Cyber"],
+    "category": "model"
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi",
+    "aliases": ["Kimi K3.1 Pro", "Moonshot", "月之暗面"],
+    "category": "model"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "aliases": ["Private Inference", "Private Intelligence"],
+    "category": "platform"
+  },
+  {
+    "id": "vercel-workflow",
+    "name": "Vercel Workflow",
+    "aliases": ["Vercel Workflow SDK", "Workflow SDK"],
+    "category": "platform"
+  },
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "aliases": ["Workspace MCP", "Workspace CLI"],
+    "category": "platform"
+  },
+  {
+    "id": "grok-bot",
+    "name": "Grok Bot",
+    "aliases": ["GrokBot"],
+    "category": "agent"
+  },
+  {
+    "id": "popagent",
+    "name": "PopAgent",
+    "aliases": ["PopAgent 1.0"],
+    "category": "agent"
+  },
+  {
+    "id": "pi",
+    "name": "Pi",
+    "aliases": ["pidotdev", "pi.dev"],
+    "category": "agent"
+  },
+  {
+    "id": "radius",
+    "name": "Radius",
+    "aliases": ["Pi Radius", "Earendil Radius"],
+    "category": "platform"
+  },
+  {
+    "id": "rex",
+    "name": "Rex",
+    "aliases": ["Rex by Superlogical"],
+    "category": "agent"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "aliases": ["Ollama"],
+    "category": "platform"
   }
 ]

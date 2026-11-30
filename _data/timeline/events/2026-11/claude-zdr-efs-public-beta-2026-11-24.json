@@ -1,0 +1,63 @@
+{
+  "id": "claude-zdr-efs-public-beta-2026-11-24",
+  "order": 8,
+  "title": {
+    "zh": "Claude 企业零数据保留与 Frontier Safeguards 进入公开测试",
+    "en": "Claude's zero-data-retention Enterprise Frontier Safeguards enter public beta"
+  },
+  "short": {
+    "zh": "企业 ZDR 与 EFS",
+    "en": "Enterprise ZDR and EFS"
+  },
+  "summary": {
+    "zh": "官方称 EFS 已在 9 月公布，此后与 100 多家客户继续打磨，包括四分之一的 Fortune 100。公开测试不等于这些公司已经全量上线。具体能开给谁、日志如何存放，还得以官方说明和合同条款为准。",
+    "en": "Officially, EFS was announced in September and then refined with more than 100 customers, including a quarter of the Fortune 100. Public beta does not mean those companies have already fully rolled it out. Who can turn it on, and how logs are stored, still depends on official terms and contracts."
+  },
+  "brief": {
+    "zh": "面向符合条件企业的零数据保留（ZDR）与 Enterprise Frontier Safeguards 进入公开测试；官方称可在不留存企业数据的前提下查找跨请求滥用。",
+    "en": "Zero-data-retention and Enterprise Frontier Safeguards entered public beta for eligible enterprises. Officially they can find cross-request abuse without retaining enterprise data."
+  },
+  "why": {
+    "zh": "回应企业想用前沿模型、又不愿把日志留给模型厂商的矛盾；目前仍是符合条件企业的公开测试。",
+    "en": "Addresses enterprises that want frontier models without leaving logs with the vendor. It is still a public beta for eligible customers."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2124929944530587712",
+      "label": {
+        "zh": "Claude 官方宣布",
+        "en": "Claude announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "label": {
+        "zh": "介绍文章",
+        "en": "Announcement article"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

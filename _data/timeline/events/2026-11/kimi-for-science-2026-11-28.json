@@ -1,0 +1,63 @@
+{
+  "id": "kimi-for-science-2026-11-28",
+  "order": 2,
+  "title": {
+    "zh": "Kimi 启动科研支持计划：入选项目最高可获 2 万美元 API 额度",
+    "en": "Kimi opens a science program: selected projects can receive up to $20,000 in API credits"
+  },
+  "short": {
+    "zh": "Kimi for Science",
+    "en": "Kimi for Science"
+  },
+  "summary": {
+    "zh": "项目面向自然科学、工程及相关交叉学科。额度按研究项目发放，可与合作者共享。除了额度，入选项目还可获得技术支持以及新模型的较早体验。",
+    "en": "The program is aimed at the natural sciences, engineering, and related interdisciplinary work. Credit is issued per research project and can be shared with collaborators. Selected projects may also get technical support and earlier access to new models."
+  },
+  "brief": {
+    "zh": "月之暗面推出 Kimi for Science：入选团队可获免费 API 额度，最高 2 万美元（约 70 亿 token）；这是模型调用额度，不是现金资助。首期申请截止 12 月 8 日。",
+    "en": "Kimi for Science offers selected teams free API credit up to $20,000 (about 7 billion tokens). That is usage credit, not cash. The first window closes on 8 December."
+  },
+  "why": {
+    "zh": "一次有明确上限和截止日期的官方额度计划，而不是模型发版。",
+    "en": "An official credit program with a stated cap and deadline, not a model release."
+  },
+  "reported_on": "2026-11-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "kimi",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760",
+      "label": {
+        "zh": "官方宣布",
+        "en": "Official announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://www.kimi.ai/news/kimi-for-science-program",
+      "label": {
+        "zh": "计划说明",
+        "en": "Program page"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-28",
+      "lang": "zh",
+      "path": "/2026/11/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-28",
+      "lang": "en",
+      "path": "/2026/11/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

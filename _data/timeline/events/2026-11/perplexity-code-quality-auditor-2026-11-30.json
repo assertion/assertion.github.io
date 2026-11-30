@@ -1,0 +1,65 @@
+{
+  "id": "perplexity-code-quality-auditor-2026-11-30",
+  "order": 2,
+  "title": {
+    "zh": "Perplexity 推出 Code Quality Auditor：可用 Neon 复查 Claude 生成的代码",
+    "en": "Perplexity ships a Code Quality Auditor that can use Neon to review code Claude wrote"
+  },
+  "short": {
+    "zh": "Code Quality Auditor",
+    "en": "Code Quality Auditor"
+  },
+  "summary": {
+    "zh": "用一个模型去复查另一个模型写出来的代码和花费，已经从口头建议变成可以添加的 Teammate。不要把未复核的节省数字写进 brief。",
+    "en": "Reviewing another model's code and spend has moved from advice to an addable teammate. Unverified savings figures do not belong in the brief."
+  },
+  "brief": {
+    "zh": "Perplexity 增加 Code Quality Auditor Teammate，官方展示用 Neon 审计 Claude 生成的代码；节省或质量数字来自官方演示，需自行验证。",
+    "en": "Perplexity added a Code Quality Auditor teammate and showed Neon auditing code Claude wrote. Savings and quality figures are from the official demo and need a separate check."
+  },
+  "why": {
+    "zh": "把跨模型审计做成了产品里的一员，而不只是一次演示。",
+    "en": "Turns cross-model auditing into a product teammate, not only a demo."
+  },
+  "reported_on": "2026-11-30",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "perplexity",
+  "related_products": [
+    "gemini-4-neon"
+  ],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AskPerplexity/status/2127163475206218217",
+      "label": {
+        "zh": "AskPerplexity：Code Quality Auditor",
+        "en": "AskPerplexity: Code Quality Auditor"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AravSrinivas/status/2127165008266318202",
+      "label": {
+        "zh": "用 Neon 审计 Claude 生成的代码",
+        "en": "Neon auditing code Claude wrote"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-30",
+      "lang": "zh",
+      "path": "/2026/11/30/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "en",
+      "path": "/2026/11/30/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "swe-2-1-launch-2026-11-25",
+  "order": 1,
+  "title": {
+    "zh": "Cognition 发布 SWE-2.1，并推出 Lightning 与 Cyber",
+    "en": "Cognition releases SWE-2.1, plus Lightning and Cyber"
+  },
+  "short": {
+    "zh": "SWE-2.1 发布",
+    "en": "SWE-2.1 launch"
+  },
+  "summary": {
+    "zh": "官方称 SWE-2.1 与前代一样以纯强化学习在 Kimi K3 上训练。官方博客表格显示，Terminal-Bench 4.1 为 50.0（SWE-2 为 24.2），FrontierCode 2.0 为 41.3（前代 24.1），SWE Marathon v1.2 为 54.9（前代 32.5）。同一张表里，Claude Opus 5.5、Gemini 4 Neon 和 GPT-6.2 Sol 在多项编码基准上仍然更高。SWE-2.1 Lightning 与 Cerebras 合作，官方称速度约为 10 倍；SWE-2.1 Cyber 面向防御场景、护栏更宽松，供 Devin Security 使用。相对前代的跃升，并不等于已经超过 Opus、Neon 或 Sol。免费窗口按官方说法只有两周。",
+    "en": "Officially, SWE-2.1 was trained with pure reinforcement learning on Kimi K3, like its predecessor. The official blog table lists 50.0 on Terminal-Bench 4.1 (SWE-2: 24.2), 41.3 on FrontierCode 2.0 (prior: 24.1), and 54.9 on SWE Marathon v1.2 (prior: 32.5). On the same table, Claude Opus 5.5, Gemini 4 Neon, and GPT-6.2 Sol still score higher on several coding benches. SWE-2.1 Lightning, with Cerebras, is officially about 10 times faster; SWE-2.1 Cyber is a looser-guardrail defensive variant for Devin Security. Gains over SWE-2 are not a claim that it has passed Opus, Neon, or Sol. The free window is officially two weeks."
+  },
+  "brief": {
+    "zh": "Cognition 推出编码模型 SWE-2.1，已在 Devin Cloud、Desktop 和 CLI 上线；并同时发布更快的 Lightning 与面向防御场景的 Cyber。Devin Pro、Max 和 Teams 可免费使用两周。",
+    "en": "Cognition launched SWE-2.1 on Devin Cloud, Desktop, and CLI, plus faster Lightning and defense-oriented Cyber. Devin Pro, Max, and Teams can use it free for two weeks."
+  },
+  "why": {
+    "zh": "Cognition 编码模型的一次正式换代，并且直接开在 Devin 的云、桌面和 CLI 里。",
+    "en": "A formal generation change for Cognition's coding model, shipped in Devin's cloud, desktop, and CLI."
+  },
+  "reported_on": "2026-11-25",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "swe-2-1",
+  "related_products": [
+    "devin"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2125305349414523061",
+      "label": {
+        "zh": "Cognition 发布 SWE-2.1",
+        "en": "Cognition releases SWE-2.1"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://cognition.com/blog/swe-2-1",
+      "label": {
+        "zh": "官方博客",
+        "en": "Official blog"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-25",
+      "lang": "zh",
+      "path": "/2026/11/25/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-25",
+      "lang": "en",
+      "path": "/2026/11/25/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

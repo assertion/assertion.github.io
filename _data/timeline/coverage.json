@@ -6,7 +6,13 @@
     "2026-11-19",
     "2026-11-20",
     "2026-11-21",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-30"
   ],
   "counts": {
     "2026-11-17": 4,
@@ -14,11 +20,17 @@
     "2026-11-19": 4,
     "2026-11-20": 7,
     "2026-11-21": 4,
-    "2026-11-23": 2
+    "2026-11-23": 2,
+    "2026-11-24": 8,
+    "2026-11-25": 1,
+    "2026-11-26": 6,
+    "2026-11-27": 2,
+    "2026-11-28": 5,
+    "2026-11-30": 2
   },
-  "last_processed_digest": "2026-11-23",
+  "last_processed_digest": "2026-11-30",
   "note": {
-    "zh": "已核对并录入的报道日为 2026-11-17（4 片叶子）、2026-11-18（5 片叶子）、2026-11-19（4 片叶子）、2026-11-20（7 片叶子）、2026-11-21（4 片叶子）和 2026-11-23（2 片叶子）。没有补写 11 月 16 日或更早的空枝。2026-11-22 没有已发布的中文日报，故未录入、也不画空枝。叶子按上海日历的报道日生长；发生日没有独立确认时保持空白。最后处理的日报是 2026-11-23。",
-    "en": "Verified reporting days are 2026-11-17 (4 leaves), 2026-11-18 (5 leaves), 2026-11-19 (4 leaves), 2026-11-20 (7 leaves), 2026-11-21 (4 leaves), and 2026-11-23 (2 leaves). No 16 November or earlier history was backfilled. 2026-11-22 has no published Chinese digest, so it was not entered and is not drawn as an empty bough. Leaves grow on the Shanghai reporting day. happened_at stays empty until it is confirmed on its own. The last processed digest is 2026-11-23."
+    "zh": "已核对并录入的报道日为 2026-11-17（4 片叶子）、2026-11-18（5 片叶子）、2026-11-19（4 片叶子）、2026-11-20（7 片叶子）、2026-11-21（4 片叶子）、2026-11-23（2 片叶子）、2026-11-24（8 片叶子）、2026-11-25（1 片叶子）、2026-11-26（6 片叶子）、2026-11-27（2 片叶子）、2026-11-28（5 片叶子）和 2026-11-30（2 片叶子）。没有补写 11 月 16 日或更早的空枝。2026-11-22 没有已发布的中文日报，故未录入、也不画空枝。2026-11-29 已处理，但没有新叶子，只有对已有事件的原地更新，故不画这一天、也不画空枝。叶子按上海日历的报道日生长；发生日没有独立确认时保持空白。最后处理的日报是 2026-11-30。",
+    "en": "Verified reporting days are 2026-11-17 (4 leaves), 2026-11-18 (5 leaves), 2026-11-19 (4 leaves), 2026-11-20 (7 leaves), 2026-11-21 (4 leaves), 2026-11-23 (2 leaves), 2026-11-24 (8 leaves), 2026-11-25 (1 leaf), 2026-11-26 (6 leaves), 2026-11-27 (2 leaves), 2026-11-28 (5 leaves), and 2026-11-30 (2 leaves). No 16 November or earlier history was backfilled. 2026-11-22 has no published Chinese digest, so it was not entered and is not drawn as an empty bough. 2026-11-29 was processed but had no new leaf, only an in-place update, so that day is not drawn and is not an empty bough. Leaves grow on the Shanghai reporting day. happened_at stays empty until it is confirmed on its own. The last processed digest is 2026-11-30."
   }
 }

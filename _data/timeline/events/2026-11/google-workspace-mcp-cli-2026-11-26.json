@@ -1,0 +1,55 @@
+{
+  "id": "google-workspace-mcp-cli-2026-11-26",
+  "order": 6,
+  "title": {
+    "zh": "Google Workspace 推出 MCP 服务器与官方 CLI，并要求代理走 MCP",
+    "en": "Google Workspace ships MCP servers and an official CLI, and will require agents to use MCP"
+  },
+  "short": {
+    "zh": "Workspace MCP 与 CLI",
+    "en": "Workspace MCP and CLI"
+  },
+  "summary": {
+    "zh": "2026-11-26 日报报道此事，并写明这是 Google Workspace 于 11 月 24 日发布的官方更新，因此 happened_at 为 2026-11-24，reported_on 为 2026-11-26。官方提供两条由 Google 托管的路径：云端和网页代理走 MCP 服务器，本地终端、虚拟机和容器沙箱走 CLI。同时推出标准化用量分层。社区对收费和限制既有 CLI 的讨论，不改变“已普遍可用”这一官方宣布。",
+    "en": "The 2026-11-26 digest reported an official Workspace update dated 24 November, so happened_at is 2026-11-24 and reported_on is 2026-11-26. Google hosts two paths: cloud and web agents use the MCP servers; local terminals, VMs, and container sandboxes use the CLI. Standardized usage tiers shipped with it. Community debate about pricing and limits on existing CLIs does not change the official general-availability claim."
+  },
+  "brief": {
+    "zh": "Google 宣布 Workspace 的 MCP 服务器和官方 CLI 普遍可用，覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat 和 Tasks，并开始要求代理走 MCP 而不是直接调 REST。",
+    "en": "Workspace MCP servers and an official CLI are generally available for Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. Google says agents should use MCP, not REST."
+  },
+  "why": {
+    "zh": "给代理一条官方、托管的 Workspace 集成路径，并明确不再把裸 REST 当作推荐入口。",
+    "en": "Gives agents an official, hosted Workspace integration, and makes raw REST the non-preferred path."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "primary_product": "google-workspace",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "official",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "label": {
+        "zh": "Workspace 官方更新",
+        "en": "Official Workspace update"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

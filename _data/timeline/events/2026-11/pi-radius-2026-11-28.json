@@ -1,0 +1,74 @@
+{
+  "id": "pi-radius-2026-11-28",
+  "order": 4,
+  "title": {
+    "zh": "Pi 官方推荐 Radius，同时出现面向 Pi 的 Inkling 适配器",
+    "en": "Pi's official account points people to Radius, and a Pi adapter for Inkling lands"
+  },
+  "short": {
+    "zh": "Radius 与 Inkling 适配",
+    "en": "Radius and an Inkling adapter"
+  },
+  "summary": {
+    "zh": "Radius 由 Pi 的打造方 Earendil Works 推出。启用方式是在终端运行 pi auth login radius。官网标明变化很快。Ronacher 介绍 Radius 的原帖发于 11 月 27 日清晨，未写入前一日摘要；这条事件的报道日是 2026-11-28。适配器在 Hugging Face：https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview",
+    "en": "Radius comes from Earendil Works, the makers of Pi. It is enabled with pi auth login radius. The site says it is changing quickly. Armin Ronacher's introduction landed in the early morning of 27 November and missed the previous digest; this event's reporting day is 2026-11-28. The adapter is at https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview"
+  },
+  "brief": {
+    "zh": "Pi 的打造方推出仍处早期 alpha 的 Radius，用于模型网关、组织级限额和托管 MCP 等；官方账号转发并推荐。同一窗口还出现了面向 Pi 的 Inkling 2 Mini 适配器预览。",
+    "en": "Pi's makers launched early-alpha Radius for a model gateway, organization limits, and hosted MCP. Pi's official account endorsed it. A preview adapter runs Inkling 2 Mini with Pi."
+  },
+  "why": {
+    "zh": "Pi 官方背书的配套平台，尽管仍是早期 alpha。",
+    "en": "A companion platform with an official Pi endorsement, still in early alpha."
+  },
+  "reported_on": "2026-11-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "radius",
+  "related_products": [
+    "pi",
+    "inkling-2-mini"
+  ],
+  "kind": "launch",
+  "lifecycle": "announced",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/pidotdev/status/2126332592572010840",
+      "label": {
+        "zh": "Pi 官方推荐",
+        "en": "Official Pi endorsement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://radius.earendil.com",
+      "label": {
+        "zh": "Radius 官网",
+        "en": "Radius site"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted-preview",
+      "label": {
+        "zh": "Inkling 适配器预览",
+        "en": "Inkling adapter preview"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-28",
+      "lang": "zh",
+      "path": "/2026/11/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-28",
+      "lang": "en",
+      "path": "/2026/11/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

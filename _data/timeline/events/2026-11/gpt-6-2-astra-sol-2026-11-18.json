@@ -37,11 +37,38 @@
         "zh": "OpenAI 官方宣布",
         "en": "OpenAI announcement"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "label": {
+        "zh": "计费错误说明",
+        "en": "Billing-error explanation"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "label": {
+        "zh": "Banked reset 已上线",
+        "en": "Banked reset is online"
+      }
     }
   ],
   "digest_refs": [
     { "date": "2026-11-18", "lang": "zh", "path": "/2026/11/18/ai-twitter-hots" },
     { "date": "2026-11-18", "lang": "en", "path": "/2026/11/18/ai-twitter-hots-en" }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "计费修复与一次 banked reset",
+        "en": "Billing fix and one banked reset"
+      },
+      "note": {
+        "zh": "2026-11-27 日报：OpenAI 的 Tibo 称发布时给大多数用户错误地给 Astra 和 Sol 打了折扣；修复后同样工作会更快触及限额（Astra 约快 40%，Sol 约快 25%）。已发生的差额不补收，其他模型不受影响。作为歉意，为 Go、Plus、Pro 和 Business 用户增加一次 banked reset，并稍后确认已上线。帖文未说明 Team 或 Enterprise 是否包含在内。",
+        "en": "2026-11-27 digest: OpenAI's Tibo said GPT-6.2 launched with a billing error that discounted Astra and Sol for most users. After the fix, the same work hits limits sooner (about 40% sooner for Astra, 25% for Sol). Past undercharges will not be billed, and other models were unaffected. As an apology, Go, Plus, Pro, and Business users received one banked reset, later confirmed online. The posts did not say whether Team or Enterprise were included."
+      }
+    }
+  ]
 }

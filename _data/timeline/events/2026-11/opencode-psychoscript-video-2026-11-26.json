@@ -1,0 +1,63 @@
+{
+  "id": "opencode-psychoscript-video-2026-11-26",
+  "order": 3,
+  "title": {
+    "zh": "OpenCode 抽出 psychoscript，并加上视频生成",
+    "en": "OpenCode extracts psychoscript and adds video generation"
+  },
+  "short": {
+    "zh": "psychoscript 与视频",
+    "en": "psychoscript and video"
+  },
+  "summary": {
+    "zh": "psychoscript 是一个不含 WASM 的包。团队正在做 Rust 实现，以便原生应用把 JavaScript 当作脚本语言使用，这与桌面向完全原生演进、同时仍希望支持 JavaScript 插件有关。团队放出的样片，官方称全部在 OpenCode 里制作。",
+    "en": "psychoscript is a package without WASM. The team is writing a Rust implementation so native apps can use JavaScript as a scripting language, part of moving the desktop fully native while still supporting JavaScript plugins. Officially, the sample clips they posted were all made in OpenCode."
+  },
+  "brief": {
+    "zh": "OpenCode 把驱动 CodeMode 的运行时抽成独立项目 psychoscript，可直接执行 JavaScript 并在中途暂停、恢复；只要连接了带视频模型的供应商，现在就有视频生成工具，Console 可使用 Grok Imagine 和 Gemini Omni。",
+    "en": "psychoscript is the extracted CodeMode runtime: it runs JavaScript and can pause or resume. A video-model provider adds a video tool; Console can use Grok Imagine and Gemini Omni."
+  },
+  "why": {
+    "zh": "运行时被抽成可复用组件，并且编码工具第一次带上了官方的视频生成入口。",
+    "en": "The runtime becomes a reusable component, and the coding tool gains an official video-generation entry."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2125702030832349374",
+      "label": {
+        "zh": "抽出 psychoscript",
+        "en": "psychoscript extracted"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2125703538995274106",
+      "label": {
+        "zh": "桌面原生化说明",
+        "en": "Note on a native desktop"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

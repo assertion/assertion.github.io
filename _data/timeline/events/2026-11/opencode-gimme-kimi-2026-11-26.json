@@ -1,0 +1,65 @@
+{
+  "id": "opencode-gimme-kimi-2026-11-26",
+  "order": 2,
+  "title": {
+    "zh": "OpenCode 推出 Gimme Kimi：10 美元换 60 美元 Kimi 用量，并迁到自建 GPU",
+    "en": "OpenCode launches Gimme Kimi: $10 for $60 of Kimi usage, moved onto its own GPUs"
+  },
+  "short": {
+    "zh": "Gimme Kimi",
+    "en": "Gimme Kimi"
+  },
+  "summary": {
+    "zh": "dax 还提到 OpenCode Go 每月要为 35 万订阅用户做推理优化；35 万是他给出的数字，帖文没有附上独立审计口径，不要把该数字写进 brief。这是用量促销和推理部署变化，不是新模型发布。同日的 psychoscript 与视频生成是另一条事件。",
+    "en": "dax also said OpenCode Go has to optimize inference for 350,000 subscribers each month; that figure is his, with no independent audit in the post, and does not belong in the brief. This is a usage promotion and an inference-hosting change, not a new model. psychoscript and video generation from the same day are a separate event."
+  },
+  "brief": {
+    "zh": "OpenCode 推出 Gimme Kimi 第一阶段：Go 订阅用户可用 10 美元换 60 美元的 Kimi K3.1 Pro 用量；团队称已把当前 Kimi 流量迁到自建 GPU，并且没有量化。",
+    "en": "OpenCode launched phase one of Gimme Kimi: Go subscribers can spend $10 for $60 of Kimi K3.1 Pro. The team said current Kimi traffic moved onto its own GPUs, with no quantization."
+  },
+  "why": {
+    "zh": "可执行的用量价格，再加上官方宣称的自建推理路径。",
+    "en": "A concrete usage price, plus an official claim that inference moved in-house."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [
+    "kimi"
+  ],
+  "kind": "pricing",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2125413495629926551",
+      "label": {
+        "zh": "Gimme Kimi 官方帖",
+        "en": "Official Gimme Kimi post"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2125414608877895857",
+      "label": {
+        "zh": "Kimi 迁到自建 GPU",
+        "en": "Kimi moved onto in-house GPUs"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

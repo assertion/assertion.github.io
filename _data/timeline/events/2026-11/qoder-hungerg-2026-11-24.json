@@ -1,0 +1,63 @@
+{
+  "id": "qoder-hungerg-2026-11-24",
+  "order": 6,
+  "title": {
+    "zh": "Qoder 上线神秘模型 HungerG，个人用户免费试用至 11 月 30 日",
+    "en": "Qoder launches HungerG, a mystery model free for individual users through 30 November"
+  },
+  "short": {
+    "zh": "HungerG 限时免费",
+    "en": "HungerG free trial"
+  },
+  "summary": {
+    "zh": "官方文档写明活动时间为 2026 年 11 月 23 日 24:00 至 11 月 30 日 24:00（新加坡时间，UTC+8），面向 Qoder International 的个人用户，包括 Free 以及 Lite、Pro、Pro+、Ultra；Team 和 Enterprise 看不到这个模型。适用产品是 Qoder 和 Qoder IDE，不包括 JetBrains 插件、CLI、Cloud Agents、网页版和移动端。身份尚未披露，社区猜测未证实。这是限时试用，不是一次模型发布会。",
+    "en": "Official docs set the window from 24:00 on 23 November 2026 to 24:00 on 30 November 2026, Singapore time (UTC+8), for individual Qoder International users, including Free, Lite, Pro, Pro+, and Ultra. Team and Enterprise cannot see the model. It applies to Qoder and Qoder IDE, not the JetBrains plugin, CLI, Cloud Agents, the web app, or mobile. The model's maker was not disclosed, and community guesses were unconfirmed. This is a time-boxed trial, not a model launch event."
+  },
+  "brief": {
+    "zh": "Qoder 上线身份保密的 HungerG，面向国际站个人用户，活动至 2026 年 11 月 30 日 24:00（UTC+8），调用不消耗 Credits，也没有每日上限；Team 与企业帐户不可用。",
+    "en": "Qoder launched stealth HungerG for individual international users through 24:00 UTC+8 on 30 November 2026: no Credit cost, no daily cap. Team and enterprise accounts cannot use it."
+  },
+  "why": {
+    "zh": "一次不扣额度的独家试用，范围和截止日期都有官方说明。",
+    "en": "A no-credit exclusive trial with an official scope and end date."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "qoder",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/qoder_ai_ide/status/2124899980632822148",
+      "label": {
+        "zh": "Qoder 宣布",
+        "en": "Qoder announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://docs.qoder.com/events/hungerg-free",
+      "label": {
+        "zh": "活动说明",
+        "en": "Event docs"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

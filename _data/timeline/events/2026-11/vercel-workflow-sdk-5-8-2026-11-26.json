@@ -1,0 +1,63 @@
+{
+  "id": "vercel-workflow-sdk-5-8-2026-11-26",
+  "order": 5,
+  "title": {
+    "zh": "Vercel Workflow SDK 5.8：步骤延迟下降，可对幂等步骤做推测执行",
+    "en": "Vercel Workflow SDK 5.8 cuts step latency and adds speculative execution"
+  },
+  "short": {
+    "zh": "Workflow SDK 5.8",
+    "en": "Workflow SDK 5.8"
+  },
+  "summary": {
+    "zh": "官方更新说明把这次发布对应到 Workflow SDK 5.8。Guillermo Rauch 转发时点名这对 eve、libfx、pi 和 OpenCode 这类需要耐久性的 harness 很重要。基准数字来自官方口径。",
+    "en": "The changelog maps this release to Workflow SDK 5.8. Guillermo Rauch said it matters for durable harnesses such as eve, libfx, pi, and OpenCode. The benchmark figures are official."
+  },
+  "brief": {
+    "zh": "Vercel 称 Workflow SDK 再次明显提速：步骤之间延迟降到原来的十二分之一，耐久代理一轮周转快 3.8 倍，并且可幂等的步骤会做推测执行。升级方式是使用 workflow@latest，官方称无需改代码。",
+    "en": "Vercel Workflow SDK: step latency is one twelfth, a durable-agent turn is 3.8x quicker, and idempotent steps run speculatively. Use workflow@latest; officially no code changes."
+  },
+  "why": {
+    "zh": "把耐久代理轮次之间的等待明显压缩，是基础设施层面的产品进展。",
+    "en": "An infrastructure-level product change that shortens the wait between durable-agent turns."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "vercel-workflow",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/vercel_dev/status/2125684404764705271",
+      "label": {
+        "zh": "Vercel Developers 宣布",
+        "en": "Vercel Developers announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://vercel.com/changelog/workflows-speculative-execution",
+      "label": {
+        "zh": "更新说明",
+        "en": "Changelog"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

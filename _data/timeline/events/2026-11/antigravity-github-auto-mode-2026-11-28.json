@@ -1,0 +1,63 @@
+{
+  "id": "antigravity-github-auto-mode-2026-11-28",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 感恩节次日发版：减少不必要审批，并加上原生 GitHub 集成",
+    "en": "Antigravity ships the day after Thanksgiving: fewer approvals, plus native GitHub integration"
+  },
+  "short": {
+    "zh": "GitHub 集成与 Auto 模式",
+    "en": "GitHub integration and Auto mode"
+  },
+  "summary": {
+    "zh": "Varun Mohan 称之为感恩节次日发布的新版本。同一天有人汇总 Antigravity CLI v1.5.13 到 v1.5.18 的更新，不必另开事件。此前缓存命中率和配额数字已记在 11 月 26 日事件中，不要重复写成今天的新宣布。",
+    "en": "Varun Mohan called this a release the day after Thanksgiving. A same-day rundown of Antigravity CLI v1.5.13 through v1.5.18 does not need its own event. Cache-hit and quota figures already recorded on 26 November should not be repeated as if they were announced today."
+  },
+  "brief": {
+    "zh": "官方称 Auto 模式进一步减少 15% 不必要的审批，并上线原生 GitHub 集成和行内 PR pills：把 PR 链接贴进聊天即可引用状态、分支和评论。",
+    "en": "Officially, Auto mode cut unnecessary approvals another 15%. Native GitHub integration adds inline PR pills: paste a pull-request link to see status, branch, and comments."
+  },
+  "why": {
+    "zh": "补上开发者闭环里的 GitHub 集成，并继续收紧 Auto 模式的审批噪音。",
+    "en": "Closes a GitHub gap in the developer loop, and further reduces Auto-mode approval noise."
+  },
+  "reported_on": "2026-11-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2126383370091556884",
+      "label": {
+        "zh": "感恩节次日发版",
+        "en": "Day-after-Thanksgiving release"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2126360403022069908",
+      "label": {
+        "zh": "行内 PR pills",
+        "en": "Inline PR pills"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-28",
+      "lang": "zh",
+      "path": "/2026/11/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-28",
+      "lang": "en",
+      "path": "/2026/11/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "grok-bot-plan-usage-routines-2026-11-27",
+  "order": 1,
+  "title": {
+    "zh": "Grok Bot 官方称套餐用量增加 11%，Routines 最多可增加 50%",
+    "en": "Grok Bot says plan usage is up 11%, and Routines can gain up to 50%"
+  },
+  "short": {
+    "zh": "套餐用量与 Routines",
+    "en": "Plan usage and Routines"
+  },
+  "summary": {
+    "zh": "这些是官方产品团队的口径，不是独立测算。同日的个人使用声明不写入这条事件。",
+    "en": "These are official product-team claims, not an independent measurement. Same-day personal usage testimonials do not belong on this event."
+  },
+  "brief": {
+    "zh": "Grok Bot 的 Sam Sokolin 称，经过几周优化，套餐用量应当多出 11%，Routines 最多可多出 50%；团队优化了 routine harness，拿掉了简单重复任务上的推理请求。",
+    "en": "Sam Sokolin said weeks of optimization should give Grok Bot about 11% more plan usage, and up to 50% more for Routines, after dropping reasoning on simple repetitive work."
+  },
+  "why": {
+    "zh": "对套餐耐用度和 Routines 成本给出了可引用的官方数字。",
+    "en": "Official figures for how far a plan and Routines should now go."
+  },
+  "reported_on": "2026-11-27",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/SamSokolin/status/2126027973568466949",
+      "label": {
+        "zh": "用量优化说明",
+        "en": "Usage-optimization note"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-27",
+      "lang": "zh",
+      "path": "/2026/11/27/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-27",
+      "lang": "en",
+      "path": "/2026/11/27/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,73 @@
+{
+  "id": "claude-ship-2026-11-24",
+  "order": 2,
+  "title": {
+    "zh": "Claude Ship 开始代审、代修，并按策略批准 PR",
+    "en": "Claude Ship starts reviewing, fixing, and approving pull requests under policy"
+  },
+  "short": {
+    "zh": "Claude Ship",
+    "en": "Claude Ship"
+  },
+  "summary": {
+    "zh": "Claude Ship 由已经正式可用的 Code Review，以及两个仍处于 beta 的代理组成：PR Steward 负责在检查失败、合并冲突和评审意见之后把 PR 维持在可合并状态，但被设计为不批准、不合并；Claude Approvals 则读取仓库里的策略文件，在策略允许时批准常规变更，或要求更深入的人工确认。Boris Cherny 说开发者都可以用 /ship；若在 Team 或 Enterprise 计划上，管理员可以按 GitHub 仓库打开 Claude Ship。他建议先从一个仓库开始，并把 Approvals 放在观察模式，直到团队信任它。官方还提到符合条件的 Claude Enterprise 组织可以领取至少 1 万美元的 Claude Ship 额度，须在领取后 30 天内用完，领取截止 2027 年 1 月 15 日，具体以条款为准。",
+    "en": "Claude Ship combines generally available Code Review with two beta agents: PR Steward, which keeps a pull request mergeable after check failures, conflicts, and review comments but is designed not to approve or merge; and Claude Approvals, which reads a repo policy file and may approve routine changes or ask for deeper human review. Boris Cherny said any developer can use /ship, and Team or Enterprise admins can turn Claude Ship on per GitHub repository. He suggested starting with one repo and leaving Approvals in observe mode until the team trusts it. Eligible Claude Enterprise organizations can claim at least $10,000 of Claude Ship credit, to be used within 30 days of claiming, with a claim deadline of 15 January 2027, subject to the terms."
+  },
+  "brief": {
+    "zh": "Anthropic 推出仍处 beta 的 Claude Ship：可审 PR、处理修复与检查失败，并按仓库策略批准。开发者可用 /ship；Team 或 Enterprise 管理员可按仓库开启。",
+    "en": "Claude Ship, in beta, reviews pull requests, handles fixes and failed checks, and approves under repo policy. Run /ship; Team or Enterprise admins enable it per repository."
+  },
+  "why": {
+    "zh": "把写完代码之后的合并流程交给代理，但批准权仍取决于仓库策略；观察模式说明默认不是直接合入。",
+    "en": "Moves the merge workflow to an agent, while approval still depends on repository policy. Observe mode shows it is not a default merge."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [
+    "claude-code"
+  ],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2124959436640858475",
+      "label": {
+        "zh": "ClaudeDevs 介绍",
+        "en": "ClaudeDevs introduction"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bcherny/status/2124961485801836573",
+      "label": {
+        "zh": "Boris Cherny 说明",
+        "en": "Boris Cherny's notes"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bcherny/status/2124961488691740941",
+      "label": {
+        "zh": "如何开启",
+        "en": "How to turn it on"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "popagent-1-0-2026-11-27",
+  "order": 2,
+  "title": {
+    "zh": "PopAgent 1.0 发布：原生 Mac Agent，可调度 Claude Code、Codex 和 Antigravity",
+    "en": "PopAgent 1.0 launches as a native Mac agent that can drive Claude Code, Codex, and Antigravity"
+  },
+  "short": {
+    "zh": "PopAgent 1.0",
+    "en": "PopAgent 1.0"
+  },
+  "summary": {
+    "zh": "作者称做了 150 天，iOS 版稍后到来。作者称安装包约 25MB；官网写明磁盘占用约 70MB。官网还写到支持用已有的 ChatGPT、Grok、Kimi 订阅，或通过 Claude Code 使用 Claude 方案。作者强调 1.0 只是开始。这些能力以官网和作者自述为准。",
+    "en": "The author said the project took 150 days, with iOS coming later. The installer is described as about 25MB; the site lists about 70MB of disk use. The site also says it can use existing ChatGPT, Grok, or Kimi subscriptions, or Claude via Claude Code. The author called 1.0 a starting point. These capabilities are from the site and the author."
+  },
+  "brief": {
+    "zh": "图拉鼎发布 PopAgent 1.0，先出 macOS 版；它可以自己完成任务，也可以运行 Claude Code、Codex 和 Antigravity，并支持已有订阅或自行填写 API key。",
+    "en": "Tualatrix shipped PopAgent 1.0, starting with macOS. It can finish tasks itself or run Claude Code, Codex, and Antigravity, using an existing subscription or an API key."
+  },
+  "why": {
+    "zh": "窗口里一次完整的桌面 Agent 发布，定位是调度已有编码代理，而不是再做一个模型。",
+    "en": "A complete desktop-agent launch in this window, meant to drive existing coding agents rather than ship a new model."
+  },
+  "reported_on": "2026-11-27",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "popagent",
+  "related_products": [
+    "claude-code",
+    "codex",
+    "antigravity"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/tualatrix/status/2125836921549340977",
+      "label": {
+        "zh": "图拉鼎宣布 1.0",
+        "en": "Tualatrix announces 1.0"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://popagent.ai",
+      "label": {
+        "zh": "产品站点",
+        "en": "Product site"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-27",
+      "lang": "zh",
+      "path": "/2026/11/27/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-27",
+      "lang": "en",
+      "path": "/2026/11/27/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
