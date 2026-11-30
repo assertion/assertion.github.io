@@ -1,0 +1,71 @@
+{
+  "id": "glm-5-4-launch-2026-11-24",
+  "order": 3,
+  "title": {
+    "zh": "智谱推出 GLM-5.4：首个 Loop Transformer 旗舰，Coding Plan 可用、权重未放",
+    "en": "Zhipu introduces GLM-5.4, its first Loop Transformer flagship; Coding Plan is first, weights are not out"
+  },
+  "short": {
+    "zh": "GLM-5.4 发布",
+    "en": "GLM-5.4 launch"
+  },
+  "summary": {
+    "zh": "官方称 GLM-5.4 把 GLM-5 基座中的 28 层循环执行两轮，按 750B 规模改造，上下文 1M，最大输出 128K。周额度用户使用该模型的额度相对 GLM-5.3 提升至 1.5 倍。官方宣称智能水平可与 2T 至 3T 参数量级的模型相比，这是卖方表述，不是独立评测。官方也承认模型容易进入过长的思考。中文介绍提到会同步出现在 ZCode、Trae、Qoder、OpenCode 等编码产品中，在未逐一核验前不要把这些渠道写成已完成分发。",
+    "en": "Officially, GLM-5.4 loops the 28 layers of the GLM-5 base twice, is described as a 750B-scale conversion, and has 1M context and 128K max output. Weekly-quota users get 1.5 times the allowance of GLM-5.3. The claim that it matches 2T to 3T-class models is the vendor's wording, not an independent benchmark. The company also said the model can fall into overly long thinking. A Chinese write-up mentioned ZCode, Trae, Qoder, and OpenCode, but those channels should not be recorded as verified distribution without a check."
+  },
+  "brief": {
+    "zh": "智谱推出 GLM-5.4，称这是首个 Loop Transformer 旗舰，已向 GLM Coding Plan 用户开放；API 待安全评估，权重尚未放出。",
+    "en": "Zhipu launched GLM-5.4, its first Loop Transformer flagship. It is open to GLM Coding Plan users; the API awaits a safety review, and the weights are not out yet."
+  },
+  "why": {
+    "zh": "窗口内一次完整的旗舰模型产品化，先走订阅编码套餐，而不是先放权重或开放 API。",
+    "en": "A complete flagship-model launch in this window, offered first through a coding subscription rather than weights or an open API."
+  },
+  "reported_on": "2026-11-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "glm-5-4",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Zai_org/status/2124811995912286352",
+      "label": {
+        "zh": "智谱官方介绍",
+        "en": "Zhipu announcement"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://z.ai/blog/glm-5.4",
+      "label": {
+        "zh": "技术博客",
+        "en": "Technical blog"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "label": {
+        "zh": "产品文档",
+        "en": "Product docs"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-24",
+      "lang": "zh",
+      "path": "/2026/11/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-24",
+      "lang": "en",
+      "path": "/2026/11/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "antigravity-gmail-2026-11-30",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 可用 /gmail 处理收件箱，发送需明确批准",
+    "en": "Antigravity can handle an inbox with /gmail, and sending needs an explicit approval"
+  },
+  "short": {
+    "zh": "/gmail 处理收件箱",
+    "en": "/gmail inbox"
+  },
+  "summary": {
+    "zh": "官方把发送做成需要明确批准的动作。不要把“有人半年没打开 Gmail”或账号封禁讨论写进这条。",
+    "en": "Officially, send is an action that needs an explicit approval. Do not fold in anecdotes about not opening Gmail, or account-ban discussions, into this event."
+  },
+  "brief": {
+    "zh": "Antigravity 官方宣布可通过插件市场使用 /gmail 处理收件箱；发送邮件需要明确批准。",
+    "en": "Antigravity officially said /gmail, from the plugin marketplace, can work through an inbox, and that sending a message requires an explicit approval."
+  },
+  "why": {
+    "zh": "把邮箱这件最容易卡住的 agent 工作流做成了可批准的产品能力。",
+    "en": "Turns a commonly blocked agent workflow — email — into a product feature with an approval gate."
+  },
+  "reported_on": "2026-11-30",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2127085180875685897",
+      "label": {
+        "zh": "Antigravity：用 /gmail 处理收件箱",
+        "en": "Antigravity: handle an inbox with /gmail"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-30",
+      "lang": "zh",
+      "path": "/2026/11/30/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-30",
+      "lang": "en",
+      "path": "/2026/11/30/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

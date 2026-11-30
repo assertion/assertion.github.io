@@ -1,0 +1,63 @@
+{
+  "id": "openai-private-inference-2026-11-26",
+  "order": 4,
+  "title": {
+    "zh": "OpenAI 开始小范围测试 Private Inference",
+    "en": "OpenAI begins limited testing of Private Inference"
+  },
+  "short": {
+    "zh": "Private Inference",
+    "en": "Private Inference"
+  },
+  "summary": {
+    "zh": "他的理由是更强的隐私保护会让前沿模型适用于更多工作。有兴趣的人可以联系 @shekar4x。这是小范围测试，不是已经对所有企业套餐开放。",
+    "en": "He said stronger privacy would let frontier models apply to more work. Interested parties could contact @shekar4x. This is a limited test, not general availability on every business plan."
+  },
+  "brief": {
+    "zh": "Sam Altman 称 OpenAI 正在与一小群客户测试 Private Inference，作为 Private Intelligence 的一项新能力；可与 Zero Data Retention 和 Private Safety Processing 结合。",
+    "en": "Sam Altman said OpenAI is testing Private Inference with a small set of customers, a new Private Intelligence capability, with Zero Data Retention and Private Safety Processing."
+  },
+  "why": {
+    "zh": "把企业隐私方案推进到可测试的推理路径，但仍是小范围。",
+    "en": "Moves the enterprise privacy offering into a testable inference path, still in a limited preview."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "openai",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/sama/status/2125638790593274259",
+      "label": {
+        "zh": "Sam Altman 宣布测试",
+        "en": "Sam Altman announces the test"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://openai.com/business/private-intelligence/",
+      "label": {
+        "zh": "Private Intelligence 产品页",
+        "en": "Private Intelligence page"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

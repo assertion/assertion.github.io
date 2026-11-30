@@ -1,0 +1,57 @@
+{
+  "id": "antigravity-neon-cache-quota-2026-11-26",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 再抬 Neon 配额：官方称缓存命中率提高后，任务量可增 28%",
+    "en": "Antigravity raises Neon quota efficiency: a cache bump is said to unlock 28% more tasks"
+  },
+  "short": {
+    "zh": "Neon 缓存与配额",
+    "en": "Neon cache and quota"
+  },
+  "summary": {
+    "zh": "这些数字是官方口径，不是一次新的模型发布。不要把 Perplexity 等其他产品里的用量数字写进这条。",
+    "en": "These figures are official product claims, not a new model launch. Do not copy usage numbers from other products such as Perplexity into this event."
+  },
+  "brief": {
+    "zh": "Varun Mohan 称 Antigravity 里 Neon 的缓存命中率再升 4.5%，同一配额内可多完成 28% 的任务；过去 5 天通过缓存与 harness 改进，订阅内 Neon 用量接近增加 75%。",
+    "en": "Neon cache hits in Antigravity rose another 4.5%, for 28% more tasks in the same quota. Five days of cache and harness work nearly raised in-plan Neon usage by 75%."
+  },
+  "why": {
+    "zh": "对“同一额度下能做多少事”给出了可核对的官方数字。",
+    "en": "Gives official figures for how much work fits in the same quota."
+  },
+  "reported_on": "2026-11-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [
+    "gemini-4-neon"
+  ],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2125641696377712968",
+      "label": {
+        "zh": "缓存命中率与任务量",
+        "en": "Cache hits and task volume"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-26",
+      "lang": "zh",
+      "path": "/2026/11/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-26",
+      "lang": "en",
+      "path": "/2026/11/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

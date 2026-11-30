@@ -1,0 +1,71 @@
+{
+  "id": "qoder-mobile-developer-pass-2026-11-28",
+  "order": 3,
+  "title": {
+    "zh": "Qoder 升级手机端，并推出面向开源贡献者的 Developer Pass",
+    "en": "Qoder upgrades its mobile app and launches a Developer Pass for open-source contributors"
+  },
+  "short": {
+    "zh": "手机端与 Developer Pass",
+    "en": "Mobile and Developer Pass"
+  },
+  "summary": {
+    "zh": "申请页要求同时满足基础条件（支持地区的 Qoder 账号、注册至少两年的 GitHub 账号、过去 90 天有公开开源活动），并满足任一项贡献门槛，例如维护仓库合计 1,000+ Star 等。具体门槛以申请页为准。手机端还包括按模型的上下文设置和跨设备视图。",
+    "en": "The application page requires a Qoder account in a supported region, a GitHub account at least two years old, public open-source activity in the past 90 days, and one of several contribution bars, such as 1,000+ stars across maintained repos. The exact thresholds are the ones on the application page. The mobile update also includes per-model context controls and a cross-device view."
+  },
+  "brief": {
+    "zh": "Qoder Mobile 增加云端自动化、任务排队与转向、按模型设置思考力度，以及跨设备视图；同时推出 Developer Pass，符合条件的开源贡献者可免费获得一个月官方标价 200 美元的 Ultra（20,000 Credits）。",
+    "en": "Qoder Mobile: cloud automations, queue, redirect, per-model thinking, cross-device. Developer Pass: a free Ultra month for eligible open-source contributors ($200, 20,000 Credits)."
+  },
+  "why": {
+    "zh": "同一天补上移动端工作流，并用额度计划覆盖开源维护者。",
+    "en": "The same day extends the mobile workflow and adds a credit program for open-source maintainers."
+  },
+  "reported_on": "2026-11-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "qoder",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/qoder_ai_ide/status/2126156745303359750",
+      "label": {
+        "zh": "手机端升级",
+        "en": "Mobile upgrade"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/qoder_ai_ide/status/2126161258852524419",
+      "label": {
+        "zh": "Developer Pass",
+        "en": "Developer Pass"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://qoder.com/open-source-activity",
+      "label": {
+        "zh": "申请页",
+        "en": "Application page"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-28",
+      "lang": "zh",
+      "path": "/2026/11/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-28",
+      "lang": "en",
+      "path": "/2026/11/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

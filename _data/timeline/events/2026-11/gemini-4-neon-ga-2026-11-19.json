@@ -28,7 +28,8 @@
   "related_products": [
     "antigravity",
     "cursor",
-    "github-copilot"
+    "github-copilot",
+    "opencode"
   ],
   "kind": "launch",
   "lifecycle": "ga",
@@ -57,6 +58,14 @@
         "zh": "GitHub 宣布 Copilot 可用 Neon",
         "en": "GitHub announces Neon in Copilot"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2125307449951604860",
+      "label": {
+        "zh": "官方称 Neon 已在 Console 可用",
+        "en": "OpenCode says Neon is in the Console"
+      }
     }
   ],
   "digest_refs": [
@@ -71,5 +80,16 @@
       "path": "/2026/11/19/ai-twitter-hots-en"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "OpenCode Console",
+        "en": "OpenCode Console"
+      },
+      "note": {
+        "zh": "2026-11-25 日报：官方称 Gemini 4 Neon 已在 OpenCode Console 可用，并成为团队过去一周的默认模型。这是已发布模型的分发，不是第二次发布。",
+        "en": "2026-11-25 digest: OpenCode said Gemini 4 Neon is available in the OpenCode Console and had been the team's default for the past week. This is distribution of a model already recorded, not a second launch."
+      }
+    }
+  ]
 }

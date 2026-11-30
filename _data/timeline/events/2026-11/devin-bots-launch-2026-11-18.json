@@ -45,11 +45,30 @@
         "zh": "Devin Bots 产品页",
         "en": "Devin Bots product page"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2125659035231780966",
+      "label": {
+        "zh": "Cognition 宣布 Org Charts",
+        "en": "Cognition announces Org Charts"
+      }
     }
   ],
   "digest_refs": [
     { "date": "2026-11-18", "lang": "zh", "path": "/2026/11/18/ai-twitter-hots" },
     { "date": "2026-11-18", "lang": "en", "path": "/2026/11/18/ai-twitter-hots-en" }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "Org Charts",
+        "en": "Org Charts"
+      },
+      "note": {
+        "zh": "2026-11-26 日报：Cognition 为 Devin Bots 上线 Org Charts，可在一张画布上查看所有 Bot 及其进度。这是工作区补充，不是另一套代理产品。",
+        "en": "2026-11-26 digest: Cognition shipped Org Charts for Devin Bots, a single canvas for every bot and its progress. This is a workspace addition, not a second agent product."
+      }
+    }
+  ]
 }

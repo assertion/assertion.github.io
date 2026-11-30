@@ -1,0 +1,63 @@
+{
+  "id": "rex-app-store-2026-11-28",
+  "order": 5,
+  "title": {
+    "zh": "Rex 登上 App Store：可在手机上查看编码代理并批准命令",
+    "en": "Rex lands in the App Store, for watching coding agents and approving commands on a phone"
+  },
+  "short": {
+    "zh": "Rex 登上 App Store",
+    "en": "Rex on the App Store"
+  },
+  "summary": {
+    "zh": "宣布时间是 2026-11-27 清晨（上海时间），但当天日报没有收入；2026-11-28 日报首次报道，因此 reported_on 为 2026-11-28，happened_at 为 2026-11-27。Hashimoto 认为这或许暗示完整公开发布已不远。同日 swyx 晒出的免费开发者工具下载榜是当日快照，不必写入 brief。",
+    "en": "The announcement was in the early morning of 27 November, Shanghai time, but that day's digest missed it. The 28 November digest is the first report, so reported_on is 2026-11-28 and happened_at is 2026-11-27. Hashimoto said this might mean a full public launch is not far. A same-day App Store download-chart snapshot does not belong in the brief."
+  },
+  "brief": {
+    "zh": "Mitchell Hashimoto 宣布 Rex by Superlogical 已出现在 App Store。它需要在另一台设备上运行 Rex Server，用来在手机上查看编码代理并批准命令。",
+    "en": "Mitchell Hashimoto said Rex by Superlogical is on the App Store. It needs a Rex Server on another device, and is meant for watching coding agents and approving commands on a phone."
+  },
+  "why": {
+    "zh": "把编码代理的查看和批准做到了可安装的 iOS 应用里。",
+    "en": "Puts agent monitoring and command approval into an installable iOS app."
+  },
+  "reported_on": "2026-11-28",
+  "happened_at": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "primary_product": "rex",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/mitchellh/status/2126047712596631876",
+      "label": {
+        "zh": "Hashimoto 宣布上架",
+        "en": "Hashimoto announces the listing"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://apps.apple.com/us/app/rex-by-superlogical/id6813649254",
+      "label": {
+        "zh": "App Store 页面",
+        "en": "App Store page"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-11-28",
+      "lang": "zh",
+      "path": "/2026/11/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-11-28",
+      "lang": "en",
+      "path": "/2026/11/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

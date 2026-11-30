@@ -25,7 +25,7 @@
   "happened_at": "2026-11-20",
   "timezone": "Asia/Shanghai",
   "primary_product": "inkling-2-mini",
-  "related_products": [],
+  "related_products": ["ollama"],
   "kind": "launch",
   "lifecycle": "ga",
   "importance": "medium",
@@ -36,6 +36,14 @@
       "label": {
         "zh": "Thinking Machines 公告",
         "en": "Thinking Machines announcement"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ollama/status/2125780317747466548",
+      "label": {
+        "zh": "Ollama：Windows 与 Linux 可用",
+        "en": "Ollama: available on Windows and Linux"
       }
     }
   ],
@@ -51,5 +59,16 @@
       "path": "/2026/11/23/ai-twitter-hots-en"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "Ollama 支持 Windows 与 Linux",
+        "en": "Ollama on Windows and Linux"
+      },
+      "note": {
+        "zh": "2026-11-27 日报：Ollama 宣布 Inkling 2 Mini 已随 Ollama v0.40.18 在 Windows 和 Linux 上可用，运行命令是 ollama run inkling-2-mini。官方称适合 32GB 及以上统一内存或显存的设备。同日 DHH 的个人评测不写入 brief。",
+        "en": "2026-11-27 digest: Ollama said Inkling 2 Mini shipped with Ollama v0.40.18 on Windows and Linux, via ollama run inkling-2-mini. Officially it is aimed at devices with 32GB or more unified memory or VRAM. DHH's same-day personal eval does not belong in the brief."
+      }
+    }
+  ]
 }
