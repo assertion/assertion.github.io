@@ -47,6 +47,11 @@ jobs:
             echo "No post URLs to submit."
             echo "SKIP=true" >> "$GITHUB_ENV"
           else
+            # A new post also changes the official homepage, sitemap, and llms.txt.
+            # Append only these three. Post URLs stay first so the wait checks the new post.
+            URLS="${URLS}\"${SITE_URL}/\","
+            URLS="${URLS}\"${SITE_URL}/sitemap.xml\","
+            URLS="${URLS}\"${SITE_URL}/llms.txt\","
             # Remove trailing comma
             URLS="[${URLS%,}]"
             echo "URL_LIST=${URLS}" >> "$GITHUB_ENV"
@@ -58,15 +63,25 @@ jobs:
         run: |
           FIRST_URL=$(echo "$URL_LIST" | python3 -c "import sys,json; print(json.loads(sys.stdin.read())[0])")
           echo "Waiting for $FIRST_URL to return 200..."
-          for i in $(seq 1 30); do
+          LIVE=false
+          for i in $(seq 1 60); do
             STATUS=$(curl -s -o /dev/null -w '%{http_code}' "$FIRST_URL" || echo "000")
             if [ "$STATUS" = "200" ]; then
-              echo "Live after ${i}0 seconds."
+              echo "Live after attempt ${i} (HTTP 200)."
+              LIVE=true
               break
             fi
-            echo "Attempt $i: status $STATUS, waiting 10s..."
-            sleep 10
+            if [ "$i" -lt 60 ]; then
+              echo "Attempt $i: status $STATUS, waiting 10s..."
+              sleep 10
+            else
+              echo "Attempt $i: status $STATUS."
+            fi
           done
+          if [ "$LIVE" != "true" ]; then
+            echo "::warning::New post URL did not return HTTP 200 after 60 attempts. Skipping IndexNow."
+            echo "SKIP_INDEXNOW=true" >> "$GITHUB_ENV"
+          fi
 
       - name: Publish feeds to WebSub hub
         if: env.SKIP != 'true'
@@ -87,15 +102,27 @@ jobs:
           done
 
       - name: Submit to IndexNow
-        if: env.SKIP != 'true'
+        if: env.SKIP != 'true' && env.SKIP_INDEXNOW != 'true'
         run: |
           HOST=$(echo "$SITE_URL" | sed 's|https\?://||' | sed 's|/.*||')
-          curl -s -X POST "https://api.indexnow.org/indexnow" \
+          RESP_FILE=$(mktemp)
+          STATUS=$(curl -sS --max-time 30 -o "$RESP_FILE" -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
             -H "Content-Type: application/json" \
             -d "{
               \"host\": \"${HOST}\",
               \"key\": \"3051777212e2813153868825e7c609ec\",
               \"keyLocation\": \"${SITE_URL}/3051777212e2813153868825e7c609ec.txt\",
               \"urlList\": ${URL_LIST}
-            }" || echo "::warning::IndexNow submission failed"
-          echo "IndexNow submission complete."
+            }") || true
+          if [ -z "$STATUS" ]; then STATUS="000"; fi
+          echo "IndexNow HTTP ${STATUS}"
+          if [ -s "$RESP_FILE" ]; then
+            cat "$RESP_FILE"
+            echo
+          fi
+          rm -f "$RESP_FILE"
+          if [ "$STATUS" = "200" ] || [ "$STATUS" = "202" ]; then
+            echo "IndexNow submission accepted (HTTP ${STATUS})."
+          else
+            echo "::warning::IndexNow submission failed (HTTP ${STATUS})"
+          fi
