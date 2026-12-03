@@ -14,6 +14,19 @@ sitemap: false
 {% for p in site.posts %}{% unless p.lang == 'en' %}{% assign unique_total_sm = unique_total_sm | plus: 1 %}{% endunless %}{% endfor %}
 {% assign per_page_sm = site.paginate | default: 15 %}
 {% assign unique_pages_sm = unique_total_sm | plus: per_page_sm | minus: 1 | divided_by: per_page_sm %}
+{%- comment -%} Homepage has no page date; stamp it with the newest post so crawlers see it change. {%- endcomment -%}
+{%- assign home_lastmod = nil -%}
+{%- assign home_epoch = '' -%}
+{%- for post in site.posts -%}
+{%- if post.date or post.last_modified_at -%}
+{%- assign post_stamp = post.last_modified_at | default: post.date -%}
+{%- assign post_epoch = post_stamp | date: '%s' -%}
+{%- if home_epoch == '' or post_epoch > home_epoch -%}
+{%- assign home_lastmod = post_stamp -%}
+{%- assign home_epoch = post_epoch -%}
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
 {% for p in site.pages %}
 {% unless p.sitemap == false %}
 {% assign skip = false %}
@@ -31,9 +44,10 @@ sitemap: false
   {% if page_num_from_url > unique_pages_sm %}{% assign skip = true %}{% endif %}
 {% endif %}
 {% unless skip %}
+{% assign loc_path = p.url | replace: 'index.html', '' %}
 <url>
-<loc>{{ abs_origin }}{{ site.baseurl }}{{ p.url | replace: 'index.html', '' }}</loc>
-{% if p.date %}<lastmod>{{ p.date | date_to_xmlschema }}</lastmod>{% endif %}
+<loc>{{ abs_origin }}{{ site.baseurl }}{{ loc_path }}</loc>
+{% if p.date %}<lastmod>{{ p.date | date_to_xmlschema }}</lastmod>{% elsif home_lastmod %}{% if loc_path == '/' or loc_path == '' %}<lastmod>{{ home_lastmod | date_to_xmlschema }}</lastmod>{% endif %}{% endif %}
 </url>
 {% endunless %}
 {% endunless %}
