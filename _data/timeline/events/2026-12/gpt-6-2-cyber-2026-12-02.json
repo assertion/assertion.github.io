@@ -1,0 +1,63 @@
+{
+  "id": "gpt-6-2-cyber-2026-12-02",
+  "order": 2,
+  "title": {
+    "zh": "OpenAI 推出 GPT-6.2 Cyber，并为关键行业提供 AWS 积分",
+    "en": "OpenAI launches GPT-6.2 Cyber and AWS credits for essential industries"
+  },
+  "short": {
+    "zh": "GPT-6.2 Cyber",
+    "en": "GPT-6.2 Cyber"
+  },
+  "summary": {
+    "zh": "OpenAI 宣布 GPT-6.2 Cyber 是面向网络安全、并更节省 token 的新模型。符合条件的关键行业客户可通过 OpenAI API、Codex 和 Amazon Bedrock 获得早期访问，并将提供最高 2500 万美元 AWS 积分。官方博客写明该积分由 OpenAI 出资，面向 essential services 行业的符合条件 AWS 客户，每位可获 5 万美元、用于 Bedrock 上符合条件的 Daybreak 模型，有效期至 2027 年 3 月 31 日。GPT-6.2 Cyber 即将登上 Bedrock；当时 Daybreak 里先开放的是 GPT-6 Cyber 与 Sol、Luna。英国 AISI 称 GPT-6 Astra 与 GPT-6.2 Astra 解出了 Zero Energy 靶场，这是外部评测信号，不要写进 brief 当成 Cyber 的官方分数。",
+    "en": "OpenAI announced GPT-6.2 Cyber as a new, more token-efficient model for cybersecurity. Eligible essential-industry customers get early access through the OpenAI API, Codex, and Amazon Bedrock, plus up to $25 million in AWS credits. The official blog says OpenAI funds those credits: each eligible AWS customer in essential services can receive $50,000 for eligible Daybreak models on Bedrock, through 31 March 2027. GPT-6.2 Cyber was still coming to Bedrock; Daybreak first offered GPT-6 Cyber, Sol, and Luna. The UK AISI said GPT-6 Astra and GPT-6.2 Astra solved the Zero Energy range. That is an external eval signal and does not belong in the brief as an official Cyber score."
+  },
+  "brief": {
+    "zh": "OpenAI 推出面向网络安全的 GPT-6.2 Cyber，符合条件的关键行业客户可通过 API、Codex 和 Bedrock 获得早期访问，并提供 AWS 积分。",
+    "en": "OpenAI launched GPT-6.2 Cyber for cybersecurity. Eligible essential-industry customers get early access via the API, Codex, and Bedrock, plus AWS credits."
+  },
+  "why": {
+    "zh": "把网络安全模型、云上分发和行业积分绑在一起，对已经在用 Codex 或 Bedrock 的安全团队是一次可核对的早期访问。",
+    "en": "Ties a cybersecurity model, cloud distribution, and industry credits together, which is a concrete early-access path for teams already on Codex or Bedrock."
+  },
+  "reported_on": "2026-12-02",
+  "primary_product": "gpt-6-2",
+  "related_products": ["codex", "openai"],
+  "kind": "launch",
+  "lifecycle": "announced",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "label": {
+        "zh": "OpenAI：推出 GPT-6.2 Cyber 并提供 AWS 积分",
+        "en": "OpenAI: GPT-6.2 Cyber and AWS credits"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "label": {
+        "zh": "官方博客：与 AWS 在 re:Invent 扩大合作",
+        "en": "Official blog: expanding the AWS partnership at re:Invent"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-02",
+      "lang": "zh",
+      "path": "/2026/12/02/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-02",
+      "lang": "en",
+      "path": "/2026/12/02/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

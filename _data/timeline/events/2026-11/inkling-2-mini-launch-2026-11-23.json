@@ -25,7 +25,7 @@
   "happened_at": "2026-11-20",
   "timezone": "Asia/Shanghai",
   "primary_product": "inkling-2-mini",
-  "related_products": ["ollama"],
+  "related_products": ["ollama", "pi"],
   "kind": "launch",
   "lifecycle": "ga",
   "importance": "medium",
@@ -68,6 +68,16 @@
       "note": {
         "zh": "2026-11-27 日报：Ollama 宣布 Inkling 2 Mini 已随 Ollama v0.40.18 在 Windows 和 Linux 上可用，运行命令是 ollama run inkling-2-mini。官方称适合 32GB 及以上统一内存或显存的设备。同日 DHH 的个人评测不写入 brief。",
         "en": "2026-11-27 digest: Ollama said Inkling 2 Mini shipped with Ollama v0.40.18 on Windows and Linux, via ollama run inkling-2-mini. Officially it is aimed at devices with 32GB or more unified memory or VRAM. DHH's same-day personal eval does not belong in the brief."
+      }
+    },
+    {
+      "label": {
+        "zh": "面向 Pi 的适配器正式发布",
+        "en": "Official Pi-adapted release"
+      },
+      "note": {
+        "zh": "2026-12-01 日报：Hugging Face 发布 Inkling-2-Mini-pi-adapted，提供 GGUF、训练配方、评测轨迹和数据。这是把已记录的 Inkling 2 Mini 专门适配给 Pi 的完整发布，而不只是此前的 preview。官方评测强调同样时间内做完更多、做对时更省 token 和工具调用；非常宽的预算下能解出的题数差不多。个人对照实验不写入 brief。",
+        "en": "2026-12-01 digest: Hugging Face released Inkling-2-Mini-pi-adapted, with GGUF, a training recipe, eval trajectories, and data. This is the full release of an adapter that specializes the already recorded Inkling 2 Mini for Pi, not only the earlier preview. Official evals emphasize finishing more in the same time and using fewer tokens and tool calls on tasks both solve; with a very wide budget the number of solved tasks is similar. Personal bake-offs stay out of the brief."
       }
     }
   ]

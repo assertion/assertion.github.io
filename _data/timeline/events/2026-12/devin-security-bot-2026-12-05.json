@@ -1,0 +1,63 @@
+{
+  "id": "devin-security-bot-2026-12-05",
+  "order": 7,
+  "title": {
+    "zh": "Cognition 推出 Security Bot，用于分拣并跟进漏洞修复",
+    "en": "Cognition launches Security Bot to triage and follow vulnerability fixes"
+  },
+  "short": {
+    "zh": "Devin Security Bot",
+    "en": "Devin Security Bot"
+  },
+  "summary": {
+    "zh": "Cognition 宣布推出 Security Bot，目标是帮安全团队清掉堆积的漏洞工单。官方称它会生成修复计划，把相关发现归并，并按严重程度和复杂度排序；在 Slack 里提醒代码负责人并跟进到修复合并；还会处理冲突、关掉重复工作，并记住反馈用到以后的 PR。入口是 devin.ai/security。这是一条新的产品入口，不是 12 月 4 日融资消息的续写，也不把融资数字写入这条。",
+    "en": "Cognition launched Security Bot, aimed at helping security teams clear a backlog of vulnerability tickets. Officially it drafts a fix plan, groups related findings, and ranks them by severity and complexity; it pings code owners in Slack and follows through to a merged fix; it also handles conflicts, closes duplicate work, and remembers feedback for later PRs. The entry point is devin.ai/security. This is a new product entry, not a sequel to the 4 December funding announcement, and funding figures stay out of this event."
+  },
+  "brief": {
+    "zh": "Cognition 推出 Security Bot：可分拣漏洞、生成修复计划，在 Slack 里提醒代码负责人，并跟进到修复合并。",
+    "en": "Cognition launched Security Bot, which can triage vulnerabilities, draft a fix plan, ping code owners in Slack, and follow the fix through to merge."
+  },
+  "why": {
+    "zh": "把安全返工从分拣、催办一直做到合并，收成一条可试用的 Bot 入口。",
+    "en": "Turns security rework — from triage and nudging through to merge — into a Bot entry you can try."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2128964649962156146",
+      "label": {
+        "zh": "Cognition：推出 Security Bot",
+        "en": "Cognition: launching Security Bot"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://devin.ai/security",
+      "label": {
+        "zh": "Security Bot 入口",
+        "en": "Security Bot entry point"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

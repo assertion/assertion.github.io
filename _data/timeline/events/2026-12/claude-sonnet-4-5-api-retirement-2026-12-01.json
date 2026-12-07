@@ -1,0 +1,71 @@
+{
+  "id": "claude-sonnet-4-5-api-retirement-2026-12-01",
+  "order": 4,
+  "title": {
+    "zh": "Claude Sonnet 4.5 从 Claude API 下线，继续调用会失败",
+    "en": "Claude Sonnet 4.5 leaves the Claude API; further calls fail"
+  },
+  "short": {
+    "zh": "Sonnet 4.5 API 下线",
+    "en": "Sonnet 4.5 API retirement"
+  },
+  "summary": {
+    "zh": "退休日期此前已写进官方文档，当天起对 Claude API 的继续调用会失败。官方建议迁到 Sonnet 5.5。任何还把 claude-sonnet-4-5 写死在脚本、代理或网关里的人，应先确认自己走的是哪条平台，再按官方迁移说明更换。这是已公布的下线如期生效，不是当天才宣布的新计划。",
+    "en": "The retirement date was already in official docs. From this day, further Claude API calls fail. Official guidance is to move to Sonnet 5.5. Anyone with claude-sonnet-4-5 hard-coded in a script, agent, or gateway should confirm which platform they use, then follow the official migration guide. This is a scheduled retirement taking effect, not a plan first announced today."
+  },
+  "brief": {
+    "zh": "Claude Sonnet 4.5 已从 Claude API 下线，继续调用会失败。官方建议迁到 Sonnet 5.5。",
+    "en": "Claude Sonnet 4.5 has left the Claude API, and further calls fail. Official guidance is to migrate to Sonnet 5.5."
+  },
+  "why": {
+    "zh": "这会直接中断仍把旧模型标识写死的自动化。",
+    "en": "It can break automations that still hard-code the old model id."
+  },
+  "reported_on": "2026-12-01",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "official",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "label": {
+        "zh": "文档：Model deprecations",
+        "en": "Docs: Model deprecations"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide",
+      "label": {
+        "zh": "文档：从 Sonnet 4.5 或更早版本迁移",
+        "en": "Docs: migrating from Sonnet 4.5 or earlier"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/TekonBurns/status/2127492750270726266",
+      "label": {
+        "zh": "TekonBurns：Sonnet 4.5 已从 Claude API 下线",
+        "en": "TekonBurns: Sonnet 4.5 is off the Claude API"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-01",
+      "lang": "zh",
+      "path": "/2026/12/01/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "en",
+      "path": "/2026/12/01/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

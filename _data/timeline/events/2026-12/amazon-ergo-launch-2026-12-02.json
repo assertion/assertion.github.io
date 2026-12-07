@@ -1,0 +1,82 @@
+{
+  "id": "amazon-ergo-launch-2026-12-02",
+  "order": 1,
+  "title": {
+    "zh": "亚马逊开源 Ergo：1.1 万亿参数、面向编程和 agent 的 MoE 模型",
+    "en": "Amazon open-sources Ergo, a 1.1T MoE for coding and agents"
+  },
+  "short": {
+    "zh": "亚马逊开源 Ergo",
+    "en": "Amazon Ergo launch"
+  },
+  "summary": {
+    "zh": "杰夫·贝索斯宣布 Ergo 是亚马逊的开源权重模型：1.1 万亿参数 MoE，每 token 激活 550 亿，可微调并用于商业产品，能在自有硬件或 Bedrock 上运行。官方文章日期为 2026-12-01。AWS 产品页称 Bedrock 约 400 tok/s，Turbo 预览可达 2,200 tok/s；定价为每百万 token 输入 1 美元、输出 3 美元、缓存输入 0.03 美元，上下文 100 万 token。官方称 DeepSWE pass@1 为 74.2%，在其对比的美国开源权重模型中排第一，总榜低于 Kimi K3.1 Pro 的 77.9%；Terminal-Bench Science 0.1 上 Ergo 为 21.3%，明显低于若干闭源模型。这些是官方或官方注明来源的数字。权重开源本身在 12 月 2 日报道，12 月 6 日进入 Vercel Token Pass 只是分发，不是第二次发布。",
+    "en": "Jeff Bezos announced Ergo as Amazon's open-weight model: a 1.1T MoE with 55B active parameters per token, fine-tunable for commercial products, on your hardware or Bedrock. The official article is dated 2026-12-01. AWS lists about 400 tok/s on Bedrock and 2,200 tok/s in a Turbo preview; pricing is $1 input, $3 output, and $0.03 cached input per million tokens, with a 1M context. Officially, DeepSWE pass@1 is 74.2%, first among the US open-weight models in that table and behind Kimi K3.1 Pro at 77.9%. On Terminal-Bench Science 0.1, Ergo is 21.3%, well behind some closed models. Those figures are Amazon's or sources it cites. The 2026-12-06 Vercel Token Pass listing is distribution of this launch, not a second one."
+  },
+  "brief": {
+    "zh": "亚马逊开源 Ergo：1.1 万亿参数 MoE，每 token 激活 550 亿，面向软件工程和 agent。官方称 Bedrock 约 400 tok/s，Turbo 预览可达 2,200 tok/s。",
+    "en": "Amazon open-sourced Ergo, a 1.1T MoE with 55B active parameters per token for coding and agents. Officially, Bedrock is about 400 tok/s; a Turbo preview can reach 2,200 tok/s."
+  },
+  "why": {
+    "zh": "美国云厂商把对准编程和 agent 的大模型以开源权重形式放出，吞吐和可自托管是卖点，长程科学编程评测上仍落后于部分闭源模型。",
+    "en": "A US cloud vendor released a large open-weight model aimed at coding and agents. Throughput and self-hosting are the pitch; some long-horizon science-coding benchmarks still trail closed models."
+  },
+  "reported_on": "2026-12-02",
+  "primary_product": "amazon-ergo",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/JeffBezos/status/2127828099622695164",
+      "label": {
+        "zh": "Jeff Bezos：宣布 Ergo",
+        "en": "Jeff Bezos: announcing Ergo"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "label": {
+        "zh": "官方介绍：Introducing Amazon Ergo",
+        "en": "Official introduction: Introducing Amazon Ergo"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://aws.amazon.com/products/ergo/",
+      "label": {
+        "zh": "AWS 产品页：Amazon Ergo",
+        "en": "AWS product page: Amazon Ergo"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Vercel Token Pass",
+        "en": "Vercel Token Pass"
+      },
+      "note": {
+        "zh": "2026-12-06 日报：Vercel 宣布 Ergo 1.0 进入 Token Pass，可在 Claude Code、Codex 等工具里选用，并写明支持 Zero Data Retention。这是已发布模型的分发，不是第二次开源。",
+        "en": "2026-12-06 digest: Vercel said Ergo 1.0 is in Token Pass, selectable in tools such as Claude Code and Codex, with Zero Data Retention stated. This is distribution of a model already recorded, not a second open-source launch."
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-02",
+      "lang": "zh",
+      "path": "/2026/12/02/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-02",
+      "lang": "en",
+      "path": "/2026/12/02/ai-twitter-hots-en"
+    }
+  ]
+}

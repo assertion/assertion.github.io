@@ -1,0 +1,63 @@
+{
+  "id": "claude-code-desktop-claudemd-2026-12-05",
+  "order": 2,
+  "title": {
+    "zh": "Claude Code 桌面端可在应用里编辑 CLAUDE.md，并能给运行中的子 agent 发消息",
+    "en": "Claude Code on desktop can edit CLAUDE.md in the app and message a running sub-agent"
+  },
+  "short": {
+    "zh": "桌面端改 CLAUDE.md",
+    "en": "Edit CLAUDE.md on desktop"
+  },
+  "summary": {
+    "zh": "官方汇总了桌面端一批改进。最受关注的是：Claude 可以帮你起草 CLAUDE.md，也可直接在应用里编辑它以及 memory 和 settings.json；这项能力面向付费方案的本地文件夹。若设置了 /goal，会有卡片说明为何未达成；也可以在子 agent 运行中途发消息纠偏。此外还有图片前后对比、快捷键重映射、无文件夹也可预览生成结果，以及 Windows 上创建 worktree 约快 35% 等。这是桌面端能力更新，不是 11 月 24 日侧栏改标签页的原地续写。",
+    "en": "Officially, the desktop app gained a batch of improvements. The most cited: Claude can draft CLAUDE.md, and you can edit it, memory, and settings.json in the app, for paid plans and local folders. A /goal setting now shows a card explaining why it is unmet, and you can message a sub-agent while it is still running. There is also before-and-after image comparison, remappable shortcuts, previews without a folder, and about 35% faster worktree creation on Windows. This is a desktop capability drop, not an in-place update of the 24 November sidebar-tabs change."
+  },
+  "brief": {
+    "zh": "Claude Code 桌面端现可在应用里起草并编辑 CLAUDE.md，也能在子 agent 运行中途发消息纠偏。这些能力面向付费方案的本地会话。",
+    "en": "Claude Code on desktop can now draft and edit CLAUDE.md in the app, and message a sub-agent while it is still running. These features are for paid plans and local sessions."
+  },
+  "why": {
+    "zh": "把项目说明怎么写、子任务跑偏了怎么拦住，收进了日常桌面工作流。",
+    "en": "Puts writing the project brief, and steering a subtask that has gone sideways, into the everyday desktop workflow."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "label": {
+        "zh": "Claude Code：可起草并编辑 CLAUDE.md",
+        "en": "Claude Code: draft and edit CLAUDE.md"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2128934720297992587",
+      "label": {
+        "zh": "可为 /goal 显示原因，并给运行中的子 agent 发消息",
+        "en": "Shows why a /goal is unmet, and can message a running sub-agent"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

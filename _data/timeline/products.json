@@ -62,7 +62,7 @@
   {
     "id": "cursor",
     "name": "Cursor",
-    "aliases": ["Cursor IDE"],
+    "aliases": ["Cursor IDE", "Grok Build"],
     "category": "ide"
   },
   {
@@ -195,6 +195,48 @@
     "id": "ollama",
     "name": "Ollama",
     "aliases": ["Ollama"],
+    "category": "platform"
+  },
+  {
+    "id": "amazon-ergo",
+    "name": "Amazon Ergo",
+    "aliases": ["Ergo", "Ergo 1.0", "Amazon Ergo 1.0"],
+    "category": "model"
+  },
+  {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "aliases": ["M4", "MiniMax-M4"],
+    "category": "model"
+  },
+  {
+    "id": "minimax-code",
+    "name": "MiniMax Code",
+    "aliases": ["MiniMax Code Advisor Mode"],
+    "category": "agent"
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "aliases": ["Qwen4 35B", "Qwen4-35B"],
+    "category": "model"
+  },
+  {
+    "id": "tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "aliases": ["stealth/tinsel-alpha"],
+    "category": "model"
+  },
+  {
+    "id": "t3-code",
+    "name": "T3 Code",
+    "aliases": ["T3Code"],
+    "category": "ide"
+  },
+  {
+    "id": "agentrun",
+    "name": "AgentRun",
+    "aliases": ["AgentRun Cloud"],
     "category": "platform"
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "id": "t3-code-0-1-14-2026-12-06",
+  "order": 3,
+  "title": {
+    "zh": "T3 Code 0.1.14：可把未完成的任务带到另一台机器，并重新显示用量",
+    "en": "T3 Code 0.1.14 can move an unfinished task to another machine and shows usage again"
+  },
+  "short": {
+    "zh": "T3 Code 0.1.14",
+    "en": "T3 Code 0.1.14"
+  },
+  "summary": {
+    "zh": "Julius 宣布 T3 Code 0.1.14：可把进行中的 agent 会话连同本地改动一起挪到另一台机器继续。用量限制重新可见，方便 Antigravity 用户看到额度。移动端「最多快 3 倍」针对的是断线后恢复，不是所有操作都快三倍。12 月 3 日曾有「当天结束前补回用量」的预告，当时未单独核实是否已上线；今天这条是已发布版本。",
+    "en": "Julius announced T3 Code 0.1.14: an in-progress agent session, including local changes, can be moved to another machine and continued there. Usage limits are visible again, which matters for Antigravity users watching quota. A claim of up to 3 times faster on mobile refers to resume after a disconnect, not to every action. A 3 December note had promised to restore usage later that day and was not separately verified then; this event is the shipped release."
+  },
+  "brief": {
+    "zh": "T3 Code 0.1.14 可以把未完成的任务连同本地改动带到另一台机器继续，并重新显示用量限制。",
+    "en": "T3 Code 0.1.14 can move an unfinished task, including local changes, to another machine, and it shows usage limits again."
+  },
+  "why": {
+    "zh": "跨机器接上未完成的 agent 会话，并补回额度可见性，都是很具体的工作流问题。",
+    "en": "Continuing an unfinished agent session on another machine, and seeing remaining quota again, are concrete workflow problems."
+  },
+  "reported_on": "2026-12-06",
+  "primary_product": "t3-code",
+  "related_products": ["antigravity"],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/jullerino/status/2129312986062094424",
+      "label": {
+        "zh": "Julius：T3 Code 0.1.14，可在另一台机器继续",
+        "en": "Julius: T3 Code 0.1.14, continue on another machine"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-06",
+      "lang": "zh",
+      "path": "/2026/12/06/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "en",
+      "path": "/2026/12/06/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

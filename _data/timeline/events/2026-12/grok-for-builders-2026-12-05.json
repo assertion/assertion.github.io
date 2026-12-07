@@ -1,0 +1,63 @@
+{
+  "id": "grok-for-builders-2026-12-05",
+  "order": 4,
+  "title": {
+    "zh": "Grok 推出面向开发者和开源维护者的 Grok for Builders 计划",
+    "en": "Grok launches Grok for Builders, a program for developers and open-source maintainers"
+  },
+  "short": {
+    "zh": "Grok for Builders",
+    "en": "Grok for Builders"
+  },
+  "summary": {
+    "zh": "Eric Zakariasson 宣布 Grok for Builders：面向构建者、开发者和开源维护者。官方页写明可提前使用新模型和新功能，计划内的人会得到 Ultra，并有一条直接连到 Grok 团队的通道。Ultra 把 Grok Build、Grok API、Grok、Grok Bot 以及 X 上的权益放进同一个账号和同一份共享用量池。申请入口是 grok.com/builders。帖子里的 tokens 主要就是这套 Ultra 额度，不是另外一份未说明的赠送总量。",
+    "en": "Eric Zakariasson announced Grok for Builders, a program for builders, developers, and open-source maintainers. The official page says members get early access to new models and features, Ultra, and a direct channel to the Grok team. Ultra puts Grok Build, the Grok API, Grok, Grok Bot, and X benefits in one account and one shared usage pool. Apply at grok.com/builders. The tokens mentioned in the post are mainly this Ultra allowance, not a separate undisclosed grant."
+  },
+  "brief": {
+    "zh": "Grok 推出面向开发者和开源维护者的 Grok for Builders 计划：可提前体验，并获得包含 Grok Build 和 Grok Bot 的 Ultra 额度。",
+    "en": "Grok launched Grok for Builders, a program for developers and open-source maintainers, with early access and Ultra usage that covers Grok Build and Grok Bot."
+  },
+  "why": {
+    "zh": "把编码工具、API 和 Bot 打包给开发者，变成一条正式的申请通道。",
+    "en": "Packages the coding tool, API, and Bot for developers into a formal application path."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "cursor",
+  "related_products": ["grok-bot"],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ericzakariasson/status/2128904992685973913",
+      "label": {
+        "zh": "Eric Zakariasson：推出 Grok for Builders",
+        "en": "Eric Zakariasson: launching Grok for Builders"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://grok.com/builders",
+      "label": {
+        "zh": "官方申请页",
+        "en": "Official application page"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -103,6 +103,26 @@
         "zh": "2026-11-29 日报：官方宣布可在 Settings / Models / Orchestrator Settings 里自定义 Orchestrator 如何拆分工作，并建议用顶级模型做规划与审查，用更快更便宜的模型执行。这是 11 月 24 日已宣布的 Orchestrator 模型搭配的设置入口，不是另一次发布。",
         "en": "2026-11-29 digest: Officially, Settings / Models / Orchestrator Settings can customize how work is split, with a top-tier model for planning and review and a faster, cheaper model for execution. This is the settings entry for the Orchestrator pairing already announced on 24 November, not a second launch."
       }
+    },
+    {
+      "label": {
+        "zh": "周活跃用户 500 万，并再次全员重置 Gemini 配额",
+        "en": "5 million weekly actives, and another Gemini quota reset for everyone"
+      },
+      "note": {
+        "zh": "2026-12-06 日报：Antigravity 负责人 Varun Mohan 宣布周活跃用户达到 500 万，并为所有用户重置 Gemini 配额。500 万是官方公布的周活跃用户，不要理解成日活或付费用户。这是同一产品线上的又一次额度重置，不是新模型。",
+        "en": "2026-12-06 digest: Antigravity lead Varun Mohan said weekly active users reached 5 million, and reset Gemini quota for every user. The 5 million figure is official weekly actives, not daily actives or paid seats. This is another quota reset on the same product line, not a new model."
+      }
+    },
+    {
+      "label": {
+        "zh": "设置里可打开上下文和配额可视化",
+        "en": "Settings can show context and quota visualization"
+      },
+      "note": {
+        "zh": "2026-12-07 日报：Varun Mohan 宣布可在设置里打开上下文窗口用量和配额的可视化，并写明更大的上下文窗口并不等于更好的质量。这是额度相关的界面补充，不是又一次重置，也不把 DHH 的个人估价写进来。",
+        "en": "2026-12-07 digest: Varun Mohan said settings can show visualization of context-window usage and quota, and that a larger context window is not the same as better quality. This is a quota-related UI addition, not another reset, and DHH's personal valuation does not belong here."
+      }
     }
   ]
 }

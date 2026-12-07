@@ -1,0 +1,55 @@
+{
+  "id": "codex-svg-3d-plugin-2026-12-02",
+  "order": 5,
+  "title": {
+    "zh": "Codex 上线 SVG 与 3D Design 插件，可直接出可编辑图形和 3D 资产",
+    "en": "Codex ships an SVG and 3D Design plugin for editable graphics and 3D assets"
+  },
+  "short": {
+    "zh": "Codex 的 SVG 与 3D 插件",
+    "en": "Codex SVG and 3D plugin"
+  },
+  "summary": {
+    "zh": "OpenAIDevs 官方介绍 Codex 的 SVG & 3D Design 插件，强调可以直接产出可编辑图形和 3D 资产，并展示了它被用到机器人数据管线里的例子。这是可以在插件列表里核对的能力，不是路线图。",
+    "en": "OpenAIDevs officially introduced a Codex SVG and 3D Design plugin, emphasizing editable graphics and 3D assets, and showed an example in a robot-data pipeline. This is a capability that can be checked in the plugin list, not a roadmap item."
+  },
+  "brief": {
+    "zh": "Codex 上线 SVG 与 3D Design 插件，可直接产出可编辑图形和 3D 资产。",
+    "en": "Codex shipped an SVG and 3D Design plugin that can produce editable graphics and 3D assets directly."
+  },
+  "why": {
+    "zh": "把 Codex 当天放在前台的，不是新模型分数，而是一条可打开即用的设计资产能力。",
+    "en": "What Codex put in front that day was not a new model score, but a design-asset plugin you can open and use."
+  },
+  "reported_on": "2026-12-02",
+  "primary_product": "codex",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2127908766104621540",
+      "label": {
+        "zh": "OpenAIDevs：Codex 的 SVG 与 3D Design 插件",
+        "en": "OpenAIDevs: Codex SVG and 3D Design plugin"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-02",
+      "lang": "zh",
+      "path": "/2026/12/02/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-02",
+      "lang": "en",
+      "path": "/2026/12/02/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

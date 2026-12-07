@@ -1,0 +1,71 @@
+{
+  "id": "claude-security-github-action-2026-12-01",
+  "order": 2,
+  "title": {
+    "zh": "Claude Security 可作为 GitHub Action 审查 PR，并可阻止合并",
+    "en": "Claude Security can run as a GitHub Action, review PRs, and block merges"
+  },
+  "short": {
+    "zh": "Claude Security 进 CI",
+    "en": "Claude Security in CI"
+  },
+  "summary": {
+    "zh": "官方称，Claude Code 的安全插件现在可以作为 GitHub Action 运行：审查 PR、建议可提交的修复，也可以阻止合并。它仍是 beta。Action 不能走订阅登录，扫描可能很费 token，接入前要把成本和权限边界看清楚。",
+    "en": "Officially, the Claude Code security plugin can now run as a GitHub Action: it reviews pull requests, suggests committable fixes, and can block a merge. It is still in beta. The Action cannot use a subscription login, and scans can use many tokens, so cost and permission limits should be checked first."
+  },
+  "brief": {
+    "zh": "Claude Security 现可作为 GitHub Action 运行，审查 PR、建议可提交的修复，并可以阻止合并。该能力仍是 beta。",
+    "en": "Claude Security can now run as a GitHub Action to review pull requests, suggest committable fixes, and block merges. It is still in beta."
+  },
+  "why": {
+    "zh": "把已有的安全插件接到 CI，让审查和拦截合并成为一条可执行的产品路径。",
+    "en": "Hooks an existing security plugin into CI, so review and merge blocking are a product path, not only a local plugin."
+  },
+  "reported_on": "2026-12-01",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+      "label": {
+        "zh": "ClaudeDevs：可作为 GitHub Action 运行",
+        "en": "ClaudeDevs: can run as a GitHub Action"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2127487264725094540",
+      "label": {
+        "zh": "ClaudeDevs：beta 范围与限制",
+        "en": "ClaudeDevs: beta scope and limits"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://code.claude.com/docs/en/claude-security",
+      "label": {
+        "zh": "文档：Claude Security",
+        "en": "Docs: Claude Security"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-01",
+      "lang": "zh",
+      "path": "/2026/12/01/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "en",
+      "path": "/2026/12/01/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "minimax-m4-launch-2026-12-04",
+  "order": 1,
+  "title": {
+    "zh": "MiniMax 发布 M4：2.74 万亿参数的原生多模态 MoE，权重稍后开源",
+    "en": "MiniMax launches M4, a 2.74T native multimodal MoE, with weights to follow"
+  },
+  "short": {
+    "zh": "MiniMax 发布 M4",
+    "en": "MiniMax M4 launch"
+  },
+  "summary": {
+    "zh": "MiniMax 发布 M4：总参数 2.74 万亿，每 token 激活 660 亿，上下文 100 万 token。官方称新架构降低对 HBM 的依赖，可在更多种类的芯片上运行。API 定价为每百万输入 0.80 美元、输出 3.10 美元、缓存输入 0.05 美元，并称可到 100 TPS。模型已通过 API、M Plan 和 MiniMax Code 提供，随后也进入 OpenCode Go、OpenRouter 和 Vercel AI Gateway。官方明确说权重将在安全评估后开源，当时还不能写成已经开源。官方基准主要把它放在中文和开源模型的前沿，社区与 Neon、Opus 的对比不能当成全面超过闭源旗舰。12 月 7 日官方开源了文中提到的 MFlashKV，这是推理存储组件，不是模型权重发布。",
+    "en": "MiniMax launched M4: 2.74T total parameters, 66B active per token, and a 1M context. Officially, a new architecture reduces HBM dependence and can run on a wider range of chips. API pricing is $0.80 input, $3.10 output, and $0.05 cached input per million tokens, with a claim of up to 100 TPS. It shipped through the API, M Plan, and MiniMax Code, and later the same day reached OpenCode Go, OpenRouter, and Vercel AI Gateway. Officially, weights will follow after safety review; it was not open-weight at launch. Official agentic charts mainly place M4 at the frontier of Chinese and open models; community comparisons with Neon or Opus do not mean it beats closed flagships across the board. On 7 December the team open-sourced MFlashKV, the inference-storage component described in the launch, not the model weights."
+  },
+  "brief": {
+    "zh": "MiniMax 发布 M4：2.74 万亿总参数、660 亿激活、100 万上下文，已进入 API、MiniMax Code 和 OpenCode Go 等入口。官方称权重将稍后开源。",
+    "en": "MiniMax launched M4: 2.74T parameters, 66B active, and a 1M context, now in the API, MiniMax Code, and OpenCode Go. Officially, open weights will follow."
+  },
+  "why": {
+    "zh": "在国产和开源模型里，这是一次明确的规模上台阶，并且把跨芯片、少占 HBM、先提供 API 再开源权重写得很清楚。",
+    "en": "Among Chinese and open models, this is a clear step up in scale, with a stated path of less HBM, more chips, API first, and weights later."
+  },
+  "reported_on": "2026-12-04",
+  "primary_product": "minimax-m4",
+  "related_products": ["minimax-code", "opencode"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+      "label": {
+        "zh": "MiniMax 官方：介绍 M4",
+        "en": "MiniMax: introducing M4"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://www.minimax.io/blog/m4",
+      "label": {
+        "zh": "官方技术博客：MiniMax M4",
+        "en": "Official technical blog: MiniMax M4"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "label": {
+        "zh": "GitHub：MiniMax-M4（权重当时尚未发布）",
+        "en": "GitHub: MiniMax-M4, weights not yet released"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "开源 MFlashKV",
+        "en": "MFlashKV open-sourced"
+      },
+      "note": {
+        "zh": "2026-12-07 日报：MiniMax 开源 MFlashKV，把大部分 KV cache 放到 SSD 上。这是 M4 发布时已经描述过的推理存储路径，不是模型权重发布，也不是一次新的模型发版。数字来自厂商自己的说明。",
+        "en": "2026-12-07 digest: MiniMax open-sourced MFlashKV, which places most of the KV cache on SSD. This is the inference-storage path already described at the M4 launch, not a weight release or a new model. The figures are the vendor's own."
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-04",
+      "lang": "zh",
+      "path": "/2026/12/04/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "en",
+      "path": "/2026/12/04/ai-twitter-hots-en"
+    }
+  ]
+}

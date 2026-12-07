@@ -1,0 +1,63 @@
+{
+  "id": "devin-aws-transform-2026-12-03",
+  "order": 5,
+  "title": {
+    "zh": "Devin 进入 AWS Transform，在遗留系统现代化流水线里改代码并开 PR",
+    "en": "Devin joins AWS Transform to change code and open PRs in a modernization pipeline"
+  },
+  "short": {
+    "zh": "Devin 进入 AWS Transform",
+    "en": "Devin in AWS Transform"
+  },
+  "summary": {
+    "zh": "Cognition 宣布 Devin 进入 AWS Transform：AWS Transform 负责把遗留代码现代化，Devin 接着做让它在 AWS 上真正跑起来的工作。可在 Transform 控制台的任务聊天里开 Devin 会话，读取转换报告和更新后的代码，改代码、跑测试并提交 pull request；审查和合并仍由人来做。使用前提包括开通 AWS Transform custom agents、已有 Devin 订阅并接好仓库，以及在 AWS Marketplace 订阅 Devin for AWS Transform。",
+    "en": "Cognition said Devin now works in AWS Transform: Transform modernizes legacy code, and Devin follows up so it actually runs on AWS. You can start a Devin session from the task chat in the Transform console; it reads the conversion report and updated code, changes code, runs tests, and opens a pull request. Review and merge stay with a person. Prerequisites include AWS Transform custom agents, an existing Devin subscription with the repo connected, and Devin for AWS Transform on the AWS Marketplace."
+  },
+  "brief": {
+    "zh": "Devin 进入 AWS Transform：可在控制台任务聊天里开会话，读取转换报告、改代码、跑测试并提交 pull request，审查和合并仍由人来做。",
+    "en": "Devin joined AWS Transform. A session can start from the console task chat, read the conversion report, change code, run tests, and open a PR. Review and merge stay with a person."
+  },
+  "why": {
+    "zh": "把同一只编码 agent 放进企业遗留系统现代化的流水线，但发布权仍在工程师手里。",
+    "en": "Puts the same coding agent into an enterprise modernization pipeline, while release decisions stay with engineers."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2128278587392262504",
+      "label": {
+        "zh": "Cognition：Devin 进入 AWS Transform",
+        "en": "Cognition: Devin in AWS Transform"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://devin.ai/blog/devin-in-aws-transform",
+      "label": {
+        "zh": "官方博客：Devin in AWS Transform",
+        "en": "Official blog: Devin in AWS Transform"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

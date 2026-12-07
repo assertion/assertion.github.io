@@ -1,0 +1,55 @@
+{
+  "id": "minimax-code-advisor-mode-2026-12-06",
+  "order": 4,
+  "title": {
+    "zh": "MiniMax Code 上线 Advisor Mode：Flash 执行，旗舰模型只做纠偏",
+    "en": "MiniMax Code ships Advisor Mode, with Flash doing the work and a flagship model stepping in to correct"
+  },
+  "short": {
+    "zh": "MiniMax Code Advisor Mode",
+    "en": "MiniMax Code Advisor Mode"
+  },
+  "summary": {
+    "zh": "MiniMax Code 官方宣布 Advisor Mode：由更便宜的 Flash 跑全程，旗舰模型只做纠偏。官方数字和长文里的失败案例值得对照，但它们还不是独立基准，不要把步数或费用差写进 brief。这不是再发一个更大的模型，而是产品里的一种模式。M4 已在 12 月 4 日单独记录。",
+    "en": "MiniMax Code officially announced Advisor Mode: a cheaper Flash model runs the session, and a flagship model steps in only to correct. Official figures and failure cases in the long post are worth reading, but they are not an independent benchmark, so step counts and cost deltas stay out of the brief. This is a product mode, not a larger model release. M4 was already recorded on 4 December."
+  },
+  "brief": {
+    "zh": "MiniMax Code 上线 Advisor Mode：由 Flash 执行全程，旗舰模型只在需要时纠偏。",
+    "en": "MiniMax Code shipped Advisor Mode, in which Flash runs the session and a flagship model steps in only to correct."
+  },
+  "why": {
+    "zh": "把「便宜模型跑全程、旗舰模型偶尔看一眼」做成了产品里的一种模式。",
+    "en": "Turns cheap-model-runs-the-session, flagship-glances-when-needed into a mode in the product."
+  },
+  "reported_on": "2026-12-06",
+  "primary_product": "minimax-code",
+  "related_products": ["minimax-m4"],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/MiniMax_Code/status/2129132865522933774",
+      "label": {
+        "zh": "MiniMax Code：Advisor Mode",
+        "en": "MiniMax Code: Advisor Mode"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-06",
+      "lang": "zh",
+      "path": "/2026/12/06/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "en",
+      "path": "/2026/12/06/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "rex-public-launch-2026-12-04",
+  "order": 2,
+  "title": {
+    "zh": "Rex 现已公开发布：让任意机器用起来像 localhost",
+    "en": "Rex is now publicly available, to make any machine feel like localhost"
+  },
+  "short": {
+    "zh": "Rex 公开发布",
+    "en": "Rex public launch"
+  },
+  "summary": {
+    "zh": "Mitchell Hashimoto 宣布 Rex 现已公开发布，目标是让世界上任意一台机器用起来都像 localhost。他写明客户端目前是 macOS 和 iOS，Windows 和 Linux 客户端仍在测试；服务器面向 Linux、FreeBSD 和 Windows。产品站点补充：会话可在本机或远程 Rex Server 上断开后续跑，并提供 rex run、rex wait、rex capture、rex send、rex events 等命令给 agent 和脚本使用。这与 11 月 28 日登上 App Store、以及 12 月 3 日谈架构和测试者规模不是同一条叶子：今天是产品正式向公众开放。站点首页的平台列表若与发帖不一致，以当天发帖为准。",
+    "en": "Mitchell Hashimoto announced that Rex is now publicly available, to make any machine in the world feel like localhost. He said clients are on macOS and iOS now, with Windows and Linux clients still in testing, and servers for Linux, FreeBSD, and Windows. The product site adds that sessions can keep running on a local or remote Rex Server after disconnect, and offers commands such as rex run, wait, capture, send, and events for agents and scripts. This is not the same leaf as the 28 November App Store listing or the 3 December architecture note: today is the public launch. If the site's platform list disagrees with the post, the post is the source of truth."
+  },
+  "brief": {
+    "zh": "Rex 现已公开发布，目标是让任意机器用起来像 localhost。客户端目前是 macOS 和 iOS，Windows 和 Linux 客户端仍在测试。",
+    "en": "Rex is now publicly available, aiming to make any machine feel like localhost. Clients are on macOS and iOS; Windows and Linux clients are still in testing."
+  },
+  "why": {
+    "zh": "从测试者阶段走到公开发布，并让编码 agent 可以用一组命令驱动远程终端。",
+    "en": "It moves from a tester phase to a public launch, and gives coding agents a command set for a remote terminal."
+  },
+  "reported_on": "2026-12-04",
+  "primary_product": "rex",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/mitchellh/status/2128542537535365125",
+      "label": {
+        "zh": "Mitchell Hashimoto：Rex 现已公开发布",
+        "en": "Mitchell Hashimoto: Rex is now publicly available"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://www.superlogical.com/rex",
+      "label": {
+        "zh": "Rex 产品站点",
+        "en": "Rex product site"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-04",
+      "lang": "zh",
+      "path": "/2026/12/04/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "en",
+      "path": "/2026/12/04/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

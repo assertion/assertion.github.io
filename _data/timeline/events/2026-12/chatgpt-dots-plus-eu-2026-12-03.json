@@ -1,0 +1,63 @@
+{
+  "id": "chatgpt-dots-plus-eu-2026-12-03",
+  "order": 3,
+  "title": {
+    "zh": "Dots 进入 ChatGPT Plus 并覆盖欧盟，应用同时改版",
+    "en": "Dots reaches ChatGPT Plus and the EU, and the ChatGPT app is redesigned"
+  },
+  "short": {
+    "zh": "Dots 进入 Plus 与欧盟",
+    "en": "Dots on Plus and in the EU"
+  },
+  "summary": {
+    "zh": "OpenAI 宣布 Dots 已包含在全球 Plus、Pro、Business 和 Enterprise 方案中，并向欧盟、英国、冰岛、挪威、瑞士和列支敦士登扩大可用范围。官方把它定位为会主动做事的个人助手。萨姆·奥特曼同时提到 ChatGPT 应用改版。实际能连接哪些应用、会不会自作主张，仍以账号里已打开的权限为准。",
+    "en": "OpenAI said Dots is included with Plus, Pro, Business, and Enterprise worldwide, and expanded availability to the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Officially it is a proactive personal assistant. Sam Altman also mentioned a ChatGPT app redesign. Which apps it can reach, and how much it acts on its own, still depends on the permissions already on in the account."
+  },
+  "brief": {
+    "zh": "Dots 现已包含在全球 ChatGPT Plus 及更高档位中，并覆盖欧盟等地；ChatGPT 应用同时改版。",
+    "en": "Dots is now included with ChatGPT Plus and higher plans worldwide, including the EU and nearby countries. The ChatGPT app was redesigned at the same time."
+  },
+  "why": {
+    "zh": "把会持续盯事情的助手，从更高档位或部分地区，推进到了普通 Plus 用户和欧盟用户。",
+    "en": "Moves a helper that keeps watching work from higher tiers or limited regions into ordinary Plus seats and the EU."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "chatgpt-work",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2128136924430991456",
+      "label": {
+        "zh": "OpenAI：Dots 进入 Plus 等方案并覆盖欧盟",
+        "en": "OpenAI: Dots on Plus and in the EU"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "label": {
+        "zh": "官方博客：把 Dots 带给更多 ChatGPT 用户",
+        "en": "Official blog: bringing Dots to more people in ChatGPT"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

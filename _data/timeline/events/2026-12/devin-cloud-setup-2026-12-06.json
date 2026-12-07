@@ -1,0 +1,63 @@
+{
+  "id": "devin-cloud-setup-2026-12-06",
+  "order": 2,
+  "title": {
+    "zh": "Devin 推出 /cloud-setup：一条命令把本地环境带到云端",
+    "en": "Devin ships /cloud-setup, a command that takes a local environment to the cloud"
+  },
+  "short": {
+    "zh": "Devin /cloud-setup",
+    "en": "Devin /cloud-setup"
+  },
+  "summary": {
+    "zh": "官方介绍 /cloud-setup，把本机调好的 agent 环境和 Devin Cloud 接起来，并兼容一批主流本地 agent 的目录和规则文件。文档写明：有些内容发送前仍留在本地，密钥需单独勾选。适合已经在本地用 Claude Code 或 Codex、又想把同一套技能和规则搬到云端会话的人。",
+    "en": "Officially, /cloud-setup connects a tuned local agent environment to Devin Cloud, and it understands directories and rules files from several popular local agents. The docs say some content stays local until send, and secrets must be selected explicitly. This is aimed at people already on Claude Code or Codex locally who want the same skills and rules in a cloud session."
+  },
+  "brief": {
+    "zh": "Devin 推出 /cloud-setup，可用一条命令把本机的 agent 环境和规则带到 Devin Cloud；密钥需单独勾选，部分内容发送前仍留在本地。",
+    "en": "Devin shipped /cloud-setup, a command that can take a local agent environment and its rules to Devin Cloud. Secrets must be opted in; some content stays local until send."
+  },
+  "why": {
+    "zh": "把笔记本上调好的技能和规则，和云端会话接起来，而不必重新配一套环境。",
+    "en": "Connects skills and rules already tuned on a laptop to a cloud session, without setting the environment up again."
+  },
+  "reported_on": "2026-12-06",
+  "primary_product": "devin",
+  "related_products": ["claude-code", "codex"],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/devindevelopers/status/2129055548788117924",
+      "label": {
+        "zh": "Devin 开发者：介绍 /cloud-setup",
+        "en": "Devin developers: introducing /cloud-setup"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://docs.devin.ai/work-with-devin/cloud-setup",
+      "label": {
+        "zh": "文档：cloud-setup",
+        "en": "Docs: cloud-setup"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-06",
+      "lang": "zh",
+      "path": "/2026/12/06/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "en",
+      "path": "/2026/12/06/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
