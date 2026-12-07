@@ -1,0 +1,63 @@
+{
+  "id": "grok-build-pqc-project-2026-12-05",
+  "order": 5,
+  "title": {
+    "zh": "Grok Build 用 Project 模板协助迁移到后量子密码",
+    "en": "Grok Build offers a Project template to help migrate to post-quantum cryptography"
+  },
+  "short": {
+    "zh": "后量子迁移模板",
+    "en": "Post-quantum migration template"
+  },
+  "summary": {
+    "zh": "Grok Build 官方称，已做一个自定义 Project，按 NSA 的六项行动审计代码库并打开修复用的 PR。新闻稿日期为 12 月 4 日。已付费的 Teams 和 Enterprise 组织，若从新的 Post-Quantum Upgrade Project 模板启动项目，每个组织可获得一次性 1000 美元积分，用于该项目内的 Grok 模型用量，不是对所有用户自动到账。Security Review 会检查削弱后量子保护的 PR，Vulnerability Remediation 会扫描仓库并给出补丁建议。这是编码工具里的项目模板，不要把它写成密码学弱点的披露本身。",
+    "en": "Grok Build said it made a custom Project that audits a codebase against the NSA's six actions and opens fix-up PRs. The press note is dated 4 December. Paid Teams and Enterprise orgs that start from the new Post-Quantum Upgrade Project template can receive a one-time $1,000 credit per organization for Grok model usage in that project; it is not credited to every user automatically. Security Review can flag PRs that weaken post-quantum protections, and Vulnerability Remediation can scan a repo and suggest patches. This is a project template in a coding tool, not a disclosure of a cryptographic weakness itself."
+  },
+  "brief": {
+    "zh": "Grok Build 提供后量子迁移 Project 模板，可按 NSA 的行动项审计代码库并打开修复 PR。符合条件的付费组织可获得一次性项目积分。",
+    "en": "Grok Build shipped a post-quantum migration Project template that can audit a repo against NSA actions and open fix-up PRs. Eligible paid orgs can get a one-time project credit."
+  },
+  "why": {
+    "zh": "把「立刻迁移」的安全倡议，收成了编码工具里一条可执行的项目模板。",
+    "en": "Turns a migrate-now security advisory into an executable project template inside a coding tool."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "cursor",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2129007832523792545",
+      "label": {
+        "zh": "Grok Build：后量子迁移 Project",
+        "en": "Grok Build: post-quantum migration Project"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://grok.com/news/post-quantum-migration-with-grok-build",
+      "label": {
+        "zh": "官方新闻稿",
+        "en": "Official press note"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

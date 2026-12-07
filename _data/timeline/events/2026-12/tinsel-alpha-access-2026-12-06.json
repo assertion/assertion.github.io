@@ -1,0 +1,75 @@
+{
+  "id": "tinsel-alpha-access-2026-12-06",
+  "order": 1,
+  "title": {
+    "zh": "Tinsel Alpha 上线：面向编码 agent 的隐身小模型，当前限时免费",
+    "en": "Tinsel Alpha arrives, a stealth small model for coding agents, free for a limited time"
+  },
+  "short": {
+    "zh": "Tinsel Alpha 限时免费",
+    "en": "Tinsel Alpha limited free access"
+  },
+  "summary": {
+    "zh": "OpenRouter 宣布 stealth/tinsel-alpha 面向大量编码和工具调用，上下文 100 万 token，当前在 OpenRouter、OpenCode 和 Vercel AI Gateway 上免费。开发方未公布，也不是开放权重，不支持 Zero Data Retention。免费期只有「接下来几天」或「隐身期间」这种模糊表述。适合试重复性的改代码和工具调用，不适合把敏感代码送进去。这不是一次已确认的模型首发厂商发布，只记录当前可核对的通路和限制。",
+    "en": "OpenRouter announced stealth/tinsel-alpha, a small model aimed at heavy coding and tool use, with a 1M context, currently free on OpenRouter, OpenCode, and Vercel AI Gateway. The developer is undisclosed, weights are not open, and Zero Data Retention is not supported. The free window is only described loosely as the next few days or the stealth period. It is reasonable to try on repetitive edits and tool calls, not on sensitive code. This records currently checkable access and limits, not a named-vendor model debut."
+  },
+  "brief": {
+    "zh": "Tinsel Alpha 作为隐身小模型出现在 OpenRouter、OpenCode 和 Vercel AI Gateway，当前限时免费。开发方未公布，不是开放权重，也不支持 Zero Data Retention。",
+    "en": "Tinsel Alpha appeared as a stealth model on OpenRouter, OpenCode, and Vercel AI Gateway, free for now. The vendor is undisclosed; weights are not open, and ZDR is unsupported."
+  },
+  "why": {
+    "zh": "三条常用通路同时出现一个面向编码子任务的免费隐身模型，但 anonymized 供应和数据保留限制必须写清楚。",
+    "en": "A free stealth model for coding subtasks showed up on three common routes, but the unnamed vendor and data-retention limits have to stay visible."
+  },
+  "reported_on": "2026-12-06",
+  "primary_product": "tinsel-alpha",
+  "related_products": ["opencode"],
+  "kind": "access",
+  "lifecycle": "announced",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenRouter/status/2129023077044670466",
+      "label": {
+        "zh": "OpenRouter：stealth/tinsel-alpha",
+        "en": "OpenRouter: stealth/tinsel-alpha"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "label": {
+        "zh": "OpenRouter 模型页",
+        "en": "OpenRouter model page"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "label": {
+        "zh": "Vercel 更新说明",
+        "en": "Vercel changelog"
+      }
+    }
+  ],
+  "notes": {
+    "zh": "开发方未公布，免费窗口表述模糊，而且不支持 Zero Data Retention。不要把这条写成一次已确认厂商的模型首发。",
+    "en": "The vendor is undisclosed, the free window is vaguely stated, and Zero Data Retention is not supported. Do not record this as a named-vendor model debut."
+  },
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-06",
+      "lang": "zh",
+      "path": "/2026/12/06/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-06",
+      "lang": "en",
+      "path": "/2026/12/06/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

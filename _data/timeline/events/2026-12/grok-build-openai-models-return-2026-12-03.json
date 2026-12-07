@@ -1,0 +1,90 @@
+{
+  "id": "grok-build-openai-models-return-2026-12-03",
+  "order": 1,
+  "title": {
+    "zh": "OpenAI 与 SpaceX 达成新协议，GPT 6 家族重回 Grok Build",
+    "en": "OpenAI and SpaceX reach a new agreement, and the GPT 6 family returns to Grok Build"
+  },
+  "short": {
+    "zh": "OpenAI 模型重回 Grok Build",
+    "en": "OpenAI models return to Grok Build"
+  },
+  "summary": {
+    "zh": "OpenAI 称已与 SpaceX 达成新协议，模型继续留在这款原名 Cursor 的编程工具里，并向更多开发者和企业开放 Astra；协议加强对模型及其输出用途的保护。Grok Build 官方同步宣布，整个 GPT 6 家族现已可用，包括 Astra 和 Sol 6.2，并承诺继续支持第三方模型。背景是 8 月拟议 11 月 12 日停供、后来延期，这次新协议把停供计划收了回去。财务条款未公开。12 月 4 日的日报补充：新订阅里第三方模型不再计入每周包含用量，Premium 及以上需从预付积分按 API 标价扣除；Plus 不含第三方模型；旧版套餐仍可能有单独的 Other Models 用量。",
+    "en": "OpenAI said it reached a new agreement with SpaceX so its models stay in the coding tool formerly called Cursor, and Astra will be opened to more developers and companies. The agreement adds stronger protections on how the models and their outputs may be used. Grok Build said the full GPT 6 family is available, including Astra and Sol 6.2, and that third-party models remain supported. In August, OpenAI had planned to cut off Cursor on 12 November, then extended access; this agreement walks that cutoff back. Financial terms were not disclosed. The 4 December digest added that new subscriptions no longer include non-Grok models in the weekly pool: Premium and above pay API list prices from prepaid credit; Plus has no third-party models; legacy plans may still have a separate Other Models allowance."
+  },
+  "brief": {
+    "zh": "OpenAI 与 SpaceX 达成新协议，GPT 6 家族（含 Astra、Sol 6.2）重回 Grok Build。新订阅里第三方模型需另付预付积分，不计入每周包含用量。",
+    "en": "OpenAI and SpaceX reached a new agreement, and the GPT 6 family, including Astra and Sol 6.2, returns to Grok Build. On new plans, third-party models use prepaid credit."
+  },
+  "why": {
+    "zh": "模型重新可用，并不等于已经包含在订阅配额里；这对还在用这款原 Cursor 工具的人是一次可核对的供应和计费变化。",
+    "en": "Availability is not the same as being included in a subscription quota. That is a concrete supply and billing change for people still on the former Cursor tool."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "cursor",
+  "related_products": ["gpt-6-2", "openai"],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "label": {
+        "zh": "OpenAI：与 SpaceX 达成新协议",
+        "en": "OpenAI: a new agreement with SpaceX"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2128274521883054094",
+      "label": {
+        "zh": "Grok Build：GPT 6 家族现已可用",
+        "en": "Grok Build: the GPT 6 family is available"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+      "label": {
+        "zh": "OpenAI 声明更新：对 Cursor 被收购后的决定",
+        "en": "OpenAI statement update: the decision on Cursor after its acquisition"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://grok.com/help/account-and-billing/pricing",
+      "label": {
+        "zh": "官方文档：定价与方案",
+        "en": "Official docs: pricing and plans"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "第三方模型需预付积分",
+        "en": "Third-party models need prepaid credit"
+      },
+      "note": {
+        "zh": "2026-12-04 日报：新的 The X Subscription 每周用量池只覆盖 Grok Build 自家模型。第三方模型（文档举例包括 Claude、Gemini）不在其中；Premium 及以上按 API 标价从预付积分扣除，Plus 不含第三方模型。仍在旧版套餐上的订户，可继续使用单独的 Other Models 用量，直到改套餐或取消。这是模型重回之后的计费补充，不是又一次模型上架。",
+        "en": "2026-12-04 digest: the weekly pool on the new X Subscription covers Grok Build's own models only. Third-party models, including Claude and Gemini in the docs, are outside that pool. Premium and above pay API list prices from prepaid credit; Plus has no third-party models. Legacy subscribers can keep a separate Other Models allowance until they change or cancel the plan. This is a billing sequel to the models returning, not a second listing."
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ]
+}

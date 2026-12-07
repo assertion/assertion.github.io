@@ -1,0 +1,63 @@
+{
+  "id": "agentrun-cloud-launch-2026-12-03",
+  "order": 6,
+  "title": {
+    "zh": "AgentRun Cloud 上线：运行时、模型和计算都可替换",
+    "en": "AgentRun Cloud launches, with swappable runtimes, models, and compute"
+  },
+  "short": {
+    "zh": "AgentRun Cloud 上线",
+    "en": "AgentRun Cloud launch"
+  },
+  "summary": {
+    "zh": "AJ Asver 宣布 AgentRun Cloud 上线，并称由多家合作方提供总额 100 万美元的积分。产品强调三层可替换：运行时可选 Codex、Claude、Pi、Cursor、OpenCode 和 Goose 等；模型不绑定单一提供商；计算资源有多种沙箱、GPU 或手机可选。可以自托管，也可以用云端。积分总额是官方宣布的数字，每人能领多少、有效期多久要以领取页为准，不写入 brief。",
+    "en": "AJ Asver announced that AgentRun Cloud is live, with partners contributing $1 million in credits in total. The product stresses three swappable layers: runtimes such as Codex, Claude, Pi, Cursor, OpenCode, and Goose; models that are not locked to one provider; and compute choices across sandboxes, GPUs, or phones. It can be self-hosted or used in the cloud. The credit total is the official figure; how much each person can claim, and for how long, should be checked on the claim page and stays out of the brief."
+  },
+  "brief": {
+    "zh": "AgentRun Cloud 上线，运行时、模型和计算资源都可以替换；可自托管，也可以用官方云端。",
+    "en": "AgentRun Cloud launched with swappable runtimes, models, and compute. It can be self-hosted or used on the official cloud."
+  },
+  "why": {
+    "zh": "把编码 agent 常见的运行时、模型和沙箱锁定，收成可替换的配置。",
+    "en": "Turns the usual lock-in around runtime, model, and sandbox into replaceable configuration."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "agentrun",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_aj/status/2128189133357007234",
+      "label": {
+        "zh": "AJ Asver：AgentRun Cloud 上线",
+        "en": "AJ Asver: AgentRun Cloud is live"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://agentrun.ai",
+      "label": {
+        "zh": "AgentRun 产品站点",
+        "en": "AgentRun product site"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

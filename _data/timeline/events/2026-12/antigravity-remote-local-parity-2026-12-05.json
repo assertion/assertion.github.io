@@ -1,0 +1,71 @@
+{
+  "id": "antigravity-remote-local-parity-2026-12-05",
+  "order": 6,
+  "title": {
+    "zh": "Antigravity 让远程 agent 向本地体验靠拢，并可用 Chrome 盯 Core Web Vitals",
+    "en": "Antigravity moves remote agents closer to the local experience, and can watch Core Web Vitals in Chrome"
+  },
+  "short": {
+    "zh": "远程 agent 周末更新",
+    "en": "Remote agent weekend update"
+  },
+  "summary": {
+    "zh": "官方称无论 agent 跑在本地还是远程，都在把体验拉得更接近。这次周末更新包括：云端沙箱里的交互式终端、Git 集成、按仓库或项目的 setup script、80 多个新插件、自带凭证、浏览器使用、上传自己的 skills、定时自动化，以及在共享看板上拉起并行云端 agent 的 /swarm。同一天还介绍了面向 agent 的 Chrome DevTools：可在 Chrome 里追踪线上站点，定位瓶颈，改代码，再测到 Core Web Vitals 通过。这是远程开发环境补齐，不是新模型发布。",
+    "en": "Officially, Antigravity is pulling the local and remote agent experiences closer together. The weekend update includes an interactive terminal in the cloud sandbox, Git integration, per-repo or per-project setup scripts, more than 80 new plugins, bring-your-own credentials, browser use, uploading your own skills, scheduled automations, and /swarm for parallel cloud agents on a shared board. The same day it introduced Chrome DevTools for agents: trace a live site in Chrome, find bottlenecks, change code, and retest until Core Web Vitals pass. This is remote-environment parity, not a new model."
+  },
+  "brief": {
+    "zh": "Antigravity 的远程 agent 补上了终端、Git、浏览器、定时任务和 /swarm 等能力，并向本地体验靠拢；也可用 Chrome DevTools 跟踪 Core Web Vitals。",
+    "en": "Antigravity's remote agents gained a terminal, Git, browser use, scheduled tasks, and /swarm, closer to the local experience. They can also use Chrome DevTools for Core Web Vitals."
+  },
+  "why": {
+    "zh": "把远程会话补成更接近本地的开发环境，浏览器、Git、定时任务和并行工人会直接改变用法。",
+    "en": "Fills in the remote session so it is closer to a local dev environment. Browser, Git, schedules, and parallel workers change how the product is used."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2129018695574077667",
+      "label": {
+        "zh": "Antigravity：远程与本地体验对齐",
+        "en": "Antigravity: aligning remote and local experience"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2129020812846125450",
+      "label": {
+        "zh": "Mohan：周末大更新",
+        "en": "Mohan: a large weekend update"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2128950191965266342",
+      "label": {
+        "zh": "Antigravity：用 Chrome DevTools 优化 Core Web Vitals",
+        "en": "Antigravity: Chrome DevTools for Core Web Vitals"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

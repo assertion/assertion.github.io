@@ -1,0 +1,63 @@
+{
+  "id": "devin-cloud-gpu-2026-12-03",
+  "order": 4,
+  "title": {
+    "zh": "Devin 云端虚拟机用上独占 NVIDIA T4 GPU",
+    "en": "Devin cloud VMs get a dedicated NVIDIA T4 GPU"
+  },
+  "short": {
+    "zh": "Devin 用上 GPU",
+    "en": "Devin gets a GPU"
+  },
+  "summary": {
+    "zh": "Cognition 宣布 Devin 的云端虚拟机现在有了 GPU。官方博客写于 12 月 2 日：可在 Devin Cloud 里直接使用 NVIDIA T4，用于图形、游戏开发、机器学习或科学计算；每台 GPU 虚拟机独占一张真正的 T4，做法是 PCI passthrough，不是模拟卡或共享卡。此前除了 Mac 之外，云端虚拟机没有硬件加速图形。他们同时推出面向独立游戏开发者的积分计划，申请条件和是否仍开放要以官网为准。积分数字不写入 brief。",
+    "en": "Cognition said Devin's cloud VMs now have GPUs. The official blog, dated 2 December, says NVIDIA T4 is available in Devin Cloud for graphics, game development, machine learning, or scientific computing. Each GPU VM gets a real dedicated T4 via PCI passthrough, not a simulated or shared card. Except on Mac, Devin's cloud VMs previously had no hardware-accelerated graphics. A credits program for indie game developers shipped at the same time; eligibility and whether it is still open should be checked on the official site. Credit amounts stay out of the brief."
+  },
+  "brief": {
+    "zh": "Devin 的云端虚拟机现可通过 PCI passthrough 使用独占的 NVIDIA T4，用于图形、游戏、机器学习或科学计算。",
+    "en": "Devin cloud VMs can now use a dedicated NVIDIA T4 via PCI passthrough, for graphics, games, machine learning, or scientific computing."
+  },
+  "why": {
+    "zh": "编码 agent 若不能看见画面，做游戏和图形应用时会在最后一公里停住；独占 GPU 把「写、跑、看、再改」补完。",
+    "en": "If a coding agent cannot see the screen, game and graphics work stalls at the last mile. A dedicated GPU closes the write-run-see-edit loop."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2128179682491486613",
+      "label": {
+        "zh": "Cognition：Devin 用上了 GPU",
+        "en": "Cognition: Devin gets a GPU"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://devin.ai/blog/devin-gets-a-gpu",
+      "label": {
+        "zh": "官方博客：Devin Gets a GPU",
+        "en": "Official blog: Devin Gets a GPU"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

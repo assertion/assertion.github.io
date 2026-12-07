@@ -1,0 +1,79 @@
+{
+  "id": "aws-ai-factories-onprem-2026-12-03",
+  "order": 2,
+  "title": {
+    "zh": "AWS AI Factories 可在企业数据中心通过 Bedrock 运行 Claude 与 OpenAI 模型",
+    "en": "AWS AI Factories can run Claude and OpenAI models on-premises through Bedrock"
+  },
+  "short": {
+    "zh": "AWS 机房里跑前沿模型",
+    "en": "Frontier models in customer datacenters"
+  },
+  "summary": {
+    "zh": "Anthropic 和 OpenAI 官方宣布，在获批区域内，客户可通过 AWS AI Factories，在自己的数据中心运行 Claude 和 OpenAI 模型：客户提供机房、电力和制冷，AWS 建设和运维，API 仍是 Amazon Bedrock，推理留在客户边界内。AWS 说明面向有严格安全、监管和数据主权要求的负载，并提到 Nitro 对运维人员和模型提供方的访问限制。这不是下载权重自行部署；可用区域、机型和价格需单独确认。Fable 等模型的访问因地区而异。",
+    "en": "Anthropic and OpenAI said that, in approved regions, customers can run Claude and OpenAI models in their own datacenters through AWS AI Factories: the customer provides space, power, and cooling; AWS builds and operates the infrastructure; the API is still Amazon Bedrock; inference stays inside the customer's boundary. AWS described this for workloads with strict security, regulatory, and data-sovereignty needs, and cited Nitro limits on operator and provider access. This is not a self-serve weight download. Regions, instance types, and pricing need a separate confirmation. Access to models such as Fable varies by geography."
+  },
+  "brief": {
+    "zh": "Claude 和 OpenAI 模型现可通过 AWS AI Factories，在企业自己的数据中心经 Amazon Bedrock 运行；AWS 负责建设和运维，推理留在客户机房。",
+    "en": "Claude and OpenAI models can now run in a customer's datacenter via AWS AI Factories and Bedrock. AWS builds and operates the stack, and inference stays on-premises."
+  },
+  "why": {
+    "zh": "给不能把提示词送出边界的团队，提供了一条既不是公共云推理、也不是自己部署权重的落地方式。",
+    "en": "Gives teams that cannot send prompts outside their boundary a path that is neither public-cloud inference nor a self-managed weight deploy."
+  },
+  "reported_on": "2026-12-03",
+  "primary_product": "claude",
+  "related_products": ["openai"],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "label": {
+        "zh": "Claude：通过 AWS AI Factories 在本地运行",
+        "en": "Claude: run on premises via AWS AI Factories"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2128193948124619259",
+      "label": {
+        "zh": "OpenAI：模型可在客户数据中心运行",
+        "en": "OpenAI: models can run in customer datacenters"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "label": {
+        "zh": "Anthropic 说明：经 AWS AI Factories 在本地运行 Claude",
+        "en": "Anthropic: run Claude on premises via AWS AI Factories"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "label": {
+        "zh": "AWS What's New：把前沿模型带进客户数据中心",
+        "en": "AWS What's New: frontier models in customer datacenters"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-03",
+      "lang": "zh",
+      "path": "/2026/12/03/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-03",
+      "lang": "en",
+      "path": "/2026/12/03/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

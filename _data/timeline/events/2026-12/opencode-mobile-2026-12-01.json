@@ -1,0 +1,63 @@
+{
+  "id": "opencode-mobile-2026-12-01",
+  "order": 5,
+  "title": {
+    "zh": "OpenCode Mobile 上线：用手机遥控电脑上的会话",
+    "en": "OpenCode Mobile ships, to remote a session that is running on your computer"
+  },
+  "short": {
+    "zh": "OpenCode 手机端",
+    "en": "OpenCode Mobile"
+  },
+  "summary": {
+    "zh": "官方发布 iPhone 和 Android 应用，并指向 opencode.ai/mobile。按产品页说明，它是电脑上 OpenCode 的遥控器，不是在手机上独立跑完整开发环境：可在手机上查看和接管会话，也可以呼叫一个会话、用语音跟 agent 说话。连接方式是在电脑上运行 opencode pair --remote，用一次性链接或二维码配对。",
+    "en": "Officially, iPhone and Android apps were pushed forward, pointing at opencode.ai/mobile. The product page presents OpenCode Mobile as a remote for OpenCode on your computer, not a full coding environment on the phone: you can inspect and take over a session, call into one, and talk to the agent by voice. Pairing is via opencode pair --remote on the computer, with a one-time link or QR code."
+  },
+  "brief": {
+    "zh": "OpenCode 推出 iPhone 和 Android 应用，用来远程查看和接管电脑上的会话，而不是在手机上独立跑完整的开发环境。",
+    "en": "OpenCode shipped iPhone and Android apps for inspecting and taking over a session on your computer, not for running a full coding environment on the phone."
+  },
+  "why": {
+    "zh": "把离开工位之后盯进度、补一句指令，收成了官方的手机遥控产品。",
+    "en": "Turns watching progress and sending a follow-up after you leave the desk into an official phone remote."
+  },
+  "reported_on": "2026-12-01",
+  "primary_product": "opencode",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2127483593572139374",
+      "label": {
+        "zh": "OpenCode：iPhone 和 Android",
+        "en": "OpenCode: iPhone and Android"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://opencode.ai/mobile",
+      "label": {
+        "zh": "产品页：OpenCode Mobile",
+        "en": "Product page: OpenCode Mobile"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-01",
+      "lang": "zh",
+      "path": "/2026/12/01/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "en",
+      "path": "/2026/12/01/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

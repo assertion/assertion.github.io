@@ -1,0 +1,63 @@
+{
+  "id": "grok-bot-event-driven-2026-12-02",
+  "order": 3,
+  "title": {
+    "zh": "Grok Bot 改为事件到来就开工，而不再只按计划轮询",
+    "en": "Grok Bot starts work when an event arrives, instead of only polling on a schedule"
+  },
+  "short": {
+    "zh": "Grok Bot 事件驱动",
+    "en": "Grok Bot event-driven work"
+  },
+  "summary": {
+    "zh": "官方称 Grok Bot 现在会在事件发生时立刻开始工作，而不再按计划轮询应用。Michael Truell 补充，可以像人一样监听推送通知。具体能监听哪些应用、需要哪些授权，仍以产品里实际开放的触发器为准。这和 11 月 27 日的套餐用量优化不是同一件事。",
+    "en": "Officially, Grok Bot now starts work when an event happens, instead of polling apps on a schedule. Michael Truell added that it can listen to push notifications the way a person would. Which apps and permissions are actually available is still defined by the triggers in the product. This is not the same event as the 27 November plan-usage optimization."
+  },
+  "brief": {
+    "zh": "Grok Bot 官方称现在会在事件发生时立刻开始工作，而不再按计划轮询应用。",
+    "en": "Grok Bot officially said it now starts work when an event happens, instead of polling apps on a schedule."
+  },
+  "why": {
+    "zh": "自动化如果还只靠定时检查，响应就会慢一拍；改成事件驱动后，更接近能当同事用。",
+    "en": "Schedule-only checks are a beat late. Starting on the event itself is closer to working like a teammate."
+  },
+  "reported_on": "2026-12-02",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2127825509849743636",
+      "label": {
+        "zh": "Grok Bot：事件发生时立刻开始工作",
+        "en": "Grok Bot: start work as soon as an event happens"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://grok.com/product/bot/changelog",
+      "label": {
+        "zh": "更新日志：Grok Bot",
+        "en": "Changelog: Grok Bot"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-02",
+      "lang": "zh",
+      "path": "/2026/12/02/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-02",
+      "lang": "en",
+      "path": "/2026/12/02/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

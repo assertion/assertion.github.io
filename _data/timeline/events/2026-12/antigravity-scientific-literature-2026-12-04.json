@@ -1,0 +1,63 @@
+{
+  "id": "antigravity-scientific-literature-2026-12-04",
+  "order": 4,
+  "title": {
+    "zh": "Antigravity 科学文献插件新增可核对的数据整理和引用检查",
+    "en": "The Antigravity scientific literature plugin adds checkable data curation and citation checks"
+  },
+  "short": {
+    "zh": "科学文献插件新工具",
+    "en": "Science literature plugin tools"
+  },
+  "summary": {
+    "zh": "官方称 Scientific Literature 插件新增工具，能把杂乱的 PDF、图表和 Excel 补充材料整理成可核对的表格：每个单元格链回原始出处，引用也会对照全文确认是否支撑论断。配套 DeepMind 博客日期是 2026-12-01，官方账号在此之后介绍；两项能力分别称为 Dataset Curator 和 Citation Checker。博客中的实验室扩充数字和 1,036 篇论文的评估说明，应留在 summary，不把未独立复现的百分比写进 brief。地区可用性讨论不是当天的开通声明，不写入这条。",
+    "en": "Officially, the Scientific Literature plugin gained tools that turn messy PDFs, figures, and Excel supplements into checkable tables: each cell links back to its source, and citations are checked against the full text. The accompanying DeepMind blog is dated 2026-12-01; the official account described it after that. The two capabilities are Dataset Curator and Citation Checker. Lab expansion figures and the 1,036-paper evaluation belong in the summary, not in the brief as independently reproduced percentages. A discussion of regional availability is not an official launch that day and stays out of this event."
+  },
+  "brief": {
+    "zh": "Antigravity 的科学文献插件新增数据整理和引用检查：整理出的表格单元格可链回出处，并核对引用是否支撑论断。",
+    "en": "The Antigravity science literature plugin added data curation and citation checks. Table cells can link back to sources, and citations are checked against their claims."
+  },
+  "why": {
+    "zh": "把出处和核对写成产品约束，而不是只做一次「帮你读论文」。",
+    "en": "Turns provenance and checking into product constraints, rather than a generic help-me-read-papers feature."
+  },
+  "reported_on": "2026-12-04",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2128651542769115552",
+      "label": {
+        "zh": "Antigravity：科学文献插件的新工具",
+        "en": "Antigravity: new tools in the scientific literature plugin"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "label": {
+        "zh": "DeepMind 博客：科学数据整理与引用核对",
+        "en": "DeepMind blog: scientific data curation and citation verification"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-04",
+      "lang": "zh",
+      "path": "/2026/12/04/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "en",
+      "path": "/2026/12/04/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

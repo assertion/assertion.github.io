@@ -1,0 +1,71 @@
+{
+  "id": "qwen4-35b-a3b-launch-2026-12-05",
+  "order": 1,
+  "title": {
+    "zh": "通义开源 Qwen4-35B-A3B：350 亿参数的多模态 MoE，可在单卡上跑",
+    "en": "Qwen open-sources Qwen4-35B-A3B, a 35B multimodal MoE that can run on a single GPU"
+  },
+  "short": {
+    "zh": "开源 Qwen4-35B-A3B",
+    "en": "Qwen4-35B-A3B launch"
+  },
+  "summary": {
+    "zh": "通义发布以 Apache 2.0 开放权重的 Qwen4-35B-A3B：官方称总参数 350 亿，每 token 激活 30 亿，原生上下文 100 万 token，量化后可在单卡上运行。Hugging Face 博文把激活参数写成约 38 亿，并提到约 205 亿的 PLE 参数。模型支持原生文本、图像和视频输入，输出为文本。Ollama 宣布可本地运行，并可用 ollama launch claude --model qwen4 接到 Claude Code。这是与 Qwen4-Max 不同的小规模开源模型，不是 Max 的第二次发布。社区演示不写入 brief。",
+    "en": "Qwen released Qwen4-35B-A3B under Apache 2.0. Officially it has 35B total parameters, 3B active per token, a native 1M context, and can run on a single GPU after quantization. A Hugging Face post gives about 3.8B active parameters and about 20.5B PLE parameters. It natively accepts text, image, and video, and outputs text. Ollama said it can run locally and can be attached to Claude Code with ollama launch claude --model qwen4. This is a smaller open-weight model, distinct from Qwen4-Max, not a second Max launch. Community demos stay out of the brief."
+  },
+  "brief": {
+    "zh": "通义开源 Qwen4-35B-A3B：350 亿参数的原生多模态 MoE，官方称上下文 100 万 token，量化后可在单卡上运行。",
+    "en": "Qwen open-sourced Qwen4-35B-A3B, a 35B native multimodal MoE. Officially it has a 1M context and can run on a single GPU after quantization."
+  },
+  "why": {
+    "zh": "这是一个明确面向本地和端侧的开源权重模型，和已经记录的 Qwen4-Max 旗舰不是同一条发布。",
+    "en": "It is an open-weight model aimed at local and on-device use, and is not the same launch as the already recorded Qwen4-Max flagship."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "qwen4-35b-a3b",
+  "related_products": ["ollama", "claude-code"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "label": {
+        "zh": "通义官方：发布 Qwen4-35B-A3B",
+        "en": "Qwen: releasing Qwen4-35B-A3B"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "label": {
+        "zh": "Hugging Face 模型页",
+        "en": "Hugging Face model page"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://huggingface.co/blog/qwen4",
+      "label": {
+        "zh": "Hugging Face 介绍博文",
+        "en": "Hugging Face introduction"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

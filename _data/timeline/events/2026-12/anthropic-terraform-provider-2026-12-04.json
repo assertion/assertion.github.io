@@ -1,0 +1,71 @@
+{
+  "id": "anthropic-terraform-provider-2026-12-04",
+  "order": 3,
+  "title": {
+    "zh": "Anthropic Terraform provider 进入公开测试，可用代码管理 agent 和工作区",
+    "en": "The Anthropic Terraform provider enters public beta, so agents and workspaces can be managed in code"
+  },
+  "short": {
+    "zh": "Anthropic Terraform 公测",
+    "en": "Anthropic Terraform beta"
+  },
+  "summary": {
+    "zh": "官方称 Anthropic 的 Terraform provider 进入公开测试，可在代码里定义 Claude Managed Agents、工作区和成员，并用 terraform plan 审查变更。试用时把 provider 源设为 anthropics/anthropic，官方提醒这是唯一官方源地址。它仍是 beta，资源类型和参数在测试期间可能变化。",
+    "en": "Officially, the Anthropic Terraform provider entered public beta. Claude Managed Agents, workspaces, and members can be defined in code, and changes reviewed with terraform plan. The provider source should be anthropics/anthropic, which official docs call the only official source. It is still beta, and resource types and arguments may change during the preview."
+  },
+  "brief": {
+    "zh": "Anthropic 的 Terraform provider 进入公开测试，可在代码里管理 Claude Managed Agents、工作区和成员，并用 terraform plan 审查变更。",
+    "en": "The Anthropic Terraform provider entered public beta. Claude Managed Agents, workspaces, and members can be managed in code, and changes reviewed with terraform plan."
+  },
+  "why": {
+    "zh": "把 agent 和工作区当成基础设施来管，意味着改系统提示或工具配置也可以走 plan / apply。",
+    "en": "Treating agents and workspaces as infrastructure means a system prompt or tool change can go through plan and apply."
+  },
+  "reported_on": "2026-12-04",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "label": {
+        "zh": "ClaudeDevs：Terraform provider 进入公开测试",
+        "en": "ClaudeDevs: Terraform provider enters public beta"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "label": {
+        "zh": "Claude 平台文档：Terraform provider",
+        "en": "Claude platform docs: Terraform provider"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://registry.terraform.io/providers/anthropics/anthropic/latest/docs",
+      "label": {
+        "zh": "Terraform Registry：anthropics/anthropic",
+        "en": "Terraform Registry: anthropics/anthropic"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-04",
+      "lang": "zh",
+      "path": "/2026/12/04/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-04",
+      "lang": "en",
+      "path": "/2026/12/04/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "grok-bot-phone-health-2026-12-05",
+  "order": 3,
+  "title": {
+    "zh": "Grok Bot 可用自己的手机号打电话，iOS 还能接通 Apple Health",
+    "en": "Grok Bot can place calls from your own phone number, and on iOS it can connect to Apple Health"
+  },
+  "short": {
+    "zh": "Grok Bot 可打电话",
+    "en": "Grok Bot can place calls"
+  },
+  "summary": {
+    "zh": "官方称 Grok Bot 现在可以用你自己的手机号打电话；iOS 上的 Grok Bot 可以连接 Apple Health，用来跟踪训练、同步其他应用的数据，以及询问健康相关问题。Michael Truell 还提到可调节说话速度、用量统计更清楚，以及直接在图片上做手势操作。这和 12 月 2 日的事件驱动开工不是同一条能力。",
+    "en": "Officially, Grok Bot can now place calls with your own phone number. On iOS it can connect to Apple Health to track workouts, sync data from other apps, and answer health questions. Michael Truell also mentioned adjustable speaking speed, clearer usage stats, and gestures on images. This is not the same capability as event-driven work on 2 December."
+  },
+  "brief": {
+    "zh": "Grok Bot 现在可以用你自己的手机号打电话；在 iOS 上还可以连接 Apple Health。",
+    "en": "Grok Bot can now place calls with your own phone number, and on iOS it can connect to Apple Health."
+  },
+  "why": {
+    "zh": "打电话和健康数据都是很具体的系统权限，说明它还在往能替你办真事的方向走。",
+    "en": "Calls and health data are concrete system permissions, and show the product still moving toward doing real-world tasks."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2128928386970255681",
+      "label": {
+        "zh": "Grok Bot：可用自己的手机号打电话",
+        "en": "Grok Bot: place calls with your own number"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2128962106926243931",
+      "label": {
+        "zh": "Grok Bot：iOS 可连接 Apple Health",
+        "en": "Grok Bot: iOS can connect to Apple Health"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

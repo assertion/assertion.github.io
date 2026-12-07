@@ -1,0 +1,67 @@
+{
+  "id": "antigravity-terms-account-scope-2026-12-02",
+  "order": 4,
+  "title": {
+    "zh": "Google 更新 Antigravity 条款：违规后果应限于产品访问，而非整个账号",
+    "en": "Google updates Antigravity terms so violations should stay limited to product access, not the whole account"
+  },
+  "short": {
+    "zh": "Antigravity 条款更新",
+    "en": "Antigravity terms update"
+  },
+  "summary": {
+    "zh": "围绕 Antigravity 的 Google 账号封禁讨论仍在继续，但封禁本身不是当天才发生。9to5Google 等报道称，Google 更新了 Antigravity 服务条款：把可接受的使用方式写得更清楚，并调整与账号封禁相关的表述——违规后果应限制在 Antigravity 的访问，而不是整个 Google 账号。具体以现行条款和自己的使用方式为准。同日的 Mission Report 第 10 集主要是一周年回顾，不宜当作全部都是当天新功能，不另立叶子。",
+    "en": "Discussion of Google account bans tied to Antigravity continued, but the bans themselves were not new that day. 9to5Google and others reported that Google updated the Antigravity terms: acceptable use is clearer, and the wording around bans was adjusted so a violation should be limited to Antigravity access, not the whole Google account. The current terms and a user's own usage remain the source of truth. Mission Report episode 10 the same day is mostly a first-anniversary recap and is not a second leaf."
+  },
+  "brief": {
+    "zh": "报道称 Google 更新了 Antigravity 条款，把可接受用法写得更清楚，并称违规后果应限制在 Antigravity 访问，而不是整个 Google 账号。",
+    "en": "Reports said Google updated Antigravity terms to clarify acceptable use, and that a violation should be limited to Antigravity access rather than the whole Google account."
+  },
+  "why": {
+    "zh": "对还在用 Antigravity 的人，封禁会不会牵连 Gmail 和整个 Google 账号，是比周年宣传更紧急的产品边界。",
+    "en": "For people still using Antigravity, whether a ban can take Gmail and the whole Google account with it is a more urgent product boundary than an anniversary recap."
+  },
+  "reported_on": "2026-12-02",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "official",
+      "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+      "label": {
+        "zh": "9to5Google：条款更新以避免账号封禁",
+        "en": "9to5Google: terms update to avoid account bans"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2127889004981096866",
+      "label": {
+        "zh": "Theo：谈封禁及其对 T3 Code 的影响",
+        "en": "Theo: on the bans and the effect on T3 Code"
+      }
+    }
+  ],
+  "notes": {
+    "zh": "条款变更来自新闻报道对现行条款的转述，叶子记录的是报道中的产品政策变化，具体以 Google 现行条款为准。",
+    "en": "The terms change is recorded from reporting about the current policy. Google's live terms remain the source of truth."
+  },
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-02",
+      "lang": "zh",
+      "path": "/2026/12/02/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-02",
+      "lang": "en",
+      "path": "/2026/12/02/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

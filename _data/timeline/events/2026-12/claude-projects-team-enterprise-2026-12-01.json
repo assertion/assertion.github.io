@@ -1,0 +1,71 @@
+{
+  "id": "claude-projects-team-enterprise-2026-12-01",
+  "order": 3,
+  "title": {
+    "zh": "Claude Projects 向 Team 和 Enterprise 开放 beta",
+    "en": "Claude Projects opens a beta to Team and Enterprise"
+  },
+  "short": {
+    "zh": "Projects 向团队开放",
+    "en": "Projects for teams"
+  },
+  "summary": {
+    "zh": "官方宣布 Claude Projects 向 Team 和 Enterprise 开放 beta，把「一个大任务、多条并行云端线程」从早期用户和更高档个人方案推进到团队和公司账号。是否打开 Project coordinator 由管理员决定；经典项目是否升级也需自行确认。",
+    "en": "Officially, Claude Projects entered a Team and Enterprise beta, moving a large task with parallel cloud threads from early and higher-tier personal plans into team and company accounts. Admins decide whether to turn on the Project coordinator. Whether classic projects should be upgraded is left to each org."
+  },
+  "brief": {
+    "zh": "Claude Projects 向 Team 和 Enterprise 开放 beta；是否打开 Project coordinator 由管理员决定。",
+    "en": "Claude Projects opened a Team and Enterprise beta. Admins decide whether to turn on the Project coordinator."
+  },
+  "why": {
+    "zh": "对已经在用 Claude Code 的组织，多线程云端项目从个人档扩展到了团队账号。",
+    "en": "For organizations already on Claude Code, multi-thread cloud projects now reach team accounts."
+  },
+  "reported_on": "2026-12-01",
+  "primary_product": "claude",
+  "related_products": ["claude-code"],
+  "kind": "access",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "label": {
+        "zh": "Claude：Projects 向 Team 和 Enterprise 开放 beta",
+        "en": "Claude: Projects beta on Team and Enterprise"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "label": {
+        "zh": "官方介绍：Projects 现已在团队方案开放",
+        "en": "Official article: Projects on team plans"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://code.claude.com/docs/en/claude-projects",
+      "label": {
+        "zh": "文档：Claude projects",
+        "en": "Docs: Claude projects"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-01",
+      "lang": "zh",
+      "path": "/2026/12/01/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "en",
+      "path": "/2026/12/01/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

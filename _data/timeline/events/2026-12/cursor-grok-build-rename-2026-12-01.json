@@ -1,0 +1,71 @@
+{
+  "id": "cursor-grok-build-rename-2026-12-01",
+  "order": 1,
+  "title": {
+    "zh": "Cursor 更名为 Grok Build，并重写 Agents Window",
+    "en": "Cursor is renamed Grok Build, and the Agents Window is rewritten"
+  },
+  "short": {
+    "zh": "Cursor 更名为 Grok Build",
+    "en": "Cursor becomes Grok Build"
+  },
+  "summary": {
+    "zh": "SpaceX 旗下官方宣布，今天起 Cursor 成为 Grok Build，两个品牌统一到这个名字下，但保留 Cursor 的 logo。桌面应用现称 Grok Build；终端 TUI 跑 Cursor 的 agent 引擎。官方承诺 IDE、云端 agent 和第三方模型仍可使用。新闻稿把重点放在 Agents Window 重写：官方称加载更快、内存更低，响应快约 3 倍，并按同时管理大量 agent 重新设计，不再建立在 VS Code 内部实现之上；新的 Agents Window 即日起公测。官方还提到「快了 3 到 10 倍」，这是官方自己的表述。收购发生在 2026 年 8 月，不是当天才宣布。时间线上对品牌更换的抵触很集中，不写入 brief。",
+    "en": "Officially, Cursor became Grok Build today. The two brands are unified under that name, and the Cursor logo is kept. The desktop app is now called Grok Build; the terminal TUI runs Cursor's agent engine. Officially, the IDE, cloud agents, and third-party models still work. The press note centers on a rewrite of the Agents Window: faster loads, lower memory, about 3 times snappier responses, redesigned to manage many agents at once, and no longer built on the IDE's VS Code internals. The new Agents Window entered public beta the same day. Claims of being 3 to 10 times faster are the company's own. The SpaceX acquisition was in August 2026, not announced today. Brand backlash on the timeline stays out of the brief."
+  },
+  "brief": {
+    "zh": "官方宣布 Cursor 今天起更名为 Grok Build，保留原 logo，并称 IDE、云端 agent 和第三方模型仍可用；新的 Agents Window 进入公测。",
+    "en": "Officially, Cursor is renamed Grok Build today, keeps the Cursor logo, and still supports the IDE, cloud agents, and third-party models. The new Agents Window entered public beta."
+  },
+  "why": {
+    "zh": "这是过去两年识别度很高的编码产品改名，并伴随着主界面重写，直接影响还在用这个编辑器的人。",
+    "en": "A widely recognized coding product changed its name and rebuilt its main agent interface, which matters to people still using the editor."
+  },
+  "reported_on": "2026-12-01",
+  "primary_product": "cursor",
+  "related_products": ["grok-bot"],
+  "kind": "launch",
+  "lifecycle": "beta",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2127470300136964424",
+      "label": {
+        "zh": "Grok Build：Cursor 成为 Grok Build",
+        "en": "Grok Build: Cursor is now Grok Build"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2127470306210312323",
+      "label": {
+        "zh": "Grok Build：保留 logo，第三方模型照旧",
+        "en": "Grok Build: logo kept, third-party models remain"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "label": {
+        "zh": "官方新闻稿：Cursor is now Grok Build",
+        "en": "Official note: Cursor is now Grok Build"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-01",
+      "lang": "zh",
+      "path": "/2026/12/01/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-01",
+      "lang": "en",
+      "path": "/2026/12/01/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "devin-xbox-plugin-2026-12-05",
+  "order": 8,
+  "title": {
+    "zh": "Devin 发布 Xbox Development Plugin，可配置工具链并在带 T4 的云电脑上试玩",
+    "en": "Devin ships an Xbox Development Plugin, to set up the toolchain and playtest on a T4 cloud PC"
+  },
+  "short": {
+    "zh": "Devin 的 Xbox 插件",
+    "en": "Devin Xbox plugin"
+  },
+  "summary": {
+    "zh": "Devin 开发者账号发布 Xbox Development Plugin。官方称 Devin 可以代为配置 Xbox CLI、Visual Studio 和 GDK，构建游戏、启动、测试手柄输入，并只报告实际在 PC、手柄或主机上测过的结果；也可以在带 NVIDIA T4 的 Windows 云电脑上做实机试玩。官方提到的积分活动以官网为准，不写入 brief。这与同日的 Security Bot 是不同的产品能力。",
+    "en": "The Devin developers account shipped an Xbox Development Plugin. Officially, Devin can help configure the Xbox CLI, Visual Studio, and the GDK, then build, launch, test gamepad input, and report only results actually tested on a PC, a controller, or a console. It can also playtest on a Windows cloud PC with an NVIDIA T4. Official credit promotions should be checked on the site and stay out of the brief. This is a different product capability from Security Bot on the same day."
+  },
+  "brief": {
+    "zh": "Devin 发布 Xbox Development Plugin，可协助配置 Xbox 工具链，并在带 NVIDIA T4 的 Windows 云电脑上构建和试玩。",
+    "en": "Devin shipped an Xbox Development Plugin that can help configure the Xbox toolchain, then build and playtest on a Windows cloud PC with an NVIDIA T4."
+  },
+  "why": {
+    "zh": "把游戏工具链配置和实机试玩写进了产品说明，而不只停留在「能写代码」。",
+    "en": "Puts toolchain setup and on-target playtesting into the product, rather than stopping at writing code."
+  },
+  "reported_on": "2026-12-05",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/devindevelopers/status/2128894325475918218",
+      "label": {
+        "zh": "Devin：Xbox Development Plugin",
+        "en": "Devin: Xbox Development Plugin"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://devin.ai/gaming",
+      "label": {
+        "zh": "游戏开发入口",
+        "en": "Gaming entry point"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-05",
+      "lang": "zh",
+      "path": "/2026/12/05/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-05",
+      "lang": "en",
+      "path": "/2026/12/05/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
