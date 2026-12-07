@@ -12,22 +12,22 @@ item_count: 8
 headline: "DHH says Gemini Ultra is worth a million dollars, Nvidia is buying Hugging Face, and MiniMax open-sources MFlashKV"
 highlights:
   - label: "Gemini Ultra and Neon"
-    text: "DHH said a $200-per-month Gemini Ultra subscription is, by his rough estimate, worth at least a million dollars. Until recently, he wrote, a million dollars would have paid for four or five programmers for a year; Neon is now unquestionably getting more done in a month. He still has not managed to max out the subscription, because a reset arrives whenever he gets close. The same day, Antigravity lead Varun Mohan said users can now turn on a visualization of context-window usage and quota in settings."
+    text: "DHH said a USD 200-per-month Gemini Ultra subscription is, by his rough estimate, worth at least a million dollars. Until recently, he wrote, a million dollars would have paid for four or five programmers for a year; Neon is now unquestionably getting more done in a month. He still has not managed to max out the subscription, because a reset arrives whenever he gets close. The same day, Antigravity lead Varun Mohan said users can now turn on a visualization of context-window usage and quota in settings."
   - label: "Hugging Face and Nvidia"
-    text: "On December 6, CBS Face the Nation interviewed Hugging Face CEO Clem Delangue. The show introduced Hugging Face as an AI company in the process of being acquired by Nvidia, and the host stated on air that Nvidia is acquiring the company for $13 billion. Delangue said he still trusts Nvidia and described the surrounding controversy as feeling like a smear campaign and a trial by headlines, not something grounded in facts. He said he wants to get back to building."
+    text: "On December 6, CBS Face the Nation interviewed Hugging Face CEO Clem Delangue. The show introduced Hugging Face as an AI company in the process of being acquired by Nvidia, and the host stated on air that Nvidia is acquiring the company for USD 13 billion. Delangue said he still trusts Nvidia and described the surrounding controversy as feeling like a smear campaign and a trial by headlines, not something grounded in facts. He said he wants to get back to building."
   - label: "MFlashKV"
-    text: "MiniMax's Ryan Lee said the company is open-sourcing MFlashKV, an I/O engine that puts KV cache on NVMe SSDs. His estimated cost per gigabyte is $220 for HBM, $10 to $34 for DRAM, and $1.25 for SSD. In the company's own 768-session MiniMax-M4 replay, the SSD-backed setup matched all-HBM at 14.2 milliseconds median per output token. Those figures are the vendor's estimates and replay, not an independent benchmark."
+    text: "MiniMax's Ryan Lee said the company is open-sourcing MFlashKV, an I/O engine that puts KV cache on NVMe SSDs. His estimated cost per gigabyte is USD 220 for HBM, USD 10 to USD 34 for DRAM, and USD 1.25 for SSD. In the company's own 768-session MiniMax-M4 replay, the SSD-backed setup matched all-HBM at 14.2 milliseconds median per output token. Those figures are the vendor's estimates and replay, not an independent benchmark."
 products: [Gemini, Gemini Ultra, Neon, Antigravity, Hugging Face, Nvidia, MiniMax, MFlashKV, Cognition, Devin, Linear, Vercel Board, fx, Latent Space]
 stats:
-  - value: "$1 million"
-    caption: "DHH's rough estimate of what a $200-per-month Gemini Ultra subscription is worth; he said Neon now gets more done in a month than four or five programmers once did in a year"
-  - value: "$13 billion"
+  - value: "USD 1 million"
+    caption: "DHH's rough estimate of what a USD 200-per-month Gemini Ultra subscription is worth; he said Neon now gets more done in a month than four or five programmers once did in a year"
+  - value: "USD 13 billion"
     caption: "The acquisition price for Nvidia's purchase of Hugging Face, as stated by the Face the Nation host; the show described the deal as still in process"
-  - value: "$1.25"
-    caption: "MiniMax's estimated cost per gigabyte of SSD, compared with $220 for HBM in the same post"
+  - value: "USD 1.25"
+    caption: "MiniMax's estimated cost per gigabyte of SSD, compared with USD 220 for HBM in the same post"
 stat:
-  value: "$1 million"
-  caption: "DHH's rough estimate of what a $200-per-month Gemini Ultra subscription is worth; he said Neon now gets more done in a month than four or five programmers once did in a year"
+  value: "USD 1 million"
+  caption: "DHH's rough estimate of what a USD 200-per-month Gemini Ultra subscription is worth; he said Neon now gets more done in a month than four or five programmers once did in a year"
 ---
 
 Monday's timeline opened with DHH putting a price on Gemini Ultra. A $200-per-month subscription is, by his rough estimate, worth at least a million dollars, and Neon is now getting more done in a month than four or five programmers once did in a year. On the same product line, Antigravity added a visualization for context-window usage and quota. Elsewhere, Hugging Face CEO Clem Delangue appeared on CBS Face the Nation, where the host said Nvidia is acquiring the company for $13 billion. And MiniMax introduced MFlashKV, which puts KV cache on SSDs.
