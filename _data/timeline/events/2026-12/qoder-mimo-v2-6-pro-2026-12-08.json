@@ -1,0 +1,55 @@
+{
+  "id": "qoder-mimo-v2-6-pro-2026-12-08",
+  "order": 4,
+  "title": {
+    "zh": "Qoder 上线小米 MiMo-V2.6-Pro，按 0.1 倍 credits 计费",
+    "en": "Qoder adds Xiaomi MiMo-V2.6-Pro, billed at 0.1x credits"
+  },
+  "short": {
+    "zh": "Qoder 接入 MiMo",
+    "en": "MiMo on Qoder"
+  },
+  "summary": {
+    "zh": "Qoder 官方写明小米 MiMo-V2.6-Pro 已上 Qoder，按 0.1 倍 credits 计费，支持 100 万上下文和 12.8 万输出，可读文本、图像、视频和音频。这是 IDE 侧的模型接入，不是小米模型的首发。同一天该账号还宣布 MiniMax M4 对新增用户和订阅用户五天免费（12 月 8 日至 12 日，UTC+8）。那场促销是短期额度，不另立叶子。",
+    "en": "Qoder said Xiaomi MiMo-V2.6-Pro is on Qoder, billed at 0.1x credits, with a 1M context and 128K output, and it can read text, images, video, and audio. This is the IDE adding a model, not Xiaomi's first release of it. The same account also announced five free days of MiniMax M4 for new and subscribed users, 8 to 12 December, UTC+8. That promo is a short credit window and does not get its own leaf."
+  },
+  "brief": {
+    "zh": "小米 MiMo-V2.6-Pro 已上 Qoder，按 0.1 倍 credits 计费，支持 100 万上下文和 12.8 万输出，并可读取文本、图像、视频和音频。",
+    "en": "Xiaomi MiMo-V2.6-Pro is on Qoder at 0.1x credits, with a 1M context and 128K output, and it can read text, images, video, and audio."
+  },
+  "why": {
+    "zh": "国内多模态模型进入编码 IDE 的分发和计费，比一场五天免费额度更值得留下。",
+    "en": "A domestic multimodal model landing in a coding IDE, with a stated credit rate, is the change worth keeping."
+  },
+  "reported_on": "2026-12-08",
+  "primary_product": "qoder",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/qoder_ai_ide/status/2129792784181973334",
+      "label": {
+        "zh": "Qoder：MiMo-V2.6-Pro 上线",
+        "en": "Qoder: MiMo-V2.6-Pro is available"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-08",
+      "lang": "zh",
+      "path": "/2026/12/08/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "en",
+      "path": "/2026/12/08/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

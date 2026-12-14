@@ -1,0 +1,55 @@
+{
+  "id": "factory-free-individuals-2026-12-10",
+  "order": 5,
+  "title": {
+    "zh": "Factory 对已有 AI 合作方套餐的个人开发者免费",
+    "en": "Factory is free for individual developers who already have a partner AI plan"
+  },
+  "short": {
+    "zh": "Factory 个人免费",
+    "en": "Factory free for individuals"
+  },
+  "summary": {
+    "zh": "Factory 宣布：已经拥有 AI 合作方套餐的个人开发者可以免费使用 Factory。可以用 ChatGPT 或 Vercel 登录，把长时间运行的工作交出去再审查 diff，并用 skills、hooks 和集成定制工作流。帖子没有说明哪些套餐算合作方套餐，也没有给出额度。这是接入已有订阅的价格变化，不是新模型。",
+    "en": "Factory said individual developers who already have a partner AI plan can use Factory for free. They can sign in with ChatGPT or Vercel, hand off long-running work and review the diff, and customize the workflow with skills, hooks, and integrations. The post does not say which plans qualify, and it does not give a quota. This is a price change that attaches to a subscription you already pay for, not a new model."
+  },
+  "brief": {
+    "zh": "已有 AI 合作方套餐的个人开发者可以免费使用 Factory，并用 ChatGPT 或 Vercel 登录。帖子没有写明哪些套餐和额度。",
+    "en": "Individual developers with a partner AI plan can use Factory for free and sign in with ChatGPT or Vercel. The post does not name the plans or the quota."
+  },
+  "why": {
+    "zh": "少买一套编码 agent 的门槛，取决于你是不是已经在为另一家的套餐付费。",
+    "en": "The cost of another coding agent depends on whether you already pay for someone else's plan."
+  },
+  "reported_on": "2026-12-10",
+  "primary_product": "factory",
+  "related_products": ["chatgpt-work"],
+  "kind": "pricing",
+  "lifecycle": null,
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/factory/status/2130710180958765405",
+      "label": {
+        "zh": "Factory：已有合作方套餐的个人开发者免费",
+        "en": "Factory: free for individuals who already have a partner plan"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-10",
+      "lang": "zh",
+      "path": "/2026/12/10/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "path": "/2026/12/10/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

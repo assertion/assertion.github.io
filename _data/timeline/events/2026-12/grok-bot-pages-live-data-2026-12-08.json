@@ -1,0 +1,55 @@
+{
+  "id": "grok-bot-pages-live-data-2026-12-08",
+  "order": 3,
+  "title": {
+    "zh": "Grok Bot 可在 Pages 评论里改页面，并拉取已连接应用的实时数据",
+    "en": "Grok Bot can edit a Page from a comment and pull live data from connected apps"
+  },
+  "short": {
+    "zh": "评论改 Pages",
+    "en": "Edit Pages from comments"
+  },
+  "summary": {
+    "zh": "Grok Bot 官方宣布：可以直接在 Pages 的评论里改报告、备忘或看板，Bot 会按评论修改。Pages 也能从已连接应用拉取实时数据，每次打开都是最新状态。官方写明已向全部用户放量。同窗口有人提到更新日志已覆盖 iPhone 与 Android，具体以产品里开放的端为准。这是页面能力更新，不是 12 月 2 日事件驱动开工的续写。",
+    "en": "Grok Bot said you can edit a report, memo, or board from a comment on the Page, and the bot applies the comment. Pages can also pull live data from connected apps, so each open is current. Officially this is rolled out to everyone. A mention the same day said the changelog covers the iPhone and Android apps; which clients actually have it is what the product shows. This is a Page capability, not a sequel to the 2 December event-driven start."
+  },
+  "brief": {
+    "zh": "Grok Bot 现可按 Pages 上的评论修改报告或看板，页面也能从已连接应用拉取实时数据。官方称已向全部用户放量。",
+    "en": "Grok Bot can now edit a report or board from a comment on the Page, and Pages can pull live data from connected apps. Officially it is rolled out to everyone."
+  },
+  "why": {
+    "zh": "评论改写加上实时数据，决定这些页面能不能当活的协作面，而不是一张截图。",
+    "en": "Comment edits plus live data decide whether a Page is a working surface or a screenshot."
+  },
+  "reported_on": "2026-12-08",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2130059351486570836",
+      "label": {
+        "zh": "Grok Bot：评论编辑 Pages，并接入实时数据",
+        "en": "Grok Bot: edit Pages from comments, and pull live data"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-08",
+      "lang": "zh",
+      "path": "/2026/12/08/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "en",
+      "path": "/2026/12/08/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

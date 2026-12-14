@@ -1,0 +1,71 @@
+{
+  "id": "devin-red-teaming-2026-12-08",
+  "order": 1,
+  "title": {
+    "zh": "Cognition 推出 Devin Red Teaming：对授权系统做红队，并交由 Security Bot 开修复 PR",
+    "en": "Cognition launches Devin Red Teaming to attack an authorized system and hand fixes to Security Bot"
+  },
+  "short": {
+    "zh": "Devin Red Teaming",
+    "en": "Devin Red Teaming"
+  },
+  "summary": {
+    "zh": "Cognition 推出 Devin Red Teaming。一组 agent 模拟未认证、已认证和内部攻击者，扫描你授权的线上系统，用视频复现漏洞并映射到代码，再由 12 月 5 日已经上线的 Devin Security Bot 按根因分诊并开 PR。产品已进入 Devin Security。窗口内给出到 1 月的 1 亿美元以上免费扫描额度，并写 Pylon 侧反馈为 0 误报。额度和 0 误报都是厂商与客户口述，不是独立审计。这不是 Security Bot 那条叶子的重复，也不是广告本身。",
+    "en": "Cognition launched Devin Red Teaming. A group of agents simulates unauthenticated, authenticated, and insider attackers against a live system you authorize, records each finding on video, maps it to code, and hands it to Devin Security Bot — the product shipped on 5 December — to triage by root cause and open a fix PR. It is inside Devin Security. The launch offered more than $100 million of free scanning through January and cited Pylon feedback of zero false positives. The credit and the zero-false-positive line are vendor and customer statements, not an independent audit. This is not a second copy of the Security Bot leaf, and the newspaper ad is not the milestone."
+  },
+  "brief": {
+    "zh": "Devin Red Teaming 用 agent 攻击你授权的系统，用视频复现漏洞，再由 Devin Security Bot 开修复 PR。",
+    "en": "Devin Red Teaming attacks a system you authorize, records each finding, and Devin Security Bot opens a fix PR."
+  },
+  "why": {
+    "zh": "把授权范围内的持续红队、复现和修复 PR 收成一条可试用的产品线。",
+    "en": "Turns authorized red-teaming, reproduction, and a fix PR into a product you can try."
+  },
+  "reported_on": "2026-12-08",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2129981625538576856",
+      "label": {
+        "zh": "Cognition：推出 Devin Red Teaming",
+        "en": "Cognition: introducing Devin Red Teaming"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2129981630974480859",
+      "label": {
+        "zh": "Cognition：工作流程说明",
+        "en": "Cognition: how the workflow runs"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2129981633893970014",
+      "label": {
+        "zh": "Cognition：试用反馈与免费扫描额度",
+        "en": "Cognition: trial feedback and the free scanning credit"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-08",
+      "lang": "zh",
+      "path": "/2026/12/08/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "en",
+      "path": "/2026/12/08/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

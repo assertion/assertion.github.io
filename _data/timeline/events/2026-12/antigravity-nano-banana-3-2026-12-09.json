@@ -1,0 +1,55 @@
+{
+  "id": "antigravity-nano-banana-3-2026-12-09",
+  "order": 4,
+  "title": {
+    "zh": "Antigravity 开始推出 Nano Banana 3，用内置图像 subagent 生成项目素材",
+    "en": "Antigravity starts rolling out Nano Banana 3, an image subagent for project assets"
+  },
+  "short": {
+    "zh": "Nano Banana 3",
+    "en": "Nano Banana 3"
+  },
+  "summary": {
+    "zh": "Google Antigravity 宣布 Nano Banana 3 开始在 Antigravity 推出。内置的图像生成 subagent 可以为项目生成素材，支持精确的十六进制色值与字体、透明背景、更清晰的文字，以及多轮编辑中更强的一致性。这是图像模型接入编码环境，不是编码模型换代。同一天关于桌面端好不好用、以及 T3 Code 里消息占比的讨论，是体验和用量，不写入这条。",
+    "en": "Google Antigravity said Nano Banana 3 is rolling out in Antigravity. A built-in image subagent generates project assets, with exact hex colors and fonts, transparent backgrounds, clearer text, and stronger consistency across edit rounds. This is an image model inside the coding environment, not a new coding model. Same-day comments about the desktop app, and message-share charts inside T3 Code, are usage talk and stay out of this event."
+  },
+  "brief": {
+    "zh": "Antigravity 开始推出 Nano Banana 3。内置图像 subagent 可为项目生成素材，并支持指定色值、字体、透明背景和多轮修改。",
+    "en": "Antigravity is rolling out Nano Banana 3. Its image subagent can generate project assets with set colors, fonts, transparent backgrounds, and follow-up edits."
+  },
+  "why": {
+    "zh": "编码环境里直接生成可指定颜色和字体的项目素材，是一条新的产品能力。",
+    "en": "Generating project assets, with colors and fonts you can specify, is a new capability inside the coding environment."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2130383646628417612",
+      "label": {
+        "zh": "Google Antigravity：Nano Banana 3 开始推出",
+        "en": "Google Antigravity: Nano Banana 3 is rolling out"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

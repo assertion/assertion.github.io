@@ -238,5 +238,65 @@
     "name": "AgentRun",
     "aliases": ["AgentRun Cloud"],
     "category": "platform"
+  },
+  {
+    "id": "kumomado",
+    "name": "kumomado",
+    "aliases": ["云窗", "Kumomado"],
+    "category": "platform"
+  },
+  {
+    "id": "shipkey",
+    "name": "Shipkey",
+    "aliases": ["Shipkey 1.0"],
+    "category": "platform"
+  },
+  {
+    "id": "google-ai-ultra",
+    "name": "Google AI Ultra",
+    "aliases": ["AI Ultra", "Google AI Ultra plan"],
+    "category": "platform"
+  },
+  {
+    "id": "factory",
+    "name": "Factory",
+    "aliases": ["Factory.ai"],
+    "category": "agent"
+  },
+  {
+    "id": "claude-duet",
+    "name": "Claude Duet",
+    "aliases": ["Duet"],
+    "category": "agent"
+  },
+  {
+    "id": "qwen-svg",
+    "name": "Qwen-SVG",
+    "aliases": ["Qwen SVG"],
+    "category": "model"
+  },
+  {
+    "id": "tear",
+    "name": "tear",
+    "aliases": ["anomalyco/tear"],
+    "category": "platform"
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "aliases": ["Warp Factories", "Open Factory Spec"],
+    "category": "agent"
+  },
+  {
+    "id": "gpt-6-3",
+    "name": "GPT-6.3",
+    "aliases": ["GPT-6.3 Astra", "gpt-6.3-astra"],
+    "category": "model"
+  },
+  {
+    "id": "baku",
+    "name": "Baku",
+    "aliases": ["anomalyco/baku"],
+    "category": "platform"
   }
 ]

@@ -1,0 +1,55 @@
+{
+  "id": "claude-code-bun-native-2026-12-09",
+  "order": 1,
+  "title": {
+    "zh": "Claude Code 用 Bun 提前编译成原生代码，内存和 CPU 大约降四成",
+    "en": "Claude Code is ahead-of-time compiled to native code with Bun, cutting memory and CPU by about 40%"
+  },
+  "short": {
+    "zh": "Claude Code 原生编译",
+    "en": "Claude Code native build"
+  },
+  "summary": {
+    "zh": "Bun 作者 Jarred Sumner 说，Claude Code 现在用 Bun 提前编译成原生代码：内存少 40%、CPU 少 40%、启动快 20%、二进制小 22%。配图按版本给出最忙那天、运行不到 19 小时的交互会话的 p50，并与 2.1.337 对比：内存 Linux 降 41%、Windows 降 40%、macOS 降 59%；CPU Windows 降 40%、Linux 降 44%、macOS 降 43%。这些数字来自他给出的统计，不是 Anthropic 的独立复测。这是运行时占用的改进，不涉及模型能力。",
+    "en": "Jarred Sumner, who builds Bun, said Claude Code is now ahead-of-time compiled to native code with Bun: 40% less memory, 40% less CPU, 20% faster startup, and a 22% smaller binary. The chart's p50 covers each version's busiest day and interactive sessions under 19 hours, compared with 2.1.337. Memory fell 41% on Linux, 40% on Windows, and 59% on macOS. CPU fell 40% on Windows, 44% on Linux, and 43% on macOS. Those figures are his statistics, not an independent Anthropic retest. This is a runtime-footprint change, not a model change."
+  },
+  "brief": {
+    "zh": "Claude Code 已用 Bun 提前编译成原生代码。Bun 作者称内存和 CPU 大约少 40%，启动大约快 20%。数字来自他的统计。",
+    "en": "Claude Code is now ahead-of-time compiled with Bun. Its author says memory and CPU are about 40% lower and startup about 20% faster. The figures are his."
+  },
+  "why": {
+    "zh": "编码 agent 会长时间挂在终端里，内存和 CPU 直接决定能同时开多少会话。",
+    "en": "A coding agent sits in a terminal for a long time, so memory and CPU decide how many sessions you can keep open."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/jarredsumner/status/2130400680649359760",
+      "label": {
+        "zh": "Jarred Sumner：Claude Code 用 Bun 编译成原生代码",
+        "en": "Jarred Sumner: Claude Code compiled to native code with Bun"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

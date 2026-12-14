@@ -1,0 +1,82 @@
+{
+  "id": "t3-code-0-1-15-2026-12-09",
+  "order": 5,
+  "title": {
+    "zh": "T3 Code 0.1.15：重做接入，线程按块加载，thread groups 进入 nightly",
+    "en": "T3 Code 0.1.15 redoes setup and chunked thread loading, and thread groups land on nightly"
+  },
+  "short": {
+    "zh": "T3 Code 0.1.15",
+    "en": "T3 Code 0.1.15"
+  },
+  "summary": {
+    "zh": "Theo 发布 T3 Code 0.1.15：重做 onboarding，更容易接入 Claude、Codex 和 Antigravity；线程加载更快，向上滚动时按块加载；cmd+enter 发送并跳到下一个线程；Antigravity 在可用时默认使用本机的 agy cli；桌面端和服务器的内存与 CPU 明显下降；可以固定环境；T3 Connect 会自动连接你的机器。随后他宣布 thread groups 已在 nightly 上线，需要在 labs 里打开。同一天的模型用量占比图是使用观察，不是这次发版。12 月 10 日的多窗口是另一片叶子。",
+    "en": "Theo released T3 Code 0.1.15: onboarding redone so Claude, Codex, and Antigravity are easier to connect; faster thread loading, fetched in chunks as you scroll up; cmd+enter sends and jumps to the next thread; Antigravity uses the local agy cli by default when it is available; desktop and server memory and CPU drop; environments can be pinned; T3 Connect auto-connects your machines. He then said thread groups are on nightly and must be turned on in labs. A same-day model-share chart is usage, not this release. Multi-window on 10 December is a separate leaf."
+  },
+  "brief": {
+    "zh": "T3 Code 0.1.15 重做了 Claude、Codex 和 Antigravity 的接入，线程按块加载，并可自动连接你的机器。thread groups 在 nightly 的 labs 里。",
+    "en": "T3 Code 0.1.15 redoes setup for Claude, Codex, and Antigravity, loads threads in chunks, and can auto-connect your machines. Thread groups are in nightly labs."
+  },
+  "why": {
+    "zh": "一个接多家 agent 的客户端，把接入、线程加载和跨机器连接收进了已发布版本。",
+    "en": "A client that connects several agents shipped easier setup, chunked thread loading, and a way to connect your machines."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "t3-code",
+  "related_products": ["claude-code", "codex", "antigravity"],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2130140976459219361",
+      "label": {
+        "zh": "Theo：T3 Code 0.1.15 发布",
+        "en": "Theo: T3 Code 0.1.15"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2130221161799942436",
+      "label": {
+        "zh": "Theo：thread groups 上线 nightly",
+        "en": "Theo: thread groups on nightly"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2131866365023965508",
+      "label": {
+        "zh": "Theo：0.1.16 把 thread groups 收为 beta",
+        "en": "Theo: 0.1.16 ships thread groups as beta"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "0.1.16 收到 beta",
+        "en": "Beta in 0.1.16"
+      },
+      "note": {
+        "zh": "2026-12-13 日报：T3 Code 0.1.16 把 thread groups 从 nightly 的 labs 收到这个版本，标为 beta。多窗口是 12 月 10 日的另一片叶子，也在 0.1.16 里标为 beta。0.1.16 其余新能力记在那天的叶子上。",
+        "en": "2026-12-13 digest: T3 Code 0.1.16 moves thread groups out of nightly labs and into that release as beta. Multi-window is the 10 December leaf, and it is beta in 0.1.16 as well. The rest of 0.1.16 is on that day's leaf."
+      }
+    }
+  ]
+}

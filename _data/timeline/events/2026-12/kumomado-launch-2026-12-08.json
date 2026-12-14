@@ -1,0 +1,63 @@
+{
+  "id": "kumomado-launch-2026-12-08",
+  "order": 5,
+  "title": {
+    "zh": "kumomado（云窗）发布：在 iPhone 上接管 agent 的云浏览器",
+    "en": "kumomado launches, putting an agent's cloud browser on an iPhone"
+  },
+  "short": {
+    "zh": "kumomado 发布",
+    "en": "kumomado launch"
+  },
+  "summary": {
+    "zh": "图拉鼎发布 kumomado（云窗）：把 Claude Code、Codex、Grok Bot 等 agent 的云浏览器收到 iPhone 上，并同步登录态。人接管时用手机排版、本机键盘和 Face ID 或 1Password 填密，也可以让云浏览器走 iPhone 的网络出口来处理验证。没有云的 agent 可以按分钟新开云浏览器。定价是免费试用三天，之后 9.99 美元买断，无订阅；本机浏览器和手机各可连一台。随后一条帖子补了 passkey。这是独立产品发布，不是上述 agent 自己的新功能。",
+    "en": "Tualatrix shipped kumomado: it brings the cloud browsers of agents such as Claude Code, Codex, and Grok Bot onto an iPhone and syncs the login. When a person takes over, they use the phone layout, the local keyboard, and Face ID or 1Password, and can send the cloud browser out through the iPhone network for checks. An agent without a cloud can open a cloud browser by the minute. Pricing is a three-day free trial, then $9.99 once, with no subscription. One local browser and one phone can be connected. A follow-up post added passkey. This is a separate product, not a new feature of those agents."
+  },
+  "brief": {
+    "zh": "kumomado（云窗）把 Claude Code、Codex、Grok Bot 等的云浏览器收到 iPhone 上。试用三天后 9.99 美元买断，无订阅。",
+    "en": "kumomado puts cloud browsers from Claude Code, Codex, and Grok Bot on an iPhone. After a three-day trial it is $9.99 once, with no subscription."
+  },
+  "why": {
+    "zh": "云端 agent 的人机接管，卡在浏览器登录和验证时，有了一个可买断的手机入口。",
+    "en": "When a cloud agent stalls on a browser login or a check, there is now a one-time phone app for the handoff."
+  },
+  "reported_on": "2026-12-08",
+  "primary_product": "kumomado",
+  "related_products": ["claude-code", "codex", "grok-bot"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/turingou/status/2129760842099065297",
+      "label": {
+        "zh": "图拉鼎：发布 kumomado（云窗）",
+        "en": "Tualatrix: launching kumomado"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/turingou/status/2129768391095550245",
+      "label": {
+        "zh": "图拉鼎：支持 passkey",
+        "en": "Tualatrix: passkey support"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-08",
+      "lang": "zh",
+      "path": "/2026/12/08/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "en",
+      "path": "/2026/12/08/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

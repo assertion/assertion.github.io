@@ -1,0 +1,71 @@
+{
+  "id": "tear-open-source-2026-12-11",
+  "order": 3,
+  "title": {
+    "zh": "tear 开源：在多种模拟条件里运行程序来找 bug",
+    "en": "tear is open-sourced, running a program under many simulated conditions to find bugs"
+  },
+  "short": {
+    "zh": "tear 开源",
+    "en": "tear open-sourced"
+  },
+  "summary": {
+    "zh": "anomalyco 宣布 tear 开源。它在多种条件下的模拟环境里运行程序来找 bug，不必使用专门的验证语言。用法是把 agent 指向仓库。仓库描述是确定性模拟和基于模型的测试。thdxr 说 OpenCode 团队大约六个月来用 agent 在各种条件下攻击自己的程序，而没有走形式化验证，并称程序因此更稳定。六个月和更稳定是团队自述。仓库和开源帖都在 2026 年 12 月 10 日，所以 happened_at 取这一天；报道日是 12 月 11 日的日报。",
+    "en": "anomalyco open-sourced tear. It runs a program in simulated environments under many conditions to find bugs, without a special verification language. You point an agent at the repo. The repo describes itself as deterministic simulation and model-based testing. thdxr said the OpenCode team has spent about six months attacking their own programs with agents under varied conditions, instead of formal verification, and that the program got more stable. The six months and the stability claim are the team's own. The repo and the open-source post are both 10 December 2026, so happened_at is that day. The reporting day is the 11 December digest."
+  },
+  "brief": {
+    "zh": "tear 开源。它在多种模拟条件里运行程序来找 bug，把 agent 指向仓库即可，不必换一门验证语言。",
+    "en": "tear is open source. It runs a program under many simulated conditions to find bugs. Point an agent at the repo; no special verification language is required."
+  },
+  "why": {
+    "zh": "找 bug 的路径从写专门规格，换成让程序在大量模拟条件里被攻击，并且代码已经公开。",
+    "en": "Finding bugs shifts from a special specification to attacking the program under many simulated conditions, and the code is public."
+  },
+  "reported_on": "2026-12-11",
+  "primary_product": "tear",
+  "related_products": ["opencode"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/anomalyco/status/2131079724319506701",
+      "label": {
+        "zh": "anomalyco：tear 现在开源",
+        "en": "anomalyco: tear is now open source"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2131080354005975241",
+      "label": {
+        "zh": "thdxr：团队用这种方式代替形式化验证",
+        "en": "thdxr: the team used this instead of formal verification"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://github.com/anomalyco/tear",
+      "label": {
+        "zh": "GitHub：anomalyco/tear",
+        "en": "GitHub: anomalyco/tear"
+      }
+    }
+  ],
+  "happened_at": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-11",
+      "lang": "zh",
+      "path": "/2026/12/11/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "en",
+      "path": "/2026/12/11/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
