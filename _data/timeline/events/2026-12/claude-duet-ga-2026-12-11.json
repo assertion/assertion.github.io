@@ -1,0 +1,79 @@
+{
+  "id": "claude-duet-ga-2026-12-11",
+  "order": 1,
+  "title": {
+    "zh": "Claude Duet 结束研究预览，150 多个国家的 Pro、Max、Ultra 和 Team 可直接使用",
+    "en": "Claude Duet leaves research preview for Pro, Max, Ultra, and Team in more than 150 countries"
+  },
+  "short": {
+    "zh": "Claude Duet 开放",
+    "en": "Claude Duet opens"
+  },
+  "summary": {
+    "zh": "Claude 官方说 Claude Duet 结束研究预览。它会查看已接入的邮箱和日历，不等开口就接手任务，自己把更多步骤做完再交回审查，也可以随时接管它的浏览器。邮件、日历和文档相关的工作，开始前询问大约少三分之一；付款和删除仍会先征得同意。可以从同一线程启动 Project 或 Claude Code 会话，并选择它能读什么、能做什么。覆盖 iOS、Android、Mac 和网页。面向 150 多个国家的 Pro、Max、Ultra 和 Team，没有候补名单。企业方案通过销售申请 private beta。欧洲经济区、英国和瑞士还不在范围内。询问次数少三分之一是官方说法。",
+    "en": "Claude said Claude Duet has left research preview. It reads connected email and calendar and starts tasks before you ask, finishes more of the steps itself, and hands the result back for review. You can take over its browser. For email, calendar, and documents it asks about a third less often before starting; payments and deletes still wait for consent. From the same thread you can start a Project or a Claude Code session and choose what it can read and do. It covers iOS, Android, Mac, and the web. Pro, Max, Ultra, and Team in more than 150 countries, with no waitlist. Enterprise is a private beta through sales. The EEA, the UK, and Switzerland are not included yet. The one-third drop in questions is the official claim."
+  },
+  "brief": {
+    "zh": "Claude Duet 结束研究预览。Pro、Max、Ultra 和 Team 在 150 多个国家可直接使用，并能从同一线程启动 Claude Code。欧洲经济区、英国和瑞士尚未开放。",
+    "en": "Claude Duet left research preview for Pro, Max, Ultra, and Team in 150+ countries. It can start Claude Code from the same thread. The EEA, UK, and Switzerland are not open yet."
+  },
+  "why": {
+    "zh": "一个会先看邮件和日历再动手的工作 agent，从研究预览进入了这些付费方案，并且能从同一处启动 Claude Code。",
+    "en": "A work agent that reads mail and calendar before it acts leaves research preview on these paid plans, and can start Claude Code from the same place."
+  },
+  "reported_on": "2026-12-11",
+  "primary_product": "claude-duet",
+  "related_products": ["claude", "claude-code"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "label": {
+        "zh": "Claude：Duet 结束研究预览",
+        "en": "Claude: Duet leaves research preview"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2131090972218196100",
+      "label": {
+        "zh": "Claude：自己做完更多步骤，再交回审查",
+        "en": "Claude: it finishes more steps, then hands work back"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2131090978971033981",
+      "label": {
+        "zh": "Claude：可从 Duet 启动 Project 或 Claude Code",
+        "en": "Claude: start a Project or Claude Code from Duet"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2131090980371575010",
+      "label": {
+        "zh": "Claude：覆盖的平台和尚未开放的地区",
+        "en": "Claude: platforms covered, and regions not open yet"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-11",
+      "lang": "zh",
+      "path": "/2026/12/11/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "en",
+      "path": "/2026/12/11/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

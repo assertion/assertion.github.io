@@ -1,0 +1,63 @@
+{
+  "id": "claude-wag-beta-2026-12-09",
+  "order": 2,
+  "title": {
+    "zh": "Claude Managed Agents 与 Claude Tag 以 beta 支持 WAG，让每个 agent 用自己的短期凭证",
+    "en": "Claude Managed Agents and Claude Tag add WAG in beta, so each agent gets its own short-lived credential"
+  },
+  "short": {
+    "zh": "Claude WAG beta",
+    "en": "Claude WAG beta"
+  },
+  "summary": {
+    "zh": "ClaudeDevs 宣布 Claude Managed Agents 和 Claude Tag 开始以 beta 支持 Workload Authorization Grant（WAG）。平台给每个 agent 签发短期凭证，agent 把它交给目标系统的授权服务器，换回访问令牌。没有共享长期密钥，权限按 agent 划定，撤销一个不影响其他部署。官方博客说这是 IETF 草案，由 Anthropic、Defakto、Okta、OpenAI 和 Ping Identity 的工程师共同起草；Datadog 和 PostHog 的 MCP server 已支持，Okta 正在做。Claude Tag 是公开 beta，Claude Managed Agents 是私有 beta。同一天的 Shipkey 1.0 是另一条叶子，不是这个标准的分发渠道。",
+    "en": "ClaudeDevs said Claude Managed Agents and Claude Tag now support Workload Authorization Grant (WAG) in beta. The platform issues each agent a short-lived credential. The agent gives it to the target system's authorization server and receives an access token. There is no shared long-lived key, scope is per agent, and revoking one does not rotate the others. The blog calls it an IETF draft written with engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. Datadog and PostHog MCP servers already support it, and Okta is adding support. Claude Tag is a public beta; Claude Managed Agents is a private beta. Shipkey 1.0, the same day, is a separate leaf, not a distribution channel for this standard."
+  },
+  "brief": {
+    "zh": "Claude Managed Agents 和 Claude Tag 开始以 beta 支持 WAG：每个 agent 用短期凭证换访问令牌，不再共用长期密钥。Tag 是公开 beta，Managed Agents 是私有 beta。",
+    "en": "Claude Tag and Managed Agents support WAG in beta. Each agent exchanges a short-lived credential for an access token. Tag is public beta; Managed Agents is private."
+  },
+  "why": {
+    "zh": "云端 agent 接到内部系统时，谁在调用、能碰什么、怎么单独吊销，开始有一个开放标准。",
+    "en": "When cloud agents call internal systems, who is calling, what they may touch, and how to revoke one of them now has an open standard."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "label": {
+        "zh": "ClaudeDevs：WAG beta",
+        "en": "ClaudeDevs: WAG beta"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://claude.com/blog/workload-authorization-grant",
+      "label": {
+        "zh": "Claude 博客：Workload Authorization Grant",
+        "en": "Claude blog: Workload Authorization Grant"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

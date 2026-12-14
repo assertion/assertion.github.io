@@ -1,0 +1,79 @@
+{
+  "id": "linear-workbench-2026-12-10",
+  "order": 2,
+  "title": {
+    "zh": "Linear 在 Orbit 发布 Workbench：给多家 agent 用的云端 IDE",
+    "en": "Linear ships Workbench at Orbit, a cloud IDE for more than one agent"
+  },
+  "short": {
+    "zh": "Linear Workbench",
+    "en": "Linear Workbench"
+  },
+  "summary": {
+    "zh": "Linear 在 Orbit 发布新的 Linear。和编码 agent 直接相关的是 Workbench：可以带上 Linear Code、Codex、Cursor、Devin 或自己做的 agent；本地 agent 可以用你已经在付的订阅。会话在云端，桌面开始、手机查看、网页收尾。agent 启动时带上相关 issue 和项目，运行中途可以给反馈，也可以在终端里接手，任何会话都可以打开实时预览。同一发布还列出 Review Agent、Signals、Autopilot 和 Documents。这条叶子记 Workbench 这个入口，不把每一项拆成新叶子。",
+    "en": "Linear shipped a new Linear at Orbit. The part that changes coding-agent work is Workbench. You can bring Linear Code, Codex, Cursor, Devin, or your own agent, and a local agent can use the subscription you already pay for. Sessions live in the cloud: start on desktop, check on a phone, finish on the web. The agent starts with the related issue and project. You can steer it mid-run or take over in a terminal, and any session can open a live preview. The same announcement also listed Review Agent, Signals, Autopilot, and Documents. This leaf is the Workbench entry, not a separate leaf for each of those."
+  },
+  "brief": {
+    "zh": "Linear Workbench 是给多家 agent 用的云端 IDE，可接 Linear Code、Codex、Cursor、Devin 或你自己的 agent，并在同一处看实时预览。",
+    "en": "Linear Workbench is a cloud IDE for several agents. It can run Linear Code, Codex, Cursor, Devin, or your own, with a live preview in the same place."
+  },
+  "why": {
+    "zh": "项目管理工具开始直接承接派活、预览和评审，而不是再做一个单一编码模型。",
+    "en": "The issue tracker now takes the handoff, the preview, and the review, instead of shipping another coding model."
+  },
+  "reported_on": "2026-12-10",
+  "primary_product": "linear",
+  "related_products": ["codex", "cursor", "devin"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/linear/status/2130790323647631450",
+      "label": {
+        "zh": "Linear：在 Orbit 发布新的 Linear",
+        "en": "Linear: the new Linear at Orbit"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/linear/status/2130802499007488290",
+      "label": {
+        "zh": "Linear：Meet the Workbench",
+        "en": "Linear: Meet the Workbench"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://linear.app/workbench",
+      "label": {
+        "zh": "Workbench 产品页",
+        "en": "Workbench product page"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/jorilallo/status/2130785249458270620",
+      "label": {
+        "zh": "Jori Lallo：Workbench 上线",
+        "en": "Jori Lallo: Workbench is live"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-10",
+      "lang": "zh",
+      "path": "/2026/12/10/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "path": "/2026/12/10/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

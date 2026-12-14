@@ -1,0 +1,63 @@
+{
+  "id": "warp-open-factory-spec-2026-12-11",
+  "order": 4,
+  "title": {
+    "zh": "Warp 发布 Open Factory Spec：用代码描述 software factory 由哪些部分组成",
+    "en": "Warp publishes the Open Factory Spec, a code description of what a software factory contains"
+  },
+  "short": {
+    "zh": "Open Factory Spec",
+    "en": "Open Factory Spec"
+  },
+  "summary": {
+    "zh": "Warp 发布 Open Factory Spec，一份用代码定义 software factory 的开放规范，MIT 许可。文章说 factory 应由哪些组件构成、如何配合，并且应当像基础设施即代码一样可版本管理和用 PR 审查。Zach Lloyd 写明这只是规范：Warp Factories 实现了它，别人可以借鉴或自己实现。他列出的部件包括 agent 定义、blueprint、runner、eval 和 benchmark。次日的二维码帖和示例仓库是这场讨论的续篇，不是另一份规范，不另立叶子。",
+    "en": "Warp published the Open Factory Spec, an open, MIT-licensed description of a software factory in code. The post says which components a factory contains, how they fit, and that the definition should be versioned and reviewed in pull requests the way infrastructure as code is. Zach Lloyd said it is only a spec: Warp Factories implements it, and others can borrow it or implement their own. The parts he named include agent definitions, blueprints, a runner, evals, and benchmarks. The next day's QR-code post and example repo continue that discussion. They are not a second spec and do not get a leaf."
+  },
+  "brief": {
+    "zh": "Warp 以 MIT 许可发布 Open Factory Spec，用代码描述 software factory 的组件。Warp Factories 是它的一个实现。",
+    "en": "Warp published the MIT-licensed Open Factory Spec, a code description of a software factory's parts. Warp Factories is one implementation."
+  },
+  "why": {
+    "zh": "software factory 从口号落到一份可以对照的规范，并且已经有一个实现。",
+    "en": "Software factory moves from a slogan to a spec you can compare against, with one implementation already named."
+  },
+  "reported_on": "2026-12-11",
+  "primary_product": "warp",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/warpdotdev/status/2131089309084029166",
+      "label": {
+        "zh": "Warp：发布 Open Factory Spec",
+        "en": "Warp: publishing the Open Factory Spec"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/zachlloydtweets/status/2131090816403906643",
+      "label": {
+        "zh": "Zach Lloyd：规范用来说明 software factory 指什么",
+        "en": "Zach Lloyd: the spec says what a software factory is"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-11",
+      "lang": "zh",
+      "path": "/2026/12/11/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "en",
+      "path": "/2026/12/11/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

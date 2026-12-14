@@ -1,0 +1,55 @@
+{
+  "id": "devin-threat-scan-autofix-2026-12-10",
+  "order": 4,
+  "title": {
+    "zh": "Devin 威胁扫描可以自动修复：Critical 和 High 会直接进入修复会话并开 PR",
+    "en": "Devin threat scan can auto-fix: Critical and High findings start a fix session and open a PR"
+  },
+  "short": {
+    "zh": "威胁扫描自动修复",
+    "en": "Threat scan auto-fix"
+  },
+  "summary": {
+    "zh": "Devin 官方在 What's new 里写：Security Swarm 的威胁扫描现在会自动修复发现的问题。打开一条自动修复规则后，每个 Critical 或 High 发现都会进入一个修复会话并生成 PR，不需要有人手动启动。配图是 Threats 页面和 Auto-triage 开关。这和 12 月 5 日的 Security Bot（分拣积压并跟进到合并）不是同一条，也不是 12 月 8 日 Red Teaming（对授权系统做攻击复现）的重复。这里新的是：已有威胁扫描可以在无人启动的情况下开修复 PR。",
+    "en": "Devin's what's-new thread said threat scan in Security Swarm now auto-fixes findings. After an auto-fix rule is on, each Critical or High finding enters a fix session and opens a PR, without someone starting it. The image is the Threats page and an Auto-triage switch. This is not the 5 December Security Bot leaf, which triages a backlog and follows a fix through merge, and it is not a repeat of 8 December Red Teaming, which attacks an authorized system. What is new is that an existing threat scan can open a fix PR with no one starting the session."
+  },
+  "brief": {
+    "zh": "打开自动修复规则后，Devin 威胁扫描里每个 Critical 或 High 发现都会进入修复会话并开出 PR，不需要有人手动启动。",
+    "en": "With an auto-fix rule on, each Critical or High finding from Devin threat scan enters a fix session and opens a PR, without someone starting it."
+  },
+  "why": {
+    "zh": "安全扫描从列出问题，走到无人手启动也会开修复 PR。",
+    "en": "A security scan goes from listing findings to opening a fix PR without a person starting the session."
+  },
+  "reported_on": "2026-12-10",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/devindevelopers/status/2130804315791261710",
+      "label": {
+        "zh": "Devin：威胁扫描自动修复",
+        "en": "Devin: threat scan auto-fix"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-10",
+      "lang": "zh",
+      "path": "/2026/12/10/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "path": "/2026/12/10/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

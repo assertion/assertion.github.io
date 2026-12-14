@@ -1,0 +1,90 @@
+{
+  "id": "devin-bots-outposts-2026-12-12",
+  "order": 2,
+  "title": {
+    "zh": "Devin Bots 可以在你自己的机器上设 outpost，命令和文件操作落在本机",
+    "en": "Devin Bots can set an outpost on a machine you own, so commands and file edits run there"
+  },
+  "short": {
+    "zh": "Devin Outposts",
+    "en": "Devin Outposts"
+  },
+  "summary": {
+    "zh": "Cognition 说，原本在云端运行的 Devin Bots 现在可以控制你拥有的机器：笔记本、GPU、Modal 容器，甚至 Roomba。文档把 Outposts 写成自托管基础设施：推理和规划仍在 Devin 云端，命令执行、文件编辑和仓库访问发生在你的机器上。一个 outpost 是一组等在本机执行的会话队列。机器安装 Devin CLI 后跑 worker，只需要向外的 HTTPS，不需要入站端口、公网 IP 或 VPN。这是执行位置的变化，不是 11 月 18 日 Devin Bots 发布的重复。",
+    "en": "Cognition said Devin Bots, which run in the cloud, can now control a machine you own: a laptop, a GPU, a Modal container, or a Roomba. The docs describe Outposts as self-hosted infrastructure. Inference and planning stay in Devin's cloud. Commands, file edits, and repo access happen on your machine. An outpost is a queue of sessions waiting to run there. After the Devin CLI is installed, a worker needs only outbound HTTPS: no inbound port, public IP, or VPN. This is where execution happens, not a second copy of the 18 November Devin Bots launch."
+  },
+  "brief": {
+    "zh": "Devin Bots 可以在你自己的机器上设 outpost。推理仍在 Devin 云端，命令、文件和仓库访问落在本机，只需要向外的 HTTPS。",
+    "en": "Devin Bots can set an outpost on a machine you own. Inference stays in Devin's cloud. Commands, files, and repo access run locally, over outbound HTTPS only."
+  },
+  "why": {
+    "zh": "云端 agent 的执行位置被放到用户自己的机器上，同时推理仍留在 Devin 云端。",
+    "en": "A cloud agent's execution moves onto a machine you own, while inference stays in Devin's cloud."
+  },
+  "reported_on": "2026-12-12",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2131434978521055640",
+      "label": {
+        "zh": "Cognition：Devin Bots 可以控制你拥有的机器",
+        "en": "Cognition: Devin Bots can control a machine you own"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2131434981197312152",
+      "label": {
+        "zh": "Cognition：outposts 文档",
+        "en": "Cognition: outposts docs"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://docs.devin.ai/cloud/outposts/overview",
+      "label": {
+        "zh": "Devin Outposts 文档",
+        "en": "Devin Outposts docs"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/dabit3/status/2131889856976695535",
+      "label": {
+        "zh": "次日的新建会话界面：云端机器规格和 outpost 列表",
+        "en": "Next day's new-session screen: cloud machine sizes and the outpost list"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-12",
+      "lang": "zh",
+      "path": "/2026/12/12/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "en",
+      "path": "/2026/12/12/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "会话界面里的机器和 outpost",
+        "en": "Machines and outposts in the session UI"
+      },
+      "note": {
+        "zh": "2026-12-13 日报里的新建会话界面列出 Ubuntu、macOS 和 Windows，规格从 2 vCPU、8 GB 到 32 vCPU、128 GB，并可选择 NVIDIA T4。Outposts 一栏有 EC2、Hetzner、NVIDIA Jetson Orin 和 Steam Deck，可用性由所选环境在设置中配置。这是同一能力的界面，不是新的产品线。把 Devin 称作操作系统是评论，不记入。",
+        "en": "The 2026-12-13 digest shows a new-session screen with Ubuntu, macOS, and Windows, sizes from 2 vCPU and 8 GB up to 32 vCPU and 128 GB, and an NVIDIA T4 option. The outposts list includes EC2, Hetzner, NVIDIA Jetson Orin, and Steam Deck. Availability is set per environment in settings. This is the same capability's UI, not a new product line. Calling Devin an operating system is commentary and stays out."
+      }
+    }
+  ]
+}

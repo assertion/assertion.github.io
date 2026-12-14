@@ -1,0 +1,71 @@
+{
+  "id": "qwen-svg-launch-2026-12-11",
+  "order": 2,
+  "title": {
+    "zh": "Qwen 发布 Qwen-SVG：把图像、视频和声音写成可执行的代码",
+    "en": "Qwen releases Qwen-SVG, writing images, video, and sound as executable code"
+  },
+  "short": {
+    "zh": "Qwen-SVG",
+    "en": "Qwen-SVG"
+  },
+  "summary": {
+    "zh": "Qwen 介绍 Qwen-SVG，称这是他们第一次尝试用纯代码统一视觉、语言和音频。形状写成 path，文字写成 text，运动写成 transform；声音写成 cosine 系数，在浏览器里解码。官方说结果可读、可编辑、可执行，并称这只是起点。帖子附了主页、论文、GitHub 和博客。仓库创建于 2026 年 12 月 8 日；X 上的发布介绍是 12 月 10 日，所以 happened_at 取这一天，报道日仍是 12 月 11 日的日报。这不是编码模型换代。",
+    "en": "Qwen introduced Qwen-SVG and called it their first attempt to unify vision, language, and audio as pure code. Shapes are path code, text is text elements, and motion is transforms. Sound is cosine coefficients, decoded in the browser. Officially the result is readable, editable, and executable, and they called it a starting point. The post linked a homepage, a paper, GitHub, and a blog. The repo was created on 8 December 2026. The X introduction was on 10 December, so happened_at is that day, while the reporting day stays the 11 December digest. This is not a new coding-model generation."
+  },
+  "brief": {
+    "zh": "Qwen-SVG 把图像、视频和声音写成可执行代码：形状、文字、运动和声音系数都在浏览器里解码。官方称这只是起点。",
+    "en": "Qwen-SVG writes images, video, and sound as executable code: shapes, text, motion, and sound coefficients, decoded in the browser. Officially it is a starting point."
+  },
+  "why": {
+    "zh": "生成结果落成可以打开、修改、再执行的代码，而不是一张改不了的图。",
+    "en": "The generated result is code you can open, edit, and run again, rather than a picture you cannot change."
+  },
+  "reported_on": "2026-12-11",
+  "primary_product": "qwen-svg",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "label": {
+        "zh": "Qwen：介绍 Qwen-SVG",
+        "en": "Qwen: introducing Qwen-SVG"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://qwen.ai/blog?id=qwen-svg",
+      "label": {
+        "zh": "Qwen-SVG 博客",
+        "en": "Qwen-SVG blog"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "label": {
+        "zh": "GitHub：QwenLM/Qwen-SVG",
+        "en": "GitHub: QwenLM/Qwen-SVG"
+      }
+    }
+  ],
+  "happened_at": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-11",
+      "lang": "zh",
+      "path": "/2026/12/11/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-11",
+      "lang": "en",
+      "path": "/2026/12/11/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

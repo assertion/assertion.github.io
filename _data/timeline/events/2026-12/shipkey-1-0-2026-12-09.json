@@ -1,0 +1,55 @@
+{
+  "id": "shipkey-1-0-2026-12-09",
+  "order": 6,
+  "title": {
+    "zh": "Shipkey 1.0 上架：云端 agent 不放长期密钥，按需签发几小时过期的令牌",
+    "en": "Shipkey 1.0 ships: cloud agents get no long-lived keys, only tokens that expire in hours"
+  },
+  "short": {
+    "zh": "Shipkey 1.0",
+    "en": "Shipkey 1.0"
+  },
+  "summary": {
+    "zh": "图拉鼎宣布 Shipkey 1.0 在 App Store 上架。云环境里不放长期密钥；真密钥留在你自己的 Cloudflare 账户网关里。新环境跑同一份启动脚本，开口要权限，拿到的是几小时过期的令牌，每次授权用 passkey 签名。项目仍是 MIT 开源，不需要 Shipkey 账号。Claude Code、Codex、Cursor 和 Gemini CLI 有插件。它年初是把散落的密钥扫进 1Password 的命令行工具，这次改成管理云环境启动脚本和密钥。同一天的 WAG 是另一条叶子。",
+    "en": "Tualatrix shipped Shipkey 1.0 on the App Store. A cloud environment holds no long-lived key. The real keys stay in a gateway on your own Cloudflare account. A new environment runs the same startup script, asks for permission, and receives a token that expires in hours. Each grant is signed with a passkey. The project stays MIT-licensed and does not need a Shipkey account. There are plugins for Claude Code, Codex, Cursor, and Gemini CLI. Earlier in the year it was a CLI that swept stray keys into 1Password; this release manages cloud startup scripts and secrets. WAG, the same day, is a separate leaf."
+  },
+  "brief": {
+    "zh": "Shipkey 1.0 让云端 agent 不再存放长期密钥，改为签发几小时过期的令牌，并用 passkey 签名。Claude Code、Codex 和 Cursor 有插件。",
+    "en": "Shipkey 1.0 keeps long-lived keys out of cloud agents and issues tokens that expire in hours, signed with a passkey. Plugins cover Claude Code, Codex, and Cursor."
+  },
+  "why": {
+    "zh": "云端编码环境越多，长期密钥散落在沙盒里的风险越大。这是一次针对这件事的 1.0。",
+    "en": "The more coding happens in cloud environments, the more a long-lived key in a sandbox matters. This 1.0 is aimed at that."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "shipkey",
+  "related_products": ["claude-code", "codex", "cursor"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/turingou/status/2130216217697042522",
+      "label": {
+        "zh": "图拉鼎：Shipkey 1.0 上架",
+        "en": "Tualatrix: Shipkey 1.0 is on the App Store"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

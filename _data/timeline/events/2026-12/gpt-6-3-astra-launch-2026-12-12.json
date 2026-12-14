@@ -1,0 +1,156 @@
+{
+  "id": "gpt-6-3-astra-launch-2026-12-12",
+  "order": 1,
+  "title": {
+    "zh": "OpenAI 发布 GPT-6.3 Astra，进入 Codex 和 API，并加上 Persistent mode",
+    "en": "OpenAI launches GPT-6.3 Astra in Codex and the API, with Persistent mode"
+  },
+  "short": {
+    "zh": "GPT-6.3 Astra",
+    "en": "GPT-6.3 Astra"
+  },
+  "summary": {
+    "zh": "OpenAI 发布 GPT-6.3 Astra，当天开始向 ChatGPT Work 和 Codex 的 Plus、Pro、Business、Enterprise、Edu 用户推出。Plus、Pro、Business 在同一套餐上的用量是 GPT-6.2 Astra 的 3 倍。API 模型 gpt-6.3-astra 与 GPT-6.2 Astra 同价，官方称它是迄今最快的前沿模型，也是他们最好的编码模型。Persistent mode 让一个请求可以花更长时间，甚至超过一天。官方还称它能直接感知运动和声音。发布线程里的 Terminal-Bench 4.1 对比是 OpenAI 自己的数字。同一天 Devin、GitHub Copilot 和 Linear Code 也接入了它，这些是这条发布的分发，不另立叶子。次日的采用速度和再次日的兑换码记在 updates。",
+    "en": "OpenAI launched GPT-6.3 Astra and started rolling it out the same day to ChatGPT Work and Codex for Plus, Pro, Business, Enterprise, and Edu. On Plus, Pro, and Business the allowance is 3 times GPT-6.2 Astra on the same plan. The API model gpt-6.3-astra is priced the same as GPT-6.2 Astra. OpenAI called it their fastest frontier model so far and their best coding model. Persistent mode lets one request run longer, including past a day. Officially it can take in motion and audio directly. The Terminal-Bench 4.1 comparison in the launch thread is OpenAI's own number. Devin, GitHub Copilot, and Linear Code added it the same day. Those are distribution of this launch, not separate leaves. The next day's speed note and the promo codes the day after are in updates."
+  },
+  "brief": {
+    "zh": "GPT-6.3 Astra 进入 ChatGPT Work、Codex 和 API。Plus、Pro、Business 的用量是 GPT-6.2 Astra 的 3 倍，Codex 新增 Persistent mode。",
+    "en": "GPT-6.3 Astra is in ChatGPT Work, Codex, and the API. Plus, Pro, and Business get 3 times the GPT-6.2 Astra allowance, and Codex adds Persistent mode."
+  },
+  "why": {
+    "zh": "这是窗口里的旗舰模型发布，并且直接改了 Codex 的用量和单次请求能花的时间。",
+    "en": "This is the flagship model launch in the window, and it changes both the Codex allowance and how long one request can run."
+  },
+  "reported_on": "2026-12-12",
+  "primary_product": "gpt-6-3",
+  "related_products": ["chatgpt-work", "codex", "devin", "github-copilot", "linear", "perplexity"],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "label": {
+        "zh": "OpenAI：介绍 GPT-6.3 Astra",
+        "en": "OpenAI: introducing GPT-6.3 Astra"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "label": {
+        "zh": "OpenAI Devs：编码、专业工作和设计的旗舰模型",
+        "en": "OpenAI Devs: flagship for coding, professional work, and design"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2131479151567843480",
+      "label": {
+        "zh": "OpenAI：Persistent mode",
+        "en": "OpenAI: Persistent mode"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2131479599213351401",
+      "label": {
+        "zh": "OpenAI：在 ChatGPT Work 和 Codex 推出",
+        "en": "OpenAI: rolling out in ChatGPT Work and Codex"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2131473806346813510",
+      "label": {
+        "zh": "Tibo：3 倍用量和 Persistent mode",
+        "en": "Tibo: 3x allowance and Persistent mode"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2131492670165950751",
+      "label": {
+        "zh": "Cognition：GPT-6.3 Astra 进入 Devin",
+        "en": "Cognition: GPT-6.3 Astra in Devin"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/github/status/2131552150849536035",
+      "label": {
+        "zh": "GitHub：在 Copilot 全面可用",
+        "en": "GitHub: generally available in Copilot"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/linear/status/2131495109216842142",
+      "label": {
+        "zh": "Linear：在 Linear Code 上线",
+        "en": "Linear: live in Linear Code"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "label": {
+        "zh": "Tibo：套餐上的速度回到目标范围",
+        "en": "Tibo: plan speeds are back in the target range"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2132238759802675613",
+      "label": {
+        "zh": "Tibo：送出 600 个 Pro 100 兑换码",
+        "en": "Tibo: 600 Pro 100 codes handed out"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AravSrinivas/status/2132239372766646735",
+      "label": {
+        "zh": "Perplexity：外部用量超过 2000 亿 token",
+        "en": "Perplexity: external usage passed 200 billion tokens"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-12",
+      "lang": "zh",
+      "path": "/2026/12/12/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-12",
+      "lang": "en",
+      "path": "/2026/12/12/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "套餐速度回到目标",
+        "en": "Plan speeds back in range"
+      },
+      "note": {
+        "zh": "2026-12-13 日报：Tibo 说没见过一个模型的采用增长这么快。套餐上 GPT-6.3 Astra 的默认速度和快速速度一度略有下降，API 没有问题；几小时后他说速度已回到目标范围。他还建议用时间约束来指挥模型，例如两分钟或二十分钟。那是用法说明，不是新的模式。同一天的成本与能力散点图是第三方图表，不记入这条。",
+        "en": "2026-12-13 digest: Tibo said he had not seen a model adopted this fast. Default and fast speeds on the plan dipped slightly; the API was fine. A few hours later he said speeds were back in the target range. He also suggested steering the model with a time budget, such as two minutes or twenty. That is usage guidance, not a new mode. A same-day third-party cost-versus-intelligence chart stays out of this event."
+      }
+    },
+    {
+      "label": {
+        "zh": "试用兑换码与 Perplexity",
+        "en": "Trial codes and Perplexity"
+      },
+      "note": {
+        "zh": "2026-12-14 日报：Tibo 送出 600 个 Pro 100 兑换码，各含一个月，用来试用这个模型；他起初说有 500 个。Perplexity 的 Arav Srinivas 说，这个模型在 Perplexity 上的外部用量先超过 1000 亿 token，后来超过 2000 亿。这些用量是 Perplexity 的数字。私信数量不写入。",
+        "en": "2026-12-14 digest: Tibo handed out 600 Pro 100 codes, each a free month, to try the model. He had started with 500. Perplexity's Arav Srinivas said external usage on Perplexity passed 100 billion tokens, then 200 billion. Those usage figures are Perplexity's. Direct-message counts stay out."
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "t3-code-multi-window-2026-12-10",
+  "order": 3,
+  "title": {
+    "zh": "T3 Code 在 nightly 支持多窗口，一个线程可挂不同 harness 和不同电脑上的子线程",
+    "en": "T3 Code nightly adds multi-window, and one thread can hold subthreads on other harnesses and machines"
+  },
+  "short": {
+    "zh": "T3 Code 多窗口",
+    "en": "T3 Code multi-window"
+  },
+  "summary": {
+    "zh": "Theo 说 T3 Code 现在可以把任意线程弹出成单独窗口，需要在最新 nightly 的 labs 里打开。另一条帖子演示一个父线程挂着三个子线程，分别跑在 GPT-6.2 Sol、Opus 5.5 和 Gemini 4 Neon 上，并且落在不同机器。这和 12 月 9 日的 thread groups 是同一条客户端线上的下一步，但是新的能力：弹出窗口，以及跨 harness、跨电脑的子线程。当时还在 labs 里，不是默认打开。",
+    "en": "Theo said T3 Code can pop any thread out into its own window, behind a labs toggle on the latest nightly. Another post showed one parent thread with three subthreads, on GPT-6.2 Sol, Opus 5.5, and Gemini 4 Neon, and on different machines. This is the next step after thread groups on 9 December, and it is a new capability: pop-out windows, plus subthreads across harnesses and computers. It was still in labs, not on by default."
+  },
+  "brief": {
+    "zh": "T3 Code 的 nightly 可以把线程弹出成窗口，一个父线程也能挂不同 harness、不同电脑上的子线程。需要在 labs 里打开。",
+    "en": "T3 Code nightly can pop a thread out into its own window, and a parent thread can hold subthreads on other harnesses and machines. Turn it on in labs."
+  },
+  "why": {
+    "zh": "同时管多个 agent，从分组走到了弹出窗口和跨机器的子线程。",
+    "en": "Running several agents moves from grouping threads to pop-out windows and subthreads on other machines."
+  },
+  "reported_on": "2026-12-10",
+  "primary_product": "t3-code",
+  "related_products": ["codex", "antigravity"],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2130564297822806081",
+      "label": {
+        "zh": "Theo：T3 Code 支持多窗口",
+        "en": "Theo: T3 Code multi-window"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2130555508671361505",
+      "label": {
+        "zh": "Theo：一个线程打开不同 harness 和电脑上的子线程",
+        "en": "Theo: one thread opens subthreads on other harnesses and machines"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2131866365023965508",
+      "label": {
+        "zh": "Theo：0.1.16 把弹出窗口收为 beta",
+        "en": "Theo: 0.1.16 ships pop-out windows as beta"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-10",
+      "lang": "zh",
+      "path": "/2026/12/10/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "path": "/2026/12/10/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "0.1.16 收到 beta",
+        "en": "Beta in 0.1.16"
+      },
+      "note": {
+        "zh": "2026-12-13 日报：T3 Code 0.1.16 把弹出窗口从 nightly 的 labs 收到这个版本，标为 beta。subagents 面板、后台压缩和默认模型等其余变化记在 0.1.16 那片叶子上。",
+        "en": "2026-12-13 digest: T3 Code 0.1.16 moves pop-out windows out of nightly labs and into that release as beta. The subagents panel, background compaction, and the default-model change are on the 0.1.16 leaf."
+      }
+    }
+  ]
+}

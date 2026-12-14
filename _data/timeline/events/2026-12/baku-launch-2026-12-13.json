@@ -1,0 +1,63 @@
+{
+  "id": "baku-launch-2026-12-13",
+  "order": 2,
+  "title": {
+    "zh": "Baku 发布：给 agent 用的常驻无头 Blender，带快照和精确回滚",
+    "en": "Baku launches as a resident headless Blender for agents, with snapshots and exact rollback"
+  },
+  "short": {
+    "zh": "Baku 发布",
+    "en": "Baku launch"
+  },
+  "summary": {
+    "zh": "kmdrfx 介绍 Baku：面向 agent 的常驻无头 Blender，带快照和精确回滚。agent 写 Psychoscript，也就是 JavaScript 形式的 bpy API，不用 Python。仓库写明不需要插件，也不允许任意 Python；agent 得到受限语言、精确回滚和快照，跑在保持常驻的无头 Blender 里，支持 Linux x86_64 和 Apple 芯片的 macOS，并提供 CLI 和 MCP。帖子还说即将从 Blender 中移除所有 Python。仓库创建于 2026 年 12 月 8 日，早于这条介绍帖；介绍日本身没有单独给出日历日，happened_at 保持空白。",
+    "en": "kmdrfx introduced Baku: a resident headless Blender for agents, with snapshots and exact rollback. Agents write Psychoscript, a JavaScript form of the bpy API, not Python. The repo says there is no plugin and no arbitrary Python. The agent gets a restricted language, exact rollback, and snapshots, running in a headless Blender that stays up. It supports Linux x86_64 and Apple-silicon macOS, with a CLI and MCP. The post also said all Python would be removed from Blender. The repo was created on 8 December 2026, before this introduction. The introduction itself has no separate calendar day, so happened_at stays empty."
+  },
+  "brief": {
+    "zh": "Baku 是给 agent 用的常驻无头 Blender，用受限的 JavaScript 操作，并提供快照和精确回滚。支持 Linux x86_64 和 Apple 芯片的 macOS。",
+    "en": "Baku is a resident headless Blender for agents. They drive it with restricted JavaScript, with snapshots and exact rollback, on Linux x86_64 and Apple-silicon macOS."
+  },
+  "why": {
+    "zh": "让 agent 改 3D 场景时可以回滚，而不是执行任意 Python。",
+    "en": "An agent can change a 3D scene and roll it back, instead of running arbitrary Python."
+  },
+  "reported_on": "2026-12-13",
+  "primary_product": "baku",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/kmdrfx/status/2131825649447043423",
+      "label": {
+        "zh": "kmdrfx：介绍 Baku",
+        "en": "kmdrfx: introducing Baku"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://github.com/anomalyco/baku",
+      "label": {
+        "zh": "GitHub：anomalyco/baku",
+        "en": "GitHub: anomalyco/baku"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-13",
+      "lang": "zh",
+      "path": "/2026/12/13/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "en",
+      "path": "/2026/12/13/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

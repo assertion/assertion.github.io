@@ -1,0 +1,95 @@
+{
+  "id": "google-ai-ultra-coding-agents-2026-12-10",
+  "order": 1,
+  "title": {
+    "zh": "Google AI Ultra 试点：个人订阅可在 7 个第三方编码 agent 里用 Gemini 4",
+    "en": "Google AI Ultra pilot: a personal plan can use Gemini 4 in seven third-party coding agents"
+  },
+  "short": {
+    "zh": "Ultra 进第三方",
+    "en": "Ultra in other agents"
+  },
+  "summary": {
+    "zh": "Google 开始 30 天试点，到 2027 年 1 月 9 日：个人 Google 账号上的 AI Ultra 订阅者和家庭方案管理员，可以在 OpenCode、OpenClaw、Hermes Agent、Amp、Vercel 的 fx、Pi 和 omp 里使用 Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 和 Gemini 3.5 Flash-Lite。这份额度单独计算，不占用 Antigravity、Gemini App 和 AI Studio。连接只允许用 Ultra 套餐发起推理，不开放 Gmail、Drive 或 API key。试点期间，家庭组的其他成员、AI Pro、Plus 和 Workspace 不在范围内。Logan Kilpatrick 说第三方额度是一小桶，想多用 Neon，最划算的仍是 Antigravity。Pi、OpenClaw 和 fx 当天确认可以登录。",
+    "en": "Google started a 30-day pilot through 9 January 2027. Personal AI Ultra subscribers on a personal Google account, and family-plan admins, can use Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, and Gemini 3.5 Flash-Lite in OpenCode, OpenClaw, Hermes Agent, Amp, Vercel's fx, Pi, and omp. The quota is separate and does not draw down Antigravity, the Gemini app, or AI Studio. The connection only allows inference on the Ultra plan. It does not grant Gmail, Drive, or an API key. During the pilot, other family-plan members, AI Pro, Plus, and Workspace are out of scope. Logan Kilpatrick said the third-party bucket is small, and that Antigravity is still the most Neon for the money. Pi, OpenClaw, and fx confirmed login the same day."
+  },
+  "brief": {
+    "zh": "个人 Google AI Ultra 可在 OpenCode、Pi 等 7 个第三方编码 agent 里用 Gemini 4。额度单独计算，试点到 2027 年 1 月 9 日。",
+    "en": "Personal Google AI Ultra can use Gemini 4 in seven coding agents, including OpenCode and Pi. The quota is separate. The pilot runs through 9 January 2027."
+  },
+  "why": {
+    "zh": "订阅额度从 Google 自己的产品，接到了多家第三方编码 agent，而且不占用原来的额度。",
+    "en": "A subscription that used to stay inside Google's own products now reaches third-party coding agents, on a separate quota."
+  },
+  "reported_on": "2026-12-10",
+  "primary_product": "google-ai-ultra",
+  "related_products": ["opencode", "pi", "gemini-4-neon"],
+  "kind": "access",
+  "lifecycle": "beta",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Google/status/2130825738446078054",
+      "label": {
+        "zh": "Google：第三方编码 agent 里可以使用 Gemini",
+        "en": "Google: Gemini in third-party coding agents"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+      "label": {
+        "zh": "Logan Kilpatrick：30 天试点，第三方额度是一小桶",
+        "en": "Logan Kilpatrick: a 30-day pilot, and a small third-party bucket"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "label": {
+        "zh": "Google 博客：在符合条件的编码 agent 中使用 Ultra",
+        "en": "Google blog: use Ultra in eligible coding agents"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/mitsuhiko/status/2130793996465098873",
+      "label": {
+        "zh": "Armin Ronacher：Pi 可以登录 Google AI Ultra",
+        "en": "Armin Ronacher: Pi can sign in with Google AI Ultra"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/openclaw/status/2130793311766233305",
+      "label": {
+        "zh": "OpenClaw：12.6 及以上可使用 Ultra 订阅",
+        "en": "OpenClaw: version 12.6 and later can use the Ultra plan"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/rauchg/status/2130797506183467454",
+      "label": {
+        "zh": "Guillermo Rauch：Ultra 订阅进入 fx",
+        "en": "Guillermo Rauch: the Ultra plan reaches fx"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-10",
+      "lang": "zh",
+      "path": "/2026/12/10/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-10",
+      "lang": "en",
+      "path": "/2026/12/10/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

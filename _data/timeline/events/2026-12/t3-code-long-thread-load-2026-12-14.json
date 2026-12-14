@@ -1,0 +1,55 @@
+{
+  "id": "t3-code-long-thread-load-2026-12-14",
+  "order": 1,
+  "title": {
+    "zh": "T3 Code 优化长线程加载：工具调用很多的线程从 12.2 秒降到 89 毫秒",
+    "en": "T3 Code speeds up long-thread loading: a tool-heavy thread drops from 12.2 seconds to 89 milliseconds"
+  },
+  "short": {
+    "zh": "长线程加载",
+    "en": "Long-thread loading"
+  },
+  "summary": {
+    "zh": "Theo 说他花了几天优化 T3 Code 的数据库层，很长的线程在打开时应该明显更快。配图是已合并改动的基准：打开一个工具调用很多的线程从 12.2 秒降到 89 毫秒，约 137 倍；创建带有大量父级历史的线程快 27 倍；翻页浏览 6 万条记录快 23 倍；归档大线程快 15 倍；侧边栏重连快 8.5 倍。他另写，在自己的实际数据上，时间线计数查询的中位数快了 55 倍。图下注明普通的短线程几乎没有差别。这些倍数来自他的基准和他的线程，不是独立复测。这不是 0.1.16 发版说明的重复。",
+    "en": "Theo said several days of database work in T3 Code should make very long threads open much faster. The chart is a benchmark of merged changes: opening a thread with many tool calls fell from 12.2 seconds to 89 milliseconds, about 137 times faster; creating a thread with a large parent history was 27 times faster; paging through 60,000 records was 23 times faster; archiving a large thread was 15 times faster; reconnecting the sidebar was 8.5 times faster. On his own data, the median timeline-count query was 55 times faster. The chart notes that ordinary short threads barely change. Those multiples are his benchmark on his threads, not an independent retest. This is not a repeat of the 0.1.16 release notes."
+  },
+  "brief": {
+    "zh": "T3 Code 优化了长线程的数据库加载。作者的基准里，工具调用很多的线程从 12.2 秒降到 89 毫秒。短线程几乎不变。",
+    "en": "T3 Code sped up database loading for long threads. In the author's benchmark, a tool-heavy thread fell from 12.2 seconds to 89 milliseconds. Short threads barely change."
+  },
+  "why": {
+    "zh": "线程一长，打开本身就会卡住人和 agent。这次把这个等待写进了已合并的改动。",
+    "en": "Once a thread is long, opening it blocks both the person and the agent. This change is in merged work."
+  },
+  "reported_on": "2026-12-14",
+  "primary_product": "t3-code",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2132260064023261506",
+      "label": {
+        "zh": "Theo：长线程加载最多快 137 倍",
+        "en": "Theo: long-thread loading up to 137 times faster"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-14",
+      "lang": "zh",
+      "path": "/2026/12/14/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-14",
+      "lang": "en",
+      "path": "/2026/12/14/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

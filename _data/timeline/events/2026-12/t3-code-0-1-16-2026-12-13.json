@@ -1,0 +1,55 @@
+{
+  "id": "t3-code-0-1-16-2026-12-13",
+  "order": 1,
+  "title": {
+    "zh": "T3 Code 0.1.16：子 agent 面板、后台压缩，并把 GPT-6.3 Astra 设为 Codex 默认模型",
+    "en": "T3 Code 0.1.16 adds a subagents panel and background compaction, and makes GPT-6.3 Astra the default Codex model"
+  },
+  "short": {
+    "zh": "T3 Code 0.1.16",
+    "en": "T3 Code 0.1.16"
+  },
+  "summary": {
+    "zh": "Theo 发布 T3 Code 0.1.16。帖子写 1,306 项改动、143 位贡献者，配图上的发布页写 1,360 项，两处数字不一致，以帖子和配图分别记下。这个版本新增 subagents 面板、面向 Codex、Claude、Pi 和 OpenCode 的后台压缩（beta）、自定义前端，并把 GPT-6.3 Astra 设为默认的 Codex 模型。linked environments 从 Labs 毕业。thread groups 和弹出窗口在 12 月 9 日和 10 日的 nightly labs 里已经出现，这次收进版本并标为 beta，那两步仍记在原来的叶子上。同一天 Codex 在 T3 Code 里的用量翻倍是使用占比，不是这次发版。",
+    "en": "Theo released T3 Code 0.1.16. The post says 1,306 changes from 143 contributors; the release page in the image says 1,360. Both figures are recorded as shown. New in this release: a subagents panel, background compaction in beta for Codex, Claude, Pi, and OpenCode, custom frontends, and GPT-6.3 Astra as the default Codex model. Linked environments leave Labs. Thread groups and pop-out windows were already on nightly labs on 9 and 10 December; this release includes them as beta, and those first steps stay on the earlier leaves. A same-day chart of Codex's share inside T3 Code is usage, not this release."
+  },
+  "brief": {
+    "zh": "T3 Code 0.1.16 加上子 agent 面板和后台压缩，把 GPT-6.3 Astra 设为默认 Codex 模型，并让 linked environments 离开 Labs。",
+    "en": "T3 Code 0.1.16 adds a subagents panel and background compaction, makes GPT-6.3 Astra the default Codex model, and moves linked environments out of Labs."
+  },
+  "why": {
+    "zh": "客户端把新模型设成默认，并补上子 agent 面板和后台压缩，这是 0.1.15 之后的下一版。",
+    "en": "The client makes the new model the default and adds a subagents panel and background compaction. That is the release after 0.1.15."
+  },
+  "reported_on": "2026-12-13",
+  "primary_product": "t3-code",
+  "related_products": ["codex", "claude-code", "pi", "opencode", "gpt-6-3"],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2131866365023965508",
+      "label": {
+        "zh": "Theo：T3 Code 0.1.16",
+        "en": "Theo: T3 Code 0.1.16"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-13",
+      "lang": "zh",
+      "path": "/2026/12/13/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-13",
+      "lang": "en",
+      "path": "/2026/12/13/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

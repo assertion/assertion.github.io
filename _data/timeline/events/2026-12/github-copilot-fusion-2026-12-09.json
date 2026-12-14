@@ -1,0 +1,71 @@
+{
+  "id": "github-copilot-fusion-2026-12-09",
+  "order": 3,
+  "title": {
+    "zh": "GitHub Copilot Fusion：运行时按任务选模型和执行方式，付费用到年底打七折",
+    "en": "GitHub Copilot Fusion picks the model and how it runs, with 30% off for paid users through year end"
+  },
+  "short": {
+    "zh": "Copilot Fusion",
+    "en": "Copilot Fusion"
+  },
+  "summary": {
+    "zh": "GitHub 文档把 Copilot Fusion 写成运行时的模型路由与编排器：模型选择器里选的不是某一个模型，而是一套会按任务挑选模型和执行方式的系统。三种方式是单模型完成、由较轻模型起草再决定是否升级，以及多个模型并行评审后再改。到 2026 年 12 月 31 日，付费 Copilot 用户使用 Fusion 的模型费用打七折。同一条发布里，GitHub 称 Fusion Max 在 Terminal-Bench-Science 0.1 解决率 78.1%，比第二名高 10 个百分点、成本低 74%。那是厂商自己的榜单数字，不是这条叶子的依据。VS Code 展示了在编辑器里把 Fusion 和其他模型做对比。",
+    "en": "GitHub's docs describe Copilot Fusion as a runtime model router. The model picker selects a system that chooses a model and an execution style for the task, not one fixed model. The three styles are a single model, a lighter model that drafts and may escalate, and several models reviewing a draft in parallel before a revision. Through 31 December 2026, paid Copilot users get 30% off Fusion model cost. In the same announcement GitHub said Fusion Max solved 78.1% of Terminal-Bench-Science 0.1, 10 points above second place and 74% cheaper. That ranking is the vendor's own, and it is not why this leaf exists. VS Code showed comparing Fusion with other models in the editor."
+  },
+  "brief": {
+    "zh": "Copilot Fusion 在运行时按任务选择模型和执行方式：单模型、起草后升级，或并行评审。付费用户到 2026 年 12 月 31 日模型费七折。",
+    "en": "Copilot Fusion picks a model and how it runs: one model, a draft that may escalate, or a parallel review. Paid users get 30% off through 31 December 2026."
+  },
+  "why": {
+    "zh": "选模型这件事被做成了产品里的运行时策略，并且带一个写明截止日期的价格。",
+    "en": "Choosing a model is now a runtime policy in the product, with a price and an end date."
+  },
+  "reported_on": "2026-12-09",
+  "primary_product": "github-copilot",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/github/status/2130398686069035060",
+      "label": {
+        "zh": "GitHub：介绍 Copilot Fusion",
+        "en": "GitHub: introducing Copilot Fusion"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+      "label": {
+        "zh": "GitHub 文档：About GitHub Copilot Fusion",
+        "en": "GitHub docs: About GitHub Copilot Fusion"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/code/status/2130407068670599228",
+      "label": {
+        "zh": "VS Code：在编辑器里对比 Fusion",
+        "en": "VS Code: compare Fusion in the editor"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-09",
+      "lang": "zh",
+      "path": "/2026/12/09/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-09",
+      "lang": "en",
+      "path": "/2026/12/09/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

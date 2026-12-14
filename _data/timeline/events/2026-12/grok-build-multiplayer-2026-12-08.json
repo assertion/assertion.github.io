@@ -1,0 +1,71 @@
+{
+  "id": "grok-build-multiplayer-2026-12-08",
+  "order": 2,
+  "title": {
+    "zh": "Grok Build 的 agent 默认多人协作，队友可在同一线程里转向它",
+    "en": "Grok Build agents are multiplayer by default, so teammates can steer one agent together"
+  },
+  "short": {
+    "zh": "Grok Build 多人",
+    "en": "Grok Build multiplayer"
+  },
+  "summary": {
+    "zh": "Grok Build 宣布 agent 默认变成多人协作。可以在 Slack、Microsoft Teams、Linear、Jira 或 GitHub 里 @Build，队友一起转向同一个正在工作的 agent；它会回复、发进度，并在线程里找人对权限。共享面上的 agent 跑团队服务账号，个人密钥和文件不会挂到虚拟机；每条消息仍用发送者自己的鉴权、提交署名和计费。已有用户不用重装，把提及从 Cursor 改成 @Build 即可。poteto 说他们曾用一个多人项目重写 Cursor，多项指标快了 3 到 10 倍。那是当事人叙述，不是公开基准。这是协作方式的变化，不是 12 月 1 日改名那条叶子的续写。",
+    "en": "Grok Build said agents are multiplayer by default. You can @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates steer the same running agent. It replies, posts progress, and asks the right person in the thread for permission. Agents on a shared surface run as a team service account; personal keys and files are not mounted on the VM. Each message still uses the sender's auth, commit attribution, and billing. Existing users do not reinstall; they change the mention from Cursor to @Build. poteto said a multiplayer project rewrote Cursor and was 3 to 10 times faster on several measures. That is her account, not a public benchmark. This is the collaboration change, not a sequel to the 1 December rename."
+  },
+  "brief": {
+    "zh": "Grok Build 的 agent 默认多人协作。可在 Slack、Teams、Linear、Jira 或 GitHub 里 @Build，每条消息仍按发送者鉴权和计费。",
+    "en": "Grok Build agents are multiplayer by default. @Build in Slack, Teams, Linear, Jira, or GitHub. Each message keeps the sender's auth and billing."
+  },
+  "why": {
+    "zh": "云端 agent 从个人会话变成团队共享面，并且把鉴权和计费边界写清楚了。",
+    "en": "Moves a cloud agent from a private session to a shared team surface, and states the auth and billing boundary."
+  },
+  "reported_on": "2026-12-08",
+  "primary_product": "cursor",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2130018821020987417",
+      "label": {
+        "zh": "Grok Build：默认多人协作",
+        "en": "Grok Build: multiplayer by default"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2130018832937038272",
+      "label": {
+        "zh": "Grok Build：团队服务账号与发送者鉴权",
+        "en": "Grok Build: team service account and sender auth"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/poteto/status/2130034239722971458",
+      "label": {
+        "zh": "poteto：多人项目重写 Cursor 的自述",
+        "en": "poteto: her account of rewriting Cursor with a multiplayer project"
+      }
+    }
+  ],
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "digest_refs": [
+    {
+      "date": "2026-12-08",
+      "lang": "zh",
+      "path": "/2026/12/08/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-08",
+      "lang": "en",
+      "path": "/2026/12/08/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
