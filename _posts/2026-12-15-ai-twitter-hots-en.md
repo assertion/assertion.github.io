@@ -16,7 +16,7 @@ highlights:
   - label: "DeepSeek"
     text: "DeepSeek released DeepSeek-V4.1-Flash-1214, citing stronger agentic capabilities and parallel tool calls, and released the weights on Hugging Face and ModelScope. Theo asked how the model actually feels to use for code work; Qoder announced Day-0 support."
   - label: "Devin Outcomes"
-    text: "Cognition introduced Devin Outcomes: measurable goals that Devin Bots can own autonomously. Cognition said they gave Devin the goal of continuously cutting cloud costs, and the same day it found $7.8M a year they did not need. walden_yan called this the age of outcome engineering."
+    text: "Cognition introduced Devin Outcomes: measurable goals that Devin Bots can own autonomously. Cognition said they gave Devin the goal of continuously cutting cloud costs, and the same day it found USD 7.8M a year they did not need. walden_yan called this the age of outcome engineering."
 products: [Skydive, ChatGPT, Codex, DeepSeek-V4.1-Flash-1214, Devin, T3 Code, Claude Code, Qoder, Grok Build]
 stats:
   - value: "128"
