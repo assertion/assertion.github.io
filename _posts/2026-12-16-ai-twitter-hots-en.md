@@ -14,7 +14,7 @@ highlights:
   - label: "Claude Code voice"
     text: "ClaudeDevs announced that you can now have a voice conversation with Claude Code: press the sound wave button and talk through what you want to build or change, and Claude answers out loud and passes it to your session. The feature is in beta for Pro, Max, Ultra, and Team plans, on desktop and web."
   - label: "Harness comparisons"
-    text: "Vals AI released Harness Bench, which tests how much the harness changes a coding agent's score and cost; the Pi team quoted its cost comparison, saying GPT-6.2 Sol cost $1.33 per task on Pi versus $3.18 on OpenCode. Tests by dani_avila7 and LangChain's Deep Agents comparison discussed the same question."
+    text: "Vals AI released Harness Bench, which tests how much the harness changes a coding agent's score and cost; the Pi team quoted its cost comparison, saying GPT-6.2 Sol cost USD 1.33 per task on Pi versus USD 3.18 on OpenCode. Tests by dani_avila7 and LangChain's Deep Agents comparison discussed the same question."
   - label: "Factory Workstreams"
     text: "Factory introduced Workstreams: multiplayer cloud agents for your entire team that run continuously towards an outcome for days, weeks, and even months. dexhorthy said Workstreams gives primitives that help organize agents around outcomes, rather than a division of labor modeled on human roles."
 products: [Claude Code, Pi, OpenCode, Codex, Antigravity, Factory, Workstreams, T3 Code, Deep Agents]
