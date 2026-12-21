@@ -1,0 +1,119 @@
+{
+  "id": "gemini-4-helium-launch-2026-12-19",
+  "order": 1,
+  "title": {
+    "zh": "Google 发布 Gemini 4 Helium，并在首日进入 Antigravity、Copilot、Grok Build 和 Perplexity",
+    "en": "Google launches Gemini 4 Helium, and it reaches Antigravity, Copilot, Grok Build, and Perplexity on day one"
+  },
+  "short": {
+    "zh": "Gemini 4 Helium",
+    "en": "Gemini 4 Helium"
+  },
+  "summary": {
+    "zh": "Google DeepMind 发布 Gemini 4 Helium，主打速度与效率，面向编程、推理和多步工作流，并新增 minimal thinking 档。它成为 Gemini App 中 Gemini agent 的默认模型。Antigravity 称 High 档追平 Gemini Hydrogen 的最高智能分，同时输出 token 减少超过 40%；Extra High 在内部编程测试中提速最高 2 倍。这些是官方数字。GitHub Copilot、Grok Build 和 Perplexity 当天接入。Grok Build 给出的价格是每百万输入 1.50 美元、输出 7.50 美元。这些渠道是这次发布的分发，不另立叶子。",
+    "en": "Google DeepMind launched Gemini 4 Helium, aimed at speed and efficiency for coding, reasoning, and multi-step work, with a new minimal thinking level. It became the default model for the Gemini agent in the Gemini app. Antigravity said High matches Gemini Hydrogen's top intelligence score while using more than 40 percent fewer output tokens, and Extra High is up to 2 times faster on internal coding tests. Those figures are official. GitHub Copilot, Grok Build, and Perplexity added it the same day. Grok Build listed 1.50 dollars per million input tokens and 7.50 per million output. Those channels are distribution of this launch, not separate leaves."
+  },
+  "brief": {
+    "zh": "Gemini 4 Helium 发布，并在首日进入 Antigravity、GitHub Copilot、Grok Build 和 Perplexity。官方强调更少输出 token 和更快的编程回合。",
+    "en": "Gemini 4 Helium launched and reached Antigravity, GitHub Copilot, Grok Build, and Perplexity on day one. Officially it uses fewer output tokens and faster coding turns."
+  },
+  "why": {
+    "zh": "一次面向速度和效率的主力模型发布，并且当天就铺进多家编码工具。",
+    "en": "A speed-and-efficiency model launch that reached several coding tools the same day."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "gemini-4-helium",
+  "related_products": [
+    "antigravity",
+    "github-copilot",
+    "cursor",
+    "perplexity"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "label": {
+        "zh": "Google DeepMind：发布 Gemini Helium",
+        "en": "Google DeepMind: launching Gemini Helium"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "label": {
+        "zh": "Google DeepMind：minimal thinking 与上线清单",
+        "en": "Google DeepMind: minimal thinking and the launch list"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2133990061561553301",
+      "label": {
+        "zh": "Antigravity：全量上线 Gemini Helium",
+        "en": "Antigravity: Gemini Helium for all users"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/github/status/2134003867952034236",
+      "label": {
+        "zh": "GitHub：Gemini Helium 在 Copilot 全面可用",
+        "en": "GitHub: Gemini Helium generally available in Copilot"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2134069587792781466",
+      "label": {
+        "zh": "Grok Build：上线 Gemini Helium 与定价",
+        "en": "Grok Build: Gemini Helium and pricing"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/perplexity_ai/status/2134086822766759970",
+      "label": {
+        "zh": "Perplexity：接入 Gemini Helium",
+        "en": "Perplexity: Gemini Helium is available"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/perplexitydevs/status/2134106718498099528",
+      "label": {
+        "zh": "Perplexity Developers：Helium 进入 Agent API 与 Orchestrator API",
+        "en": "Perplexity Developers: Helium on Agent API and Orchestrator API"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Perplexity API 接入",
+        "en": "Perplexity API support"
+      },
+      "note": {
+        "zh": "2026-12-20 日报：Perplexity Agent API 与 Orchestrator API 上线 Gemini Helium，并称提供 100 万 token 上下文、与 Gemini 4 Hydrogen 同价。这是已发布模型的分发，不另立叶子。首日 Ask 与 Computer 接入已记在 sources 里。",
+        "en": "2026-12-20 digest: Perplexity Agent API and Orchestrator API added Gemini Helium, with a 1M context and the same price as Gemini 4 Hydrogen. This is distribution of a model already recorded, not a second leaf. Day-one Ask and Computer access is already in sources."
+      }
+    }
+  ]
+}

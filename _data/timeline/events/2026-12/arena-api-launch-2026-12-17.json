@@ -1,0 +1,59 @@
+{
+  "id": "arena-api-launch-2026-12-17",
+  "order": 5,
+  "title": {
+    "zh": "Arena 发布 Arena API：在常用 harness 里使用多家前沿模型",
+    "en": "Arena launches the Arena API, to use frontier models from several labs in a familiar harness"
+  },
+  "short": {
+    "zh": "Arena API",
+    "en": "Arena API"
+  },
+  "summary": {
+    "zh": "Arena 发布 Arena API：在常用 harness 里使用多家前沿模型，帖子点名 Claude Opus 5.5、GPT-6.3 Astra、Gemini 4 Neon、Muse Ember、DeepSeek 等，并称不加价。开发者可以切换模型，并在一个地方追踪用量和花费。这是统一入口的发布，不是其中任何一个模型的首发。",
+    "en": "Arena launched the Arena API: use frontier models from several labs in a familiar harness. The post names Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon, Muse Ember, DeepSeek, and others, and says there is no markup. Developers can switch models and track usage and spend in one place. This is a unified entry point, not the first launch of any of those models."
+  },
+  "brief": {
+    "zh": "Arena API 让开发者在常用 harness 里切换多家前沿模型，并在一处追踪用量和花费。官方称不加价。",
+    "en": "The Arena API lets developers switch frontier models in a familiar harness and track usage and spend in one place. Officially there is no markup."
+  },
+  "why": {
+    "zh": "同时用多家模型的团队，可以少管几套账号和账单。",
+    "en": "A team that uses several labs' models can keep fewer accounts and bills."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "arena",
+  "related_products": [
+    "gpt-6-3",
+    "gemini-4-neon",
+    "deepseek-v4-1-flash"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/arena/status/2133271793297404005",
+      "label": {
+        "zh": "Arena：发布 Arena API",
+        "en": "Arena: introducing the Arena API"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

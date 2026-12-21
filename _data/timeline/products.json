@@ -298,5 +298,125 @@
     "name": "Baku",
     "aliases": ["anomalyco/baku"],
     "category": "platform"
+  },
+  {
+    "id": "skydive",
+    "name": "Skydive",
+    "aliases": ["Skydive in ChatGPT", "Skydive computer"],
+    "category": "platform"
+  },
+  {
+    "id": "deepseek-v4-1-flash",
+    "name": "DeepSeek-V4.1-Flash",
+    "aliases": ["DeepSeek-V4.1-Flash-1214", "DeepSeek V4.1 Flash", "deepseek-v4.1-flash-1214"],
+    "category": "model"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "aliases": ["ClinePass", "Cline provider"],
+    "category": "agent"
+  },
+  {
+    "id": "zellic",
+    "name": "Zellic",
+    "aliases": ["V12", "Zellic V12"],
+    "category": "platform"
+  },
+  {
+    "id": "arena",
+    "name": "Arena",
+    "aliases": ["Arena API", "LMArena"],
+    "category": "platform"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "aliases": ["Vercel AI Gateway", "Token Pass", "Audited ZDR"],
+    "category": "platform"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "aliases": ["NodeJS", "Node 26"],
+    "category": "platform"
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "aliases": ["Zed editor", "zed-industries"],
+    "category": "ide"
+  },
+  {
+    "id": "delta",
+    "name": "Delta",
+    "aliases": ["Zed Delta", "delta-pi"],
+    "category": "platform"
+  },
+  {
+    "id": "gemini-4-helium",
+    "name": "Gemini 4 Helium",
+    "aliases": ["Gemini Helium", "Helium"],
+    "category": "model"
+  },
+  {
+    "id": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "aliases": ["Muse Glimmer", "muse-glimmer-1.5"],
+    "category": "model"
+  },
+  {
+    "id": "gpt-live",
+    "name": "GPT-Live",
+    "aliases": ["GPT-Live-1.2", "GPT Live"],
+    "category": "platform"
+  },
+  {
+    "id": "litellm",
+    "name": "LiteLLM",
+    "aliases": ["LiteLLM Enterprise"],
+    "category": "platform"
+  },
+  {
+    "id": "flashprove",
+    "name": "FlashProve",
+    "aliases": ["anthropics/FlashProve"],
+    "category": "platform"
+  },
+  {
+    "id": "cua",
+    "name": "Cua",
+    "aliases": ["Cua Driver Live", "trycua"],
+    "category": "platform"
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "aliases": ["ClawHub"],
+    "category": "agent"
+  },
+  {
+    "id": "coreweave",
+    "name": "CoreWeave",
+    "aliases": ["CoreWeave Serverless Inference", "Agent Lens"],
+    "category": "platform"
+  },
+  {
+    "id": "intellect-4",
+    "name": "INTELLECT-4",
+    "aliases": ["Intellect-4", "INTELLECT 4"],
+    "category": "model"
+  },
+  {
+    "id": "junie",
+    "name": "Junie",
+    "aliases": ["Junie Local", "JetBrains Junie"],
+    "category": "agent"
+  },
+  {
+    "id": "beam",
+    "name": "Beam",
+    "aliases": ["Beam 1.0", "Reflection Beam"],
+    "category": "model"
   }
 ]

@@ -1,0 +1,57 @@
+{
+  "id": "devin-chatgpt-business-quota-2026-12-15",
+  "order": 5,
+  "title": {
+    "zh": "ChatGPT Business 团队的额度可以在 Devin 里使用",
+    "en": "ChatGPT Business team quota now works in Devin"
+  },
+  "short": {
+    "zh": "Business 额度进 Devin",
+    "en": "Business quota in Devin"
+  },
+  "summary": {
+    "zh": "Cognition 说，从当天起，如果团队使用 ChatGPT Business，额度可以在 Devin 里使用。他们称使用 Devin 的团队反馈，连接 ChatGPT 套餐后最多可节省 75%。节省比例是 Cognition 转述的团队反馈，不是独立审计。这是订阅额度跨产品使用，不是 Devin Outcomes 的一部分。",
+    "en": "Cognition said that starting that day, if a team is on ChatGPT Business, the quota works in Devin. They said teams on Devin report up to 75 percent savings by connecting a ChatGPT plan. The savings figure is Cognition reporting team feedback, not an independent audit. This is a subscription quota crossing products, not part of Devin Outcomes."
+  },
+  "brief": {
+    "zh": "ChatGPT Business 团队的额度可以在 Devin 里使用。Cognition 称连接套餐后最多可节省 75%，这是他们转述的反馈。",
+    "en": "ChatGPT Business team quota now works in Devin. Cognition cites up to 75 percent savings from connecting the plan; that is reported feedback."
+  },
+  "why": {
+    "zh": "团队可以把已经在付的 ChatGPT Business 额度用到另一家的编码 agent 上。",
+    "en": "A team can spend a ChatGPT Business quota it already pays for inside another coding agent."
+  },
+  "reported_on": "2026-12-15",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "devin",
+  "related_products": [
+    "chatgpt-work"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2132605655840399558",
+      "label": {
+        "zh": "Cognition：ChatGPT Business 额度可在 Devin 使用",
+        "en": "Cognition: ChatGPT Business quota works in Devin"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-15",
+      "lang": "zh",
+      "path": "/2026/12/15/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-15",
+      "lang": "en",
+      "path": "/2026/12/15/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

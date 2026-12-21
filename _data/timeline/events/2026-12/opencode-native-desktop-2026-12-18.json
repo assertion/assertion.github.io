@@ -1,0 +1,63 @@
+{
+  "id": "opencode-native-desktop-2026-12-18",
+  "order": 1,
+  "title": {
+    "zh": "OpenCode 桌面端告别 Electron，用 Rust UI 库 Rune 重写为原生应用",
+    "en": "OpenCode desktop leaves Electron and is rewritten as a native app on the Rust UI library Rune"
+  },
+  "short": {
+    "zh": "OpenCode 原生桌面",
+    "en": "OpenCode native desktop"
+  },
+  "summary": {
+    "zh": "OpenCode 宣布桌面端不再使用 Electron，已重写为覆盖 macOS、Windows 与 Linux 的原生应用。团队成员 Dax 说底层采用 Rust 跨平台 UI 库 Rune，并称响应更轻快、内存占用更低。这些体验描述是团队自己的说法。这不是 12 月 1 日 OpenCode Mobile 那条叶子。",
+    "en": "OpenCode said the desktop app no longer uses Electron and has been rewritten as a native app for macOS, Windows, and Linux. Team member Dax said it sits on Rune, a cross-platform UI library the team built in Rust, and that it feels lighter and uses less memory. Those experience claims are the team's own. This is not the 1 December OpenCode Mobile leaf."
+  },
+  "brief": {
+    "zh": "OpenCode 桌面端不再使用 Electron，改为覆盖 macOS、Windows 和 Linux 的原生应用，底层是 Rust UI 库 Rune。",
+    "en": "OpenCode desktop no longer uses Electron. It is a native app for macOS, Windows, and Linux, on the Rust UI library Rune."
+  },
+  "why": {
+    "zh": "编码 agent 客户端把桌面壳从 Electron 换成自研原生实现。",
+    "en": "A coding-agent client replaces an Electron shell with a native implementation of its own."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2133552919609778442",
+      "label": {
+        "zh": "OpenCode：桌面端告别 Electron",
+        "en": "OpenCode: desktop leaves Electron"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2133553786144657677",
+      "label": {
+        "zh": "Dax：底层采用 Rust UI 库 Rune",
+        "en": "Dax: the desktop sits on the Rust UI library Rune"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

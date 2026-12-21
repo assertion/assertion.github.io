@@ -1,0 +1,55 @@
+{
+  "id": "antigravity-disk-writes-2026-12-16",
+  "order": 4,
+  "title": {
+    "zh": "Antigravity 2.41.0 修复后台磁盘写入过多",
+    "en": "Antigravity 2.41.0 fixes excessive background disk writes"
+  },
+  "short": {
+    "zh": "磁盘写入修复",
+    "en": "Disk-write fix"
+  },
+  "summary": {
+    "zh": "Antigravity 团队成员说，当天发布的 2.41.0 修复了后台磁盘写入过多。他引用的是 12 月 13 日的用户报告：2.36 和 2.37 里大量写入 SSD 的问题在 2.40.0 中仍然存在。这是可靠性修复，不是 Workspace 账号那条叶子。",
+    "en": "An Antigravity team member said the 2.41.0 release that day fixes excessive background disk writes. He was quoting a 13 December user report that heavy SSD writes from 2.36 and 2.37 were still present in 2.40.0. This is a reliability fix, not the Workspace-account leaf."
+  },
+  "brief": {
+    "zh": "Antigravity 2.41.0 修复后台磁盘写入过多。此前用户报告 2.40.0 里这个问题仍在。",
+    "en": "Antigravity 2.41.0 fixes excessive background disk writes. Users had reported the issue was still present in 2.40.0."
+  },
+  "why": {
+    "zh": "日常使用时对开发者硬盘的占用，被写成一次明确的版本修复。",
+    "en": "A daily disk-wear problem is recorded as a named version fix."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2132740550780686522",
+      "label": {
+        "zh": "Mohan：2.41.0 修复后台磁盘写入过多",
+        "en": "Mohan: 2.41.0 fixes excessive background disk writes"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

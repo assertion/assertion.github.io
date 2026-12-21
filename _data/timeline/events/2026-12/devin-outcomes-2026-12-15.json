@@ -1,0 +1,71 @@
+{
+  "id": "devin-outcomes-2026-12-15",
+  "order": 3,
+  "title": {
+    "zh": "Cognition 推出 Devin Outcomes：让 Devin Bots 自主负责可衡量的目标",
+    "en": "Cognition launches Devin Outcomes, so Devin Bots can own measurable goals"
+  },
+  "short": {
+    "zh": "Devin Outcomes",
+    "en": "Devin Outcomes"
+  },
+  "summary": {
+    "zh": "Cognition 推出 Devin Outcomes，即 Devin Bots 可以自主负责的可衡量目标。他们举例：给 Devin 的目标是持续削减云成本，当天找到每年 780 万美元不必要的开支。工程组织里的例子包括把 CI 从 13 分钟降到 4 分钟、每次 review 便宜 5 倍、每个任务的 compute 减少 28%。这些是 Cognition 自己的数字。Outcomes 面向 Max 和 Teams 账户。这不是 11 月 18 日 Devin Bots 发布的重复。",
+    "en": "Cognition launched Devin Outcomes, measurable goals that Devin Bots can own. They said they gave Devin the goal of continuously cutting cloud costs, and the same day it found USD 7.8 million a year they did not need. Engineering-org examples include CI falling from 13 minutes to 4, each review becoming 5 times cheaper, and compute per task falling 28 percent. Those figures are Cognition's. Outcomes are available to Max and Teams accounts. This is not a second copy of the 18 November Devin Bots launch."
+  },
+  "brief": {
+    "zh": "Devin Outcomes 让 Devin Bots 自主负责可衡量目标，面向 Max 和 Teams。Cognition 给出的 CI、review 成本和 compute 数字是他们自己的。",
+    "en": "Devin Outcomes let Devin Bots own measurable goals, on Max and Teams. The CI, review-cost, and compute figures are Cognition's own."
+  },
+  "why": {
+    "zh": "交给 agent 的单位从单个任务换成持续的、可衡量的目标。",
+    "en": "The unit handed to an agent changes from a single task to an ongoing, measurable goal."
+  },
+  "reported_on": "2026-12-15",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2132539722706956389",
+      "label": {
+        "zh": "Cognition：介绍 Devin Outcomes",
+        "en": "Cognition: introducing Devin Outcomes"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2132539725487743468",
+      "label": {
+        "zh": "Cognition：Outcomes 在工程组织里的效果",
+        "en": "Cognition: Outcomes in the engineering org"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2132539727677165928",
+      "label": {
+        "zh": "Cognition：Outcomes 的可用账户",
+        "en": "Cognition: which accounts can use Outcomes"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-15",
+      "lang": "zh",
+      "path": "/2026/12/15/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-15",
+      "lang": "en",
+      "path": "/2026/12/15/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

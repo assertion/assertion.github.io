@@ -1,0 +1,100 @@
+{
+  "id": "muse-glimmer-1-5-launch-2026-12-19",
+  "order": 2,
+  "title": {
+    "zh": "Meta 以 Apache 2.0 开源 30B 编程模型 Muse Glimmer 1.5",
+    "en": "Meta open-sources Muse Glimmer 1.5, a 30B coding model, under Apache 2.0"
+  },
+  "short": {
+    "zh": "Muse Glimmer 1.5",
+    "en": "Muse Glimmer 1.5"
+  },
+  "summary": {
+    "zh": "Meta 发布并开源 30B 参数模型 Muse Glimmer 1.5，协议为 Apache 2.0，权重在 Hugging Face 等处提供，并开源本地推理包 muse-inference。官方称沿用 Glimmer 1.0 的 30B 架构但完整重训，可在单张消费级 GPU 或受支持的 Mac 上本地运行。4-bit 权重与压缩 KV cache 后，32GB 内存可装入超过 100 万 token 上下文。这些容量数字是官方说法。",
+    "en": "Meta released and open-sourced the 30B model Muse Glimmer 1.5 under Apache 2.0, with weights on Hugging Face and elsewhere, plus the local inference package muse-inference. Officially it keeps the 30B Glimmer 1.0 architecture but is fully retrained, and can run locally on a single consumer GPU or a supported Mac. With 4-bit weights and a compressed KV cache, 32GB of memory can hold more than 1 million tokens of context. Those capacity figures are official."
+  },
+  "brief": {
+    "zh": "Meta 以 Apache 2.0 开源 30B 的 Muse Glimmer 1.5，面向本地编程和 agent。官方称 32GB 内存可装入超过 100 万 token 上下文。",
+    "en": "Meta open-sourced the 30B Muse Glimmer 1.5 under Apache 2.0 for local coding and agents. Officially, 32GB of memory can hold more than 1 million tokens of context."
+  },
+  "why": {
+    "zh": "本地编程模型把商用友好许可、30B 权重和长上下文放进消费级内存。",
+    "en": "A local coding model puts a commercial-friendly license, 30B weights, and a long context into consumer memory."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "muse-glimmer-1-5",
+  "related_products": [
+    "ollama"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AIatMeta/status/2134035004175028414",
+      "label": {
+        "zh": "AI at Meta：开源 Muse Glimmer 1.5",
+        "en": "AI at Meta: open-sourcing Muse Glimmer 1.5"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+      "label": {
+        "zh": "Alexandr Wang：本地运行与定位",
+        "en": "Alexandr Wang: local run and positioning"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/alexandr_wang/status/2134033545391681651",
+      "label": {
+        "zh": "Alexandr Wang：4-bit 与 1M+ 上下文",
+        "en": "Alexandr Wang: 4-bit and 1M+ context"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/alexandr_wang/status/2134033548860620803",
+      "label": {
+        "zh": "Alexandr Wang：muse-inference 与 Apache 2.0",
+        "en": "Alexandr Wang: muse-inference and Apache 2.0"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ollama/status/2134403535123231102",
+      "label": {
+        "zh": "Ollama：一键运行 muse-glimmer-1.5",
+        "en": "Ollama: run muse-glimmer-1.5"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Ollama 接入",
+        "en": "Ollama support"
+      },
+      "note": {
+        "zh": "2026-12-20 日报：Ollama 宣布可用 ollama run muse-glimmer-1.5 在本地运行。这是已发布模型的分发，不另立叶子。",
+        "en": "2026-12-20 digest: Ollama said muse-glimmer-1.5 can be run locally with ollama run muse-glimmer-1.5. This is distribution of a model already recorded, not a second leaf."
+      }
+    }
+  ]
+}

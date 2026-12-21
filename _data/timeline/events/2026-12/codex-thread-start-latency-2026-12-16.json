@@ -1,0 +1,55 @@
+{
+  "id": "codex-thread-start-latency-2026-12-16",
+  "order": 5,
+  "title": {
+    "zh": "Codex 新线程启动延迟降低约 75%，macOS 上从 3.34 秒到 0.87 秒",
+    "en": "Codex cuts new-thread start latency by about 75 percent, from 3.34 seconds to 0.87 on macOS"
+  },
+  "short": {
+    "zh": "Codex 启动延迟",
+    "en": "Codex start latency"
+  },
+  "summary": {
+    "zh": "Codex 团队的 charliermarsh 说，通过更智能的预热，Codex 新线程启动延迟降低约 75%，macOS 上从 3.34 秒到 0.87 秒。这里的启动延迟是指在新线程中按下回车，到发出第一个模型请求之间的时间。图表显示 12 月 8 日前后中位数约 3.34 秒，12 月 15 日前后约 0.87 秒。这些是团队自己的数字。同一天关于 Codex for OSS 名额的提醒不是这次性能变化。",
+    "en": "Codex team member charliermarsh said smarter prewarming cut Codex new-thread start latency by about 75 percent, from 3.34 seconds to 0.87 on macOS. Start latency here is the time from pressing enter in a new thread to the first model request. The chart marks about 3.34 seconds around 8 December and about 0.87 around 15 December. Those figures are the team's own. A same-day reminder about Codex for OSS seats is not this performance change."
+  },
+  "brief": {
+    "zh": "Codex 新线程启动延迟官方称降低约 75%，macOS 上从 3.34 秒到 0.87 秒，原因是更智能的预热。",
+    "en": "Codex says new-thread start latency fell about 75 percent, from 3.34 seconds to 0.87 on macOS, via smarter prewarming."
+  },
+  "why": {
+    "zh": "每次开新任务都要等的那段时间，被写成了可核对的前后数字。",
+    "en": "The wait at the start of every new task is recorded with before-and-after figures."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "codex",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/charliermarsh/status/2132941377189110236",
+      "label": {
+        "zh": "charliermarsh：Codex 新线程启动延迟降低约 75%",
+        "en": "charliermarsh: Codex thread-start latency down about 75 percent"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

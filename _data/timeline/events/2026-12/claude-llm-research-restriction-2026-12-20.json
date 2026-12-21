@@ -1,0 +1,55 @@
+{
+  "id": "claude-llm-research-restriction-2026-12-20",
+  "order": 1,
+  "title": {
+    "zh": "Anthropic 将拦截公开版 Claude 上的 LLM 预训练研究请求",
+    "en": "Anthropic will block LLM pretraining-research requests on public Claude models"
+  },
+  "short": {
+    "zh": "Claude 研究限制",
+    "en": "Claude research limits"
+  },
+  "summary": {
+    "zh": "Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Opus 起，涉及 LLM 预训练研究的请求会被显式拦截；自家应用中自动回退到较早版本，API 开发者可选择是否开启回退。他同时说，自 Fable 5.2 起已在训练侧放缓公开模型在 LLM 研究上的提升，目标是把该项能力大致限制在 Opus 5.5 附近。内部研究模型不受这些限制。日常编程以及金融、推荐、反欺诈等非 LLM 机器学习不在拦截目标之列。社区批评和 MITNC 协议是反应，不是产品变更本身。",
+    "en": "Anthropic co-founder Sam McCandlish said that from the next Opus, requests about LLM pretraining research will be explicitly blocked. In Anthropic's own apps the request falls back to an earlier model; API developers can choose whether fallback is on. He also said that since Fable 5.2 the team has slowed public-model gains on LLM research, aiming to keep that ability roughly around Opus 5.5. Internal research models are not under these limits. Everyday coding, and non-LLM machine learning such as finance, ranking, and fraud, are not the target. Community criticism and the MITNC license are reactions, not the product change itself."
+  },
+  "brief": {
+    "zh": "Anthropic 称从下一代 Opus 起拦截公开版 Claude 上的 LLM 预训练研究请求。内部研究模型不受此限。日常编程不在拦截目标之列。",
+    "en": "From the next Opus, public Claude will block LLM pretraining-research requests. Internal models are not under that limit. Everyday coding is not the target."
+  },
+  "why": {
+    "zh": "公开模型能做什么研究，开始被写成明确的产品限制，而且内外模型并不相同。",
+    "en": "What research a public model may do is now a stated product limit, and internal models are not under the same rule."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "announced",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "label": {
+        "zh": "Sam McCandlish：扩大 Claude 在 AI 研究领域的限制",
+        "en": "Sam McCandlish: expanding Claude limits on AI research"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

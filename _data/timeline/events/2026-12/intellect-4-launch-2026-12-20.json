@@ -1,0 +1,63 @@
+{
+  "id": "intellect-4-launch-2026-12-20",
+  "order": 2,
+  "title": {
+    "zh": "PrimeIntellect 以 MIT 协议开源递归语言模型 INTELLECT-4",
+    "en": "PrimeIntellect open-sources INTELLECT-4, a recursive language model, under MIT"
+  },
+  "short": {
+    "zh": "INTELLECT-4",
+    "en": "INTELLECT-4"
+  },
+  "summary": {
+    "zh": "PrimeIntellect 发布并以 MIT 协议开源 INTELLECT-4，定位为原生按递归语言模型范式训练的开放权重模型。稀疏架构，总参数 284B、激活参数 13B，主打长程编程、知识工作和多智能体编排。目前在 Prime Agent 中免费使用，收集的轨迹将用于后续训练 INTELLECT-4.1。vLLM 宣布 Day-0 支持，并给出多款 NVIDIA GPU 的部署配方。vLLM 支持是分发，不另立叶子。同日 DeepSeek-V4.1-Flash 在 GB200 与 H200 上的逐比特一致验证是推理工程笔记，不另立叶子。",
+    "en": "PrimeIntellect released INTELLECT-4 under MIT, as an open-weight model trained as a recursive language model. It is sparse, with 284B total parameters and 13B active, aimed at long-horizon coding, knowledge work, and multi-agent orchestration. It is free in Prime Agent for now; collected traces will train INTELLECT-4.1. vLLM announced Day-0 support and recipes for several NVIDIA GPUs. vLLM support is distribution, not a second leaf. Same-day bitwise checks of DeepSeek-V4.1-Flash on GB200 and H200 are an inference-engineering note, not a new leaf."
+  },
+  "brief": {
+    "zh": "INTELLECT-4 以 MIT 协议开源：总参数 284B、激活 13B 的递归语言模型，面向长程编程和多智能体编排。vLLM 提供 Day-0 支持。",
+    "en": "INTELLECT-4 is open under MIT: a recursive language model with 284B total and 13B active parameters, aimed at long-horizon coding and multi-agent work. vLLM has Day-0 support."
+  },
+  "why": {
+    "zh": "开源权重阵营出现一个按递归规划训练、激活参数可控的长程编程模型。",
+    "en": "The open-weight set gains a long-horizon coding model trained for recursive planning, with a modest active-parameter count."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "intellect-4",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/PrimeIntellect/status/2134141352564969675",
+      "label": {
+        "zh": "PrimeIntellect：发布 INTELLECT-4",
+        "en": "PrimeIntellect: releasing INTELLECT-4"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/vllm_project/status/2134151216582304212",
+      "label": {
+        "zh": "vLLM：Day-0 支持 INTELLECT-4",
+        "en": "vLLM: Day-0 support for INTELLECT-4"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

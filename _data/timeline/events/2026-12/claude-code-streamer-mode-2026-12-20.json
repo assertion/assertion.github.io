@@ -1,0 +1,55 @@
+{
+  "id": "claude-code-streamer-mode-2026-12-20",
+  "order": 4,
+  "title": {
+    "zh": "Claude Code 上线 Streamer Mode，方便录屏和直播时隐藏敏感信息",
+    "en": "Claude Code ships Streamer Mode, to hide sensitive information while recording or streaming"
+  },
+  "short": {
+    "zh": "Streamer Mode",
+    "en": "Streamer Mode"
+  },
+  "summary": {
+    "zh": "Claude Code 团队成员 Thariq 宣布 Streamer Mode 上线，方便在录屏、分享或直播时隐藏敏感信息。他说团队测试时发现模型本身已经不太容易吐出敏感内容，侧边栏哪些内容该隐藏仍在收集反馈。同日关于 /verify 和 Stop hook 的帖子是用法说明，不记入这条。",
+    "en": "Claude Code team member Thariq said Streamer Mode is live, to hide sensitive information while recording, sharing, or streaming. He said testing found the model itself is already less likely to emit secrets, and the team is still collecting feedback on what the sidebar should hide. Same-day posts about /verify and Stop hooks are usage guidance and stay off this leaf."
+  },
+  "brief": {
+    "zh": "Claude Code 上线 Streamer Mode，在录屏、分享或直播时隐藏敏感信息。侧边栏隐藏范围仍在收集反馈。",
+    "en": "Claude Code shipped Streamer Mode, to hide sensitive information while recording, sharing, or streaming. What the sidebar hides is still collecting feedback."
+  },
+  "why": {
+    "zh": "把编码会话拿去直播或录屏时，敏感信息有了一个产品开关。",
+    "en": "When a coding session is recorded or streamed, hiding secrets now has a product switch."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/trq212/status/2134383291226787907",
+      "label": {
+        "zh": "Thariq：Claude Code 上线 Streamer Mode",
+        "en": "Thariq: Claude Code Streamer Mode"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

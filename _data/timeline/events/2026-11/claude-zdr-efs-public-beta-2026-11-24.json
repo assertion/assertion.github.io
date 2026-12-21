@@ -45,6 +45,14 @@
         "zh": "介绍文章",
         "en": "Announcement article"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "label": {
+        "zh": "Claude Platform：开放 ZDR 与 Enterprise Frontier Safeguards 公测",
+        "en": "Claude Platform: ZDR and Enterprise Frontier Safeguards public beta"
+      }
     }
   ],
   "digest_refs": [
@@ -59,5 +67,16 @@
       "path": "/2026/11/24/ai-twitter-hots-en"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "向应用开发者开放",
+        "en": "Opened to app developers"
+      },
+      "note": {
+        "zh": "2026-12-18 日报：Claude Platform 向应用开发者开放带 Enterprise Frontier Safeguards 的零数据保留公测。过去这套能力主要覆盖企业内部自用；现在基于 Claude Platform 构建编程 agent、分析或法务工具的厂商，可以把 ZDR 透传给下游合规客户，并支持包括 Claude Fable 5.2 在内的前沿模型。这是同一条 ZDR 能力的范围扩大，不另立叶子。",
+        "en": "2026-12-18 digest: Claude Platform opened a public beta of zero data retention with Enterprise Frontier Safeguards to app developers. The capability had mainly covered a company's own internal use. Vendors building coding agents, analysis, or legal tools on Claude Platform can now pass ZDR through to downstream compliance customers, including frontier models such as Claude Fable 5.2. This widens the same ZDR capability; it does not get a second leaf."
+      }
+    }
+  ]
 }

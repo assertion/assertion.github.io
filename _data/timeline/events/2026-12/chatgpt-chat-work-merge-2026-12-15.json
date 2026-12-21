@@ -1,0 +1,82 @@
+{
+  "id": "chatgpt-chat-work-merge-2026-12-15",
+  "order": 4,
+  "title": {
+    "zh": "ChatGPT 把 Chat 和 Work 合成一个体验，GPT-6.3 Astra 进入 chat",
+    "en": "ChatGPT merges Chat and Work into one experience, and GPT-6.3 Astra comes to chat"
+  },
+  "short": {
+    "zh": "Chat 与 Work 合并",
+    "en": "Chat and Work merge"
+  },
+  "summary": {
+    "zh": "ChatGPT 宣布 Chat 和 Work 合成一个体验。在 Instant 模式下，更复杂的任务可以自动使用更高推理强度，用户也可以用滑块选择思考深度。使用更高推理时，任何模型都可以用内置浏览器，并在云端创建或编辑文件。当天面向 Pro 推出，本周晚些时候面向 Plus 和 Business，覆盖手机、网页和桌面。Tibo Sottiaux 说这也意味着 GPT-6.3 Astra 进入 chat。ChatGPT 和 Codex 现在共享一个用量额度；Instant 文字对话不限量，不计入该额度。套餐里原有的模型仍可使用。",
+    "en": "ChatGPT said Chat and Work are now one experience. On Instant, more complex tasks can use higher reasoning automatically, and a slider sets how deeply it thinks. With higher reasoning, any model can use the built-in browser and create or edit files in the cloud. It started with Pro that day, then Plus and Business later in the week, on mobile, web, and desktop. Tibo Sottiaux said this also means GPT-6.3 Astra is coming to chat. ChatGPT and Codex now share one usage allowance. Instant text chats are unlimited and do not count toward it. Models already on the plan stay available."
+  },
+  "brief": {
+    "zh": "ChatGPT 把 Chat 和 Work 合成一个体验，GPT-6.3 Astra 进入 chat。ChatGPT 和 Codex 共享用量额度，Instant 文字对话不计入。",
+    "en": "ChatGPT merges Chat and Work. GPT-6.3 Astra comes to chat. ChatGPT and Codex share one allowance; Instant text chats do not count toward it."
+  },
+  "why": {
+    "zh": "用户不再在 Chat 和 Work 两个模式之间切换，用量也和 Codex 绑在一起。",
+    "en": "People no longer switch between Chat and Work, and the allowance is now shared with Codex."
+  },
+  "reported_on": "2026-12-15",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "chatgpt-work",
+  "related_products": [
+    "gpt-6-3",
+    "codex"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "label": {
+        "zh": "ChatGPT：Chat 和 Work 合并为一个体验",
+        "en": "ChatGPT: Chat and Work become one experience"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ChatGPT/status/2132537085676732642",
+      "label": {
+        "zh": "ChatGPT：共享用量额度等说明",
+        "en": "ChatGPT: shared usage allowance and other notes"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "label": {
+        "zh": "Tibo：GPT-6.3 Astra 将进入 chat",
+        "en": "Tibo: GPT-6.3 Astra is coming to chat"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2132540379354513494",
+      "label": {
+        "zh": "Tibo：推出节奏",
+        "en": "Tibo: rollout schedule"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-15",
+      "lang": "zh",
+      "path": "/2026/12/15/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-15",
+      "lang": "en",
+      "path": "/2026/12/15/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

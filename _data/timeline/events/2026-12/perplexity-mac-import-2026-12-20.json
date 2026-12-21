@@ -1,0 +1,59 @@
+{
+  "id": "perplexity-mac-import-2026-12-20",
+  "order": 6,
+  "title": {
+    "zh": "Perplexity Mac App 可导入 Claude Code 与 Codex 的配置和会话",
+    "en": "The Perplexity Mac app can import Claude Code and Codex config and sessions"
+  },
+  "short": {
+    "zh": "Mac 导入会话",
+    "en": "Mac session import"
+  },
+  "summary": {
+    "zh": "Perplexity CEO 确认，Perplexity Mac App 可以导入现有的 Claude Code 与 Codex 配置及会话，并继续工作，同时可切换到 Gemini Helium、Neon 等模型。同日 Agent API 与 Orchestrator API 接入 Gemini Helium，是 Helium 发布的分发，记在 Helium 叶子的 updates 里。",
+    "en": "Perplexity's CEO confirmed that the Perplexity Mac app can import existing Claude Code and Codex config and sessions and continue the work, and can switch to models such as Gemini Helium and Neon. Same-day Helium support on the Agent API and Orchestrator API is distribution of the Helium launch, recorded as an update on the Helium leaf."
+  },
+  "brief": {
+    "zh": "Perplexity Mac App 可导入 Claude Code 与 Codex 的配置和会话，并继续工作，也可切换到其他前沿模型。",
+    "en": "The Perplexity Mac app can import Claude Code and Codex config and sessions, continue the work, and switch to other frontier models."
+  },
+  "why": {
+    "zh": "换到多模型入口时，不必丢掉已经在用的编码 agent 配置。",
+    "en": "Moving to a multi-model entry point does not require throwing away a coding-agent setup already in use."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "perplexity",
+  "related_products": [
+    "claude-code",
+    "codex",
+    "gemini-4-helium"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AravSrinivas/status/2134352605853954397",
+      "label": {
+        "zh": "Aravind Srinivas：Mac App 导入 Claude Code 与 Codex",
+        "en": "Aravind Srinivas: Mac app imports Claude Code and Codex"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

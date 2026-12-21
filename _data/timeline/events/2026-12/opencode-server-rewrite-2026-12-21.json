@@ -1,0 +1,55 @@
+{
+  "id": "opencode-server-rewrite-2026-12-21",
+  "order": 2,
+  "title": {
+    "zh": "OpenCode 重写服务端，未专项优化前完整服务约占 10 MB 内存",
+    "en": "OpenCode rewrites its server; the full service uses about 10 MB of memory before dedicated optimization"
+  },
+  "short": {
+    "zh": "OpenCode 服务端重写",
+    "en": "OpenCode server rewrite"
+  },
+  "summary": {
+    "zh": "OpenCode 联合创始人 Dax Raad 说，团队完成服务端底层重写，在尚未做专项优化时，整个服务在支撑桌面客户端运行时仅占用 10 MB 内存。他补充说 CLI 本身即是服务端。10 MB 是作者自己的数字。这不是 12 月 18 日原生桌面那条叶子。",
+    "en": "OpenCode co-founder Dax Raad said the team finished a server rewrite, and that before dedicated optimization the whole service used 10 MB of memory while serving the desktop client. He added that the CLI is the server. The 10 MB figure is the author's own. This is not the 18 December native-desktop leaf."
+  },
+  "brief": {
+    "zh": "OpenCode 重写服务端。作者称未专项优化前，支撑桌面客户端的完整服务约占 10 MB 内存。",
+    "en": "OpenCode rewrote its server. The author says the full service used about 10 MB of memory serving the desktop client, before dedicated optimization."
+  },
+  "why": {
+    "zh": "同时开多个仓库和后台会话时，工具自己的常驻内存被写成可核对的数字。",
+    "en": "When several repos and background sessions stay open, the tool's own resident memory is recorded as a checkable figure."
+  },
+  "reported_on": "2026-12-21",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2134550365203030028",
+      "label": {
+        "zh": "Dax：服务端重写后约占 10 MB 内存",
+        "en": "Dax: the rewritten server uses about 10 MB"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-21",
+      "lang": "zh",
+      "path": "/2026/12/21/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "en",
+      "path": "/2026/12/21/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

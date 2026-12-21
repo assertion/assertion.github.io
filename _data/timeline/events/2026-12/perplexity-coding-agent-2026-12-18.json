@@ -1,0 +1,71 @@
+{
+  "id": "perplexity-coding-agent-2026-12-18",
+  "order": 3,
+  "title": {
+    "zh": "Perplexity 推出 Coding Agent，并公开 Code Mode harness 重写",
+    "en": "Perplexity launches a Coding Agent and describes a Code Mode harness rewrite"
+  },
+  "short": {
+    "zh": "Perplexity 编程 agent",
+    "en": "Perplexity coding agent"
+  },
+  "summary": {
+    "zh": "Perplexity CEO 宣布 Perplexity 正式成为编程 agent。他说发布门槛是等到自家工程师自然迁过来，到 12 月第一周内部 80% 的 PR 已由 Perplexity 创建。团队随后打通跨机器编排，并用 Code Mode 重写通用 harness。过去 6 个月内部合并 PR 增长 3.7 倍，最近 3 个月回滚率下降超过 55%。这些是公司自己的数字。这不是 11 月 20 日 Computer Brain 技能那条叶子。",
+    "en": "Perplexity's CEO said Perplexity is now a coding agent. He said the launch bar was waiting until their own engineers moved over; by the first week of December, 80 percent of internal PRs were created by Perplexity. The team then connected orchestration across machines and rewrote a general harness for Code Mode. Over six months, merged PRs grew 3.7 times; over the last three months the rollback rate fell more than 55 percent. Those figures are the company's own. This is not the 20 November Computer Brain skills leaf."
+  },
+  "brief": {
+    "zh": "Perplexity 推出 Coding Agent，并用 Code Mode 重写 harness。内部 80% PR、3.7 倍合并量和回滚率下降都是公司自己的数字。",
+    "en": "Perplexity launched a Coding Agent and rewrote the harness for Code Mode. The 80 percent internal PRs, 3.7 times merges, and rollback drop are the company's own figures."
+  },
+  "why": {
+    "zh": "搜索产品把编码 agent 做成可对外发布的产品，并说明云沙箱为何进不了研发主流程。",
+    "en": "A search product ships a coding agent, and says why a cloud sandbox stayed out of the main engineering path."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "perplexity",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AravSrinivas/status/2133618590335094924",
+      "label": {
+        "zh": "Aravind Srinivas：Perplexity 成为 Coding Agent",
+        "en": "Aravind Srinivas: Perplexity becomes a coding agent"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AravSrinivas/status/2133620236817457204",
+      "label": {
+        "zh": "Aravind Srinivas：重写 Code Mode harness",
+        "en": "Aravind Srinivas: rewriting the Code Mode harness"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/denisyarats/status/2133618377419608190",
+      "label": {
+        "zh": "Denis Yarats：重构通用 harness",
+        "en": "Denis Yarats: rebuilding the general harness"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

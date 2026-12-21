@@ -1,0 +1,55 @@
+{
+  "id": "antigravity-ttft-2026-12-17",
+  "order": 6,
+  "title": {
+    "zh": "Antigravity 把每次模型调用的平均首 token 时间降低 8.5%",
+    "en": "Antigravity cuts mean time to first token by 8.5 percent on every model call"
+  },
+  "short": {
+    "zh": "首 token 时间",
+    "en": "Time to first token"
+  },
+  "summary": {
+    "zh": "Antigravity 团队成员说，通过把请求压缩到接近原来的一半，每次模型调用的平均首 token 时间降低 8.5%，网络条件较差时收益可能更大。这是官方前后对比，不是第三方复测。它和前一天的 Workspace 账号、磁盘写入修复不是同一件事。",
+    "en": "An Antigravity team member said compressing requests by close to 2 times cut mean time to first token by 8.5 percent on every model call, with a possibly larger win on a weaker connection. That is the team's own comparison, not an independent retest. It is not the previous day's Workspace accounts or disk-write fix."
+  },
+  "brief": {
+    "zh": "Antigravity 称通过压缩请求，每次模型调用的平均首 token 时间降低 8.5%。这是团队自己的数字。",
+    "en": "Antigravity says compressing requests cut mean time to first token by 8.5 percent on every model call. The figure is the team's own."
+  },
+  "why": {
+    "zh": "发出请求后多久看到模型开始回复，被写成一次可核对的性能更新。",
+    "en": "How long until the model starts answering is recorded as a checkable performance update."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": null,
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2133040332355125715",
+      "label": {
+        "zh": "Mohan：平均首 token 时间降低 8.5%",
+        "en": "Mohan: mean time to first token down 8.5 percent"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

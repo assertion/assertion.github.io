@@ -1,0 +1,55 @@
+{
+  "id": "vercel-audited-zdr-2026-12-18",
+  "order": 8,
+  "title": {
+    "zh": "Vercel AI Gateway 上线经过第三方审计的 Audited ZDR",
+    "en": "Vercel AI Gateway ships Audited ZDR, reviewed by an independent security firm"
+  },
+  "short": {
+    "zh": "Audited ZDR",
+    "en": "Audited ZDR"
+  },
+  "summary": {
+    "zh": "Vercel 宣布在 AI Gateway 上线经过独立安全机构审计的 Audited ZDR。官方列出六项要求，包括无持久化存储、覆盖子处理方、绝不回退到非 ZDR 端点，并向每条 ZDR 路由发送金丝雀诱饵凭证来持续验证。这是 Gateway 上的合规层，不是 12 月 6 日 Ergo 进入 Token Pass 那次分发。同日 DeepSeek 1214 在 Gateway 上的采用数字是用量，记在 DeepSeek 那条叶子的 updates 里。",
+    "en": "Vercel said AI Gateway now has Audited ZDR, reviewed by an independent security firm. Official requirements include no persistent storage, coverage of subprocessors, and never falling back to a non-ZDR endpoint, plus canary credentials sent on every ZDR route to keep checking. This is a compliance layer on the Gateway, not the 6 December listing of Ergo on Token Pass. Same-day adoption figures for DeepSeek 1214 on the Gateway are usage, recorded as an update on the DeepSeek leaf."
+  },
+  "brief": {
+    "zh": "Vercel AI Gateway 上线经第三方审计的 Audited ZDR，并用金丝雀凭证持续检查 ZDR 路由。",
+    "en": "Vercel AI Gateway ships Audited ZDR, reviewed by a third party, and keeps checking ZDR routes with canary credentials."
+  },
+  "why": {
+    "zh": "零数据保留从一句承诺，变成可被外部审计、并持续抽查的路由层。",
+    "en": "Zero data retention moves from a stated promise to a route layer that can be audited and continuously checked."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "vercel",
+  "related_products": [],
+  "kind": "reliability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/rauchg/status/2133645637933756659",
+      "label": {
+        "zh": "Guillermo Rauch：Audited ZDR 的要求与金丝雀校验",
+        "en": "Guillermo Rauch: Audited ZDR requirements and canary checks"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

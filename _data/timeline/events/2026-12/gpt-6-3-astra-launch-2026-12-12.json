@@ -23,7 +23,14 @@
   },
   "reported_on": "2026-12-12",
   "primary_product": "gpt-6-3",
-  "related_products": ["chatgpt-work", "codex", "devin", "github-copilot", "linear", "perplexity"],
+  "related_products": [
+    "chatgpt-work",
+    "codex",
+    "devin",
+    "github-copilot",
+    "linear",
+    "perplexity"
+  ],
   "kind": "launch",
   "lifecycle": "ga",
   "importance": "high",
@@ -115,6 +122,14 @@
         "zh": "Perplexity：外部用量超过 2000 亿 token",
         "en": "Perplexity: external usage passed 200 billion tokens"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "label": {
+        "zh": "Tibo：GPT-6.3 Astra 将进入 chat",
+        "en": "Tibo: GPT-6.3 Astra is coming to chat"
+      }
     }
   ],
   "happened_at": null,
@@ -150,6 +165,16 @@
       "note": {
         "zh": "2026-12-14 日报：Tibo 送出 600 个 Pro 100 兑换码，各含一个月，用来试用这个模型；他起初说有 500 个。Perplexity 的 Arav Srinivas 说，这个模型在 Perplexity 上的外部用量先超过 1000 亿 token，后来超过 2000 亿。这些用量是 Perplexity 的数字。私信数量不写入。",
         "en": "2026-12-14 digest: Tibo handed out 600 Pro 100 codes, each a free month, to try the model. He had started with 500. Perplexity's Arav Srinivas said external usage on Perplexity passed 100 billion tokens, then 200 billion. Those usage figures are Perplexity's. Direct-message counts stay out."
+      }
+    },
+    {
+      "label": {
+        "zh": "进入 ChatGPT chat",
+        "en": "Coming to ChatGPT chat"
+      },
+      "note": {
+        "zh": "2026-12-15 日报：ChatGPT 把 Chat 和 Work 合成一个体验，Tibo Sottiaux 说这也意味着 GPT-6.3 Astra 进入 chat。当天面向 Pro，Plus 和 Business 在随后几天。Chat 与 Work 合并本身另立叶子，这里只记模型进入 chat。",
+        "en": "2026-12-15 digest: ChatGPT merged Chat and Work, and Tibo Sottiaux said this also means GPT-6.3 Astra is coming to chat. Pro that day, Plus and Business over the next few days. The Chat and Work merge itself is a separate leaf; this update only records the model reaching chat."
       }
     }
   ]

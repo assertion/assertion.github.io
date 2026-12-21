@@ -1,0 +1,57 @@
+{
+  "id": "t3-code-0-1-17-2026-12-20",
+  "order": 3,
+  "title": {
+    "zh": "T3 Code 0.1.17：语音直发、Needs you 状态，以及一批性能改动",
+    "en": "T3 Code 0.1.17 adds voice notes and a Needs you state, plus a large set of performance changes"
+  },
+  "short": {
+    "zh": "T3 Code 0.1.17",
+    "en": "T3 Code 0.1.17"
+  },
+  "summary": {
+    "zh": "Theo 发布 T3 Code 0.1.17。他说 6 天内 240 位贡献者合入超过 2,500 项改动，其中超过 500 项是性能优化。新功能包括把原始音频发给模型的 Voice notes、按仓库绑定 GitHub 账号、远程 Linux 终端链接在内置浏览器打开、Broadcast mode、/fork、Needs you 待人工介入状态、MCP 登录态后台续期等。贡献者和改动数量是作者自己的统计。这不是 12 月 14 日长线程加载那条叶子。",
+    "en": "Theo released T3 Code 0.1.17. He said 240 contributors landed more than 2,500 changes in 6 days, including more than 500 performance changes. New features include Voice notes that send raw audio to the model, per-repo GitHub accounts, opening remote Linux terminal links in the built-in browser, Broadcast mode, /fork, a Needs you state, background MCP session renewal, and more. The contributor and change counts are the author's own. This is not the 14 December long-thread loading leaf."
+  },
+  "brief": {
+    "zh": "T3 Code 0.1.17 加上语音直发、Needs you 状态和按仓库绑定的 GitHub 账号。作者称 6 天合入超过 2,500 项改动。",
+    "en": "T3 Code 0.1.17 adds voice notes, a Needs you state, and per-repo GitHub accounts. The author says more than 2,500 changes landed in 6 days."
+  },
+  "why": {
+    "zh": "客户端继续按版本收进多人协作和待人工介入的状态，而不只是修一个加载路径。",
+    "en": "The client keeps shipping collaboration and human-needed states in a named release, not only a loading-path fix."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "t3-code",
+  "related_products": [
+    "pi"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2134132514877030684",
+      "label": {
+        "zh": "Theo：发布 T3 Code 0.1.17",
+        "en": "Theo: T3 Code 0.1.17"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

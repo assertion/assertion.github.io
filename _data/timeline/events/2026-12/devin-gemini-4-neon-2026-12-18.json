@@ -1,0 +1,57 @@
+{
+  "id": "devin-gemini-4-neon-2026-12-18",
+  "order": 6,
+  "title": {
+    "zh": "Cognition 把 Gemini 4 Neon 接入 Devin harness，承接部分原属 Opus 5.5 的任务",
+    "en": "Cognition routes Gemini 4 Neon into the Devin harness for some tasks that had gone to Opus 5.5"
+  },
+  "short": {
+    "zh": "Devin 接入 Neon",
+    "en": "Neon in Devin"
+  },
+  "summary": {
+    "zh": "Cognition 发布技术报告，说明为何把 Google 的 Gemini 4 Neon 整合进 Devin 的 agent harness，用来承接大量此前路由给 Claude Opus 5.5 的任务。这是生产路由的变化，不是 Gemini 4 Neon 的首发。Neon 的正式发布已记在 11 月 19 日。",
+    "en": "Cognition published a technical report on why it put Google's Gemini 4 Neon into Devin's agent harness, to take a large share of tasks that had been routed to Claude Opus 5.5. This is a production routing change, not the first launch of Gemini 4 Neon. Neon's general release is already on 19 November."
+  },
+  "brief": {
+    "zh": "Devin 把部分原属 Opus 5.5 的任务改路由到 Gemini 4 Neon。这是 harness 里的模型分工，不是 Neon 首发。",
+    "en": "Devin routes some tasks that had gone to Opus 5.5 onto Gemini 4 Neon. This is model routing in the harness, not Neon's first launch."
+  },
+  "why": {
+    "zh": "头部自主编程 agent 不再把所有步骤都交给单一旗舰模型。",
+    "en": "A leading autonomous coding agent no longer sends every step to a single flagship model."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "devin",
+  "related_products": [
+    "gemini-4-neon"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2133643714304323878",
+      "label": {
+        "zh": "Cognition：将 Gemini 4 Neon 接入 Devin harness",
+        "en": "Cognition: Gemini 4 Neon in the Devin harness"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
