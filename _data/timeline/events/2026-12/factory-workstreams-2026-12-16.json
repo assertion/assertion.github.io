@@ -1,0 +1,71 @@
+{
+  "id": "factory-workstreams-2026-12-16",
+  "order": 2,
+  "title": {
+    "zh": "Factory 推出 Workstreams：面向团队、可连续运行数天到数月的云端 agent",
+    "en": "Factory launches Workstreams: team cloud agents that can run for days or months toward one goal"
+  },
+  "short": {
+    "zh": "Factory Workstreams",
+    "en": "Factory Workstreams"
+  },
+  "summary": {
+    "zh": "Factory 推出 Workstreams：面向整个团队的多人云端 agent，可以连续数天、数周甚至数月朝着一个目标运行。团队设定目标后，orchestrator 规划任务并分配给云端 agent；任何成员都可以介入调整方向；agent 之间共享上下文、skill、记忆和策略。可以从漏洞修复、迁移、自动研究等模板开始。这不是 12 月 10 日个人免费那条叶子的续写。",
+    "en": "Factory launched Workstreams: multiplayer cloud agents for a whole team that run toward one goal for days, weeks, or months. After the team sets a goal, an orchestrator plans tasks and assigns them to cloud agents. Any member can step in and change direction. Agents share context, skills, memory, and policy. Templates include vulnerability fixes, migrations, and automated research. This is not a sequel to the 10 December free-for-individuals leaf."
+  },
+  "brief": {
+    "zh": "Factory Workstreams 让团队的云端 agent 连续数天到数月朝着一个目标运行，成员可以中途调整方向。",
+    "en": "Factory Workstreams let a team's cloud agents run for days or months toward one goal, and members can change direction mid-run."
+  },
+  "why": {
+    "zh": "agent 的工作单位从单个任务扩到团队共享、长时间运行的目标。",
+    "en": "The unit of agent work grows from a single task to a shared, long-running team goal."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "factory",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/factory/status/2132899014794490058",
+      "label": {
+        "zh": "Factory：介绍 Workstreams",
+        "en": "Factory: introducing Workstreams"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/factory/status/2132899026676973635",
+      "label": {
+        "zh": "Factory：Workstreams 如何工作",
+        "en": "Factory: how Workstreams work"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/factory/status/2132899038559346825",
+      "label": {
+        "zh": "Factory：从模板开始",
+        "en": "Factory: start from a template"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

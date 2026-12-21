@@ -1,0 +1,63 @@
+{
+  "id": "grok-bot-1-14-0-2026-12-21",
+  "order": 3,
+  "title": {
+    "zh": "Grok Bot 1.14.0：置顶 Point and Chat、行内连接应用，并可重置云端电脑",
+    "en": "Grok Bot 1.14.0 keeps Point and Chat on top, connects apps inline, and can reset the cloud computer"
+  },
+  "short": {
+    "zh": "Grok Bot 1.14.0",
+    "en": "Grok Bot 1.14.0"
+  },
+  "summary": {
+    "zh": "Grok Bot 推送 1.14.0：Point and Chat 浮窗可在切换其他应用时保持置顶；在 @ 菜单内直接行内连接外部应用；设置中可一键重置 Bot 的云端电脑环境。同日确认 Bot-to-Bot 迁移已可跑通，记在这条叶子里。关于训练数据机制的说明是解释，不是这次版本本身。",
+    "en": "Grok Bot pushed 1.14.0: the Point and Chat overlay can stay on top while you switch apps; external apps can be connected inline from the @ menu; settings can reset the bot's cloud computer in one step. Same-day confirmation that bot-to-bot migration works stays on this leaf. Notes about training on data are an explanation, not this release itself."
+  },
+  "brief": {
+    "zh": "Grok Bot 1.14.0 让 Point and Chat 可置顶，可在 @ 菜单里连接应用，并可一键重置云端电脑。",
+    "en": "Grok Bot 1.14.0 keeps Point and Chat on top, connects apps from the @ menu, and can reset the cloud computer in one step."
+  },
+  "why": {
+    "zh": "常驻 agent 补上跨应用置顶和把环境清回干净状态的开关。",
+    "en": "A resident agent gains a stay-on-top overlay and a switch that returns the environment to a clean state."
+  },
+  "reported_on": "2026-12-21",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ericzakariasson/status/2134736446410064000",
+      "label": {
+        "zh": "Eric Zakariasson：Grok Bot 1.14.0",
+        "en": "Eric Zakariasson: Grok Bot 1.14.0"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/elonmusk/status/2134817823499456965",
+      "label": {
+        "zh": "确认 Bot-to-Bot 迁移已跑通",
+        "en": "Confirmation that bot-to-bot migration works"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-21",
+      "lang": "zh",
+      "path": "/2026/12/21/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "en",
+      "path": "/2026/12/21/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

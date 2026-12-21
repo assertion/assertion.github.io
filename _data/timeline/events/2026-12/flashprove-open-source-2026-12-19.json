@@ -1,0 +1,65 @@
+{
+  "id": "flashprove-open-source-2026-12-19",
+  "order": 6,
+  "title": {
+    "zh": "Anthropic 更新并开源可证明推理原型 FlashProve，官方称效率最高提升 30 倍",
+    "en": "Anthropic updates and open-sources the FlashProve provable-inference prototype, officially up to 30 times more efficient"
+  },
+  "short": {
+    "zh": "FlashProve 开源",
+    "en": "FlashProve open source"
+  },
+  "summary": {
+    "zh": "Anthropic 宣布大幅更新可证明推理研究原型 FlashProve，并在 GitHub 开源。它用来帮助外部验证模型服务商是否真的在运行其宣称的模型。官方称新版本效率提升最高 30 倍，能证明安全护栏确实被执行，并在验证过程中保护模型架构不外泄。这是研究原型，不是面向生产的默认防护。同窗口的 Rattle 是标明不维护、不用于生产的研究预览，不另立叶子。",
+    "en": "Anthropic updated the FlashProve provable-inference research prototype and open-sourced it on GitHub. It helps an outsider check whether a model provider is actually running the model it claims. Officially the new version is up to 30 times more efficient, can prove that safeguards ran, and keeps the model architecture from leaking during verification. This is a research prototype, not a default production control. Rattle, in the same window, is a research preview marked unmaintained and not for production, and does not get its own leaf."
+  },
+  "brief": {
+    "zh": "Anthropic 开源 FlashProve 研究原型，用来验证服务商是否在跑宣称的模型和护栏。官方称效率最高提升 30 倍。",
+    "en": "Anthropic open-sourced the FlashProve research prototype, to check that a provider is running the claimed model and safeguards. Officially it is up to 30 times more efficient."
+  },
+  "why": {
+    "zh": "外部可以开始核对「实际跑的是不是宣称的模型」，而且代码已经公开。",
+    "en": "An outsider can start checking whether the model that ran is the model that was claimed, and the code is public."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "flashprove",
+  "related_products": [
+    "claude"
+  ],
+  "kind": "launch",
+  "lifecycle": "beta",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "label": {
+        "zh": "Anthropic：更新 FlashProve",
+        "en": "Anthropic: FlashProve update"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/AnthropicAI/status/2133985633127514548",
+      "label": {
+        "zh": "Anthropic：开源 FlashProve 仓库",
+        "en": "Anthropic: FlashProve repository"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

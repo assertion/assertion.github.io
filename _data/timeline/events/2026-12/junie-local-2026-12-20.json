@@ -1,0 +1,66 @@
+{
+  "id": "junie-local-2026-12-20",
+  "order": 5,
+  "title": {
+    "zh": "JetBrains 的 Junie Local 在 12GB 显卡上本地运行 35B 编程模型",
+    "en": "JetBrains Junie Local runs 35B coding models locally on a 12GB GPU"
+  },
+  "short": {
+    "zh": "Junie Local",
+    "en": "Junie Local"
+  },
+  "summary": {
+    "zh": "JetBrains 介绍 Junie Local：在 12GB 显存和不到 20GiB 内存下，本地运行 35B 级别编程模型，包括 Qwen4-35B-A3B 和 Inkling 2 Mini，最高 500K 上下文，并称内部编程基准接近 FP8 服务器基线。Junie 账号写明 Junie Local 于 12 月 17 日发布，所以 happened_at 取这一天；报道日是 12 月 20 日日报。同日 Ollama 接入 Muse Glimmer 1.5，记在 Muse 那条叶子的 updates 里。",
+    "en": "JetBrains described Junie Local: on a 12GB GPU and under 20GiB of memory, it runs 35B-class coding models locally, including Qwen4-35B-A3B and Inkling 2 Mini, with up to 500K context, and says internal coding benchmarks approach an FP8 server baseline. The Junie account dated the Junie Local release 17 December, so happened_at is that day. The reporting day is the 20 December digest. Ollama adding Muse Glimmer 1.5 the same day is an update on the Muse leaf."
+  },
+  "brief": {
+    "zh": "Junie Local 在 12GB 显卡上本地运行 35B 编程模型，最高 500K 上下文。发布日是 12 月 17 日，报道日是 12 月 20 日。",
+    "en": "Junie Local runs 35B coding models on a 12GB GPU, with up to 500K context. The release day is 17 December; the reporting day is 20 December."
+  },
+  "why": {
+    "zh": "本地编程模型从补全，扩到在消费级显卡上跑 35B 和长上下文。",
+    "en": "Local coding models move from completion toward 35B weights and long context on a consumer GPU."
+  },
+  "reported_on": "2026-12-20",
+  "happened_at": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "primary_product": "junie",
+  "related_products": [
+    "qwen4-35b-a3b",
+    "inkling-2-mini"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/jetbrains/status/2134206058747117754",
+      "label": {
+        "zh": "JetBrains：Junie Local 的 12GB 显卡实测",
+        "en": "JetBrains: Junie Local on a 12GB GPU"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/junie_ai/status/2133615824258687444",
+      "label": {
+        "zh": "Junie：12 月 17 日发布 Junie Local",
+        "en": "Junie: Junie Local released on 17 December"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-20",
+      "lang": "zh",
+      "path": "/2026/12/20/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-20",
+      "lang": "en",
+      "path": "/2026/12/20/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

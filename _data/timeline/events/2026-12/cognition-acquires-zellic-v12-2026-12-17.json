@@ -1,0 +1,73 @@
+{
+  "id": "cognition-acquires-zellic-v12-2026-12-17",
+  "order": 2,
+  "title": {
+    "zh": "Cognition 收购 Zellic 和 V12，能力将用于 Devin Security",
+    "en": "Cognition acquires Zellic and V12, with the work going into Devin Security"
+  },
+  "short": {
+    "zh": "收购 Zellic 与 V12",
+    "en": "Zellic and V12 deal"
+  },
+  "summary": {
+    "zh": "Cognition 宣布收购安全研究公司 Zellic 和它的自主安全系统 V12。官方博客说这些能力将用于 Devin Security，包括 Devin Red Teaming。博客把 Zellic 写成由竞赛黑客组成的安全研究公司，把 V12 写成源自 DARPA AI Cyber Challenge 的自主漏洞研究 agent。交易条款未披露。多家媒体称这是 Cognition 两个月内的第二笔安全领域收购。这不是 12 月 8 日 Devin Red Teaming 那条叶子的重复。",
+    "en": "Cognition said it is acquiring the security research firm Zellic and its autonomous security system V12. The official blog says those capabilities will go into Devin Security, including Devin Red Teaming. The blog describes Zellic as a firm of competitive hackers, and V12 as an autonomous vulnerability-research agent that came out of DARPA's AI Cyber Challenge. Deal terms were not disclosed. Several outlets called this Cognition's second security acquisition in two months. This is not a second copy of the 8 December Devin Red Teaming leaf."
+  },
+  "brief": {
+    "zh": "Cognition 收购 Zellic 和 V12，官方称能力将用于 Devin Security，包括 Devin Red Teaming。交易条款未披露。",
+    "en": "Cognition acquired Zellic and V12. Officially the work goes into Devin Security, including Devin Red Teaming. Deal terms were not disclosed."
+  },
+  "why": {
+    "zh": "做 Devin 的公司把安全研究和自主漏洞挖掘并进自己的安全产品线。",
+    "en": "The company behind Devin folds security research and autonomous vulnerability hunting into its security product line."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "devin",
+  "related_products": [
+    "zellic"
+  ],
+  "kind": "launch",
+  "lifecycle": "announced",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2133261022601544130",
+      "label": {
+        "zh": "Cognition：收购 Zellic 和 V12",
+        "en": "Cognition: acquiring Zellic and V12"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2133261024610701383",
+      "label": {
+        "zh": "Cognition：博客链接",
+        "en": "Cognition: blog link"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/walden_yan/status/2133261884975620393",
+      "label": {
+        "zh": "walden_yan：这次合作",
+        "en": "walden_yan: on the deal"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

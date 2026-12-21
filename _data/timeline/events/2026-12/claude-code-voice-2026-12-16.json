@@ -1,0 +1,55 @@
+{
+  "id": "claude-code-voice-2026-12-16",
+  "order": 1,
+  "title": {
+    "zh": "Claude Code 可以语音对话，以 beta 面向 Pro、Max、Ultra 和 Team",
+    "en": "Claude Code adds voice conversations, in beta for Pro, Max, Ultra, and Team"
+  },
+  "short": {
+    "zh": "Claude Code 语音",
+    "en": "Claude Code voice"
+  },
+  "summary": {
+    "zh": "ClaudeDevs 宣布现在可以和 Claude Code 进行语音对话。按下声波按钮，说出想构建或修改的内容，Claude 会出声回答，并把内容交给会话。该功能以 beta 面向 Pro、Max、Ultra 和 Team，支持桌面端和网页端。演示里，用户说产品页很慢，Claude 查找原因后再询问是否修改。这是交互方式的变化，不是新模型。",
+    "en": "ClaudeDevs said you can now have a voice conversation with Claude Code. Press the sound-wave button, say what you want to build or change, and Claude answers out loud and passes it to the session. The feature is in beta for Pro, Max, Ultra, and Team, on desktop and web. In the demo, a user said a product page felt slow, and Claude found the cause and asked before changing it. This is a change in how you talk to the product, not a new model."
+  },
+  "brief": {
+    "zh": "Claude Code 可以语音对话：说出要做的改动，Claude 出声回答并交给会话。beta 面向 Pro、Max、Ultra 和 Team，覆盖桌面和网页。",
+    "en": "Claude Code can hold a voice conversation: say the change, and Claude answers out loud and passes it to the session. Beta on Pro, Max, Ultra, and Team, desktop and web."
+  },
+  "why": {
+    "zh": "编码 agent 多了一种用说话描述改动、并听到回答的入口。",
+    "en": "A coding agent gains a way to describe a change by speaking, and to hear the answer."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+      "label": {
+        "zh": "ClaudeDevs：Claude Code 支持语音对话",
+        "en": "ClaudeDevs: Claude Code supports voice conversations"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

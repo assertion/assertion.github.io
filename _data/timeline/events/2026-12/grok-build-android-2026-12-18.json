@@ -1,0 +1,55 @@
+{
+  "id": "grok-build-android-2026-12-18",
+  "order": 4,
+  "title": {
+    "zh": "Grok Build 推出 Android 应用，可在手机上启动或接续 Cloud Agents",
+    "en": "Grok Build ships an Android app to start or resume Cloud Agents from a phone"
+  },
+  "short": {
+    "zh": "Grok Build Android",
+    "en": "Grok Build Android"
+  },
+  "summary": {
+    "zh": "Grok Build 宣布推出 Android 应用。开发者可以在手机上启动常驻云端的 Cloud Agents，或接续正在进行的开发任务。这是客户端覆盖的变化。Grok Bot 同日的连接器和 1.12.1 是另一条产品线。",
+    "en": "Grok Build announced an Android app. Developers can start Cloud Agents that stay in the cloud, or resume a task already running, from a phone. This is a client-coverage change. Grok Bot's connectors and 1.12.1 the same day are a different product line."
+  },
+  "brief": {
+    "zh": "Grok Build 推出 Android 应用，可在手机上启动或接续云端 Cloud Agents。",
+    "en": "Grok Build shipped an Android app to start or resume Cloud Agents from a phone."
+  },
+  "why": {
+    "zh": "云端编码 agent 的启动和接力，从桌面扩到 Android 手机。",
+    "en": "Starting and handing off a cloud coding agent moves from the desktop to an Android phone."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "cursor",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2133598724538744852",
+      "label": {
+        "zh": "Grok Build：推出 Android 客户端",
+        "en": "Grok Build: Android client"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

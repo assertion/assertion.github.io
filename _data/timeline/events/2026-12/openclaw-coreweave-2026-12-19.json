@@ -1,0 +1,59 @@
+{
+  "id": "openclaw-coreweave-2026-12-19",
+  "order": 8,
+  "title": {
+    "zh": "CoreWeave 入驻 OpenClaw 的 ClawHub，提供开源模型推理和 Agent Lens",
+    "en": "CoreWeave joins OpenClaw's ClawHub, with open-model inference and Agent Lens"
+  },
+  "short": {
+    "zh": "ClawHub 上的 CoreWeave",
+    "en": "CoreWeave on ClawHub"
+  },
+  "summary": {
+    "zh": "OpenClaw 宣布 CoreWeave 成为 ClawHub 官方发布者。用户可以在 CoreWeave Serverless Inference 上按需调用 Kimi、DeepSeek 或 Qwen 等模型，无需自行运维推理集群。配套的 Agent Lens 追踪每次运行调用了哪些工具、消耗了多少 token，以及单次费用。",
+    "en": "OpenClaw said CoreWeave became an official ClawHub publisher. Users can call models such as Kimi, DeepSeek, or Qwen on CoreWeave Serverless Inference without running their own cluster. Agent Lens tracks which tools a run called, how many tokens it used, and the cost of that run."
+  },
+  "brief": {
+    "zh": "CoreWeave 成为 OpenClaw ClawHub 的官方发布者，提供开源模型的 Serverless 推理，并用 Agent Lens 记录工具、token 和单次费用。",
+    "en": "CoreWeave became an official OpenClaw ClawHub publisher, with serverless inference for open models and Agent Lens for tools, tokens, and per-run cost."
+  },
+  "why": {
+    "zh": "agent 插件市场接上按需推理和单次运行的费用记录。",
+    "en": "An agent plugin marketplace gains on-demand inference and a per-run cost record."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "openclaw",
+  "related_products": [
+    "coreweave",
+    "kimi",
+    "deepseek-v4-1-flash"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/openclaw/status/2134035581550362817",
+      "label": {
+        "zh": "OpenClaw：CoreWeave 成为 ClawHub 官方发布者",
+        "en": "OpenClaw: CoreWeave becomes a ClawHub publisher"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

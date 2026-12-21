@@ -1,0 +1,71 @@
+{
+  "id": "grok-build-windows-vms-2026-12-17",
+  "order": 4,
+  "title": {
+    "zh": "Grok Build 的 Cloud Agents 支持 Windows 虚拟机，并加上企业管控项",
+    "en": "Grok Build Cloud Agents support Windows VMs, with new enterprise controls"
+  },
+  "short": {
+    "zh": "Windows 云端 agent",
+    "en": "Windows cloud agents"
+  },
+  "summary": {
+    "zh": "Grok Build 宣布 Cloud Agents 支持 Windows 虚拟机，用来编译、测试和验证 .NET Framework 与桌面应用。同一批更新列出 HTTP secrets，让凭据对 agent 保持隐藏；自定义 RBAC 角色；以及用代码定义的声明式环境。还提到 Project API、团队基础配置和增量构建。演示里，Cloud Agent 在 Windows 桌面上运行一个 .NET Framework 应用。Grok Build 在本树里仍用 cursor 这个产品 id。",
+    "en": "Grok Build said Cloud Agents now support Windows VMs, to compile, test, and verify .NET Framework and desktop apps. The same update lists HTTP secrets that keep credentials hidden from the agent, custom RBAC roles, and declarative environments defined as code. It also mentions a Project API, team baseline config, and incremental builds. The demo runs a .NET Framework app on a Windows desktop. Grok Build still uses the cursor product id on this tree."
+  },
+  "brief": {
+    "zh": "Grok Build Cloud Agents 可以在 Windows 虚拟机里编译、测试 .NET Framework 和桌面应用，并加上 HTTP secrets、自定义 RBAC 和声明式环境。",
+    "en": "Grok Build Cloud Agents can compile and test .NET Framework and desktop apps on Windows VMs, with HTTP secrets, custom RBAC, and declarative environments."
+  },
+  "why": {
+    "zh": "只能在 Windows 上编译运行的项目，也可以交给云端 agent。",
+    "en": "Projects that only compile and run on Windows can now go to a cloud agent."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "cursor",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2133265886790451230",
+      "label": {
+        "zh": "Grok Build：Cloud Agents 支持 Windows 虚拟机",
+        "en": "Grok Build: Cloud Agents support Windows VMs"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2133265888111702139",
+      "label": {
+        "zh": "Grok Build：面向安全和管理员的新控制项",
+        "en": "Grok Build: new controls for security and admins"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2133265889986486682",
+      "label": {
+        "zh": "Grok Build：规模化管理 Cloud Agents",
+        "en": "Grok Build: managing Cloud Agents at scale"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

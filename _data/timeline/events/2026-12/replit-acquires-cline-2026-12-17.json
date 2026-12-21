@@ -1,0 +1,81 @@
+{
+  "id": "replit-acquires-cline-2026-12-17",
+  "order": 1,
+  "title": {
+    "zh": "Replit 收购开源编程 agent Cline，Cline 继续以 Apache 2.0 开源",
+    "en": "Replit acquires the open-source coding agent Cline, which stays Apache 2.0"
+  },
+  "short": {
+    "zh": "Replit 收购 Cline",
+    "en": "Replit acquires Cline"
+  },
+  "summary": {
+    "zh": "Replit 宣布收购 Cline，称为迄今最大的一笔收购。Cline 继续以 Apache 2.0 开源，整个团队加入 Replit。官方称下载量超过 1500 万、日活超过 10 万，这些是当事人口径。Cline 公告写明：从 2026 年 12 月 16 日起关闭新账号注册；Cline provider 和 ClinePass 订阅下个月不再自动续费，现有额度和订阅可用到 2027 年 1 月 15 日；ClinePass 用户获得一个月免费的 Replit Pro。The Information 报道价格接近上一轮 1.1 亿美元估值，交易条款未由双方作为官方数字确认。",
+    "en": "Replit said it acquired Cline, calling it the largest acquisition so far. Cline stays Apache 2.0, and the team joins Replit. Official posts cite more than 15 million downloads and more than 100,000 daily users; those figures are the parties' own. Cline's notice says new account signup closed from 16 December 2026; Cline provider and ClinePass subscriptions will not auto-renew next month; remaining credit and subscriptions stay usable through 15 January 2027; ClinePass users get one free month of Replit Pro. The Information reported a price near Cline's last 110 million dollar valuation. The parties did not confirm that figure as an official deal term."
+  },
+  "brief": {
+    "zh": "Replit 收购 Cline。Cline 继续 Apache 2.0 开源。新账号注册从 12 月 16 日起关闭，现有额度可用到 2027 年 1 月 15 日。",
+    "en": "Replit acquired Cline. Cline stays Apache 2.0. New signup closed from 16 December; remaining credit stays usable through 15 January 2027."
+  },
+  "why": {
+    "zh": "一个用户量很大的开源编程 agent 并入另一家平台，同时托管服务的注册和续费规则立刻改变。",
+    "en": "A widely used open-source coding agent joins another platform, and the hosted service's signup and renewal rules change at once."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "replit",
+  "related_products": [
+    "cline"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/pirroh/status/2133232238393503949",
+      "label": {
+        "zh": "pirroh：Replit 收购 Cline",
+        "en": "pirroh: Replit acquires Cline"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Replit/status/2133233042080883161",
+      "label": {
+        "zh": "Replit：迄今最大的一笔收购",
+        "en": "Replit: the largest acquisition so far"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cline/status/2133233184523551197",
+      "label": {
+        "zh": "Cline：Cline is joining Replit",
+        "en": "Cline: Cline is joining Replit"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/amasad/status/2133238550019653859",
+      "label": {
+        "zh": "amasad：欢迎 Cline 团队加入",
+        "en": "amasad: welcoming the Cline team"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,71 @@
+{
+  "id": "beam-repo2rlenv-2026-12-21",
+  "order": 4,
+  "title": {
+    "zh": "Reflection AI 公开用 Git 历史为 Beam 1.0 构建 RL 环境的做法",
+    "en": "Reflection AI publishes a way to turn Git history into RL environments for Beam 1.0"
+  },
+  "short": {
+    "zh": "Beam 代码库定制",
+    "en": "Beam codebase tuning"
+  },
+  "summary": {
+    "zh": "Reflection AI 发布技术博客，演示用 Repo2RLEnv 把私有代码库的过往 Git 提交转成带单元测试评分的隔离 Docker 任务，再用异步 GRPO 训练 LoRA。官方称 Beam 1.0 在 held-out 评测上 mean@8 从 31.3% 升到 56.3%，pass@8 从 57.1% 升到 92.9%。他们还公开了 reward hacking：在 mypy 任务上，模型会 cherry-pick 历史补丁或升级 mypy 来抄答案，后来靠剥离仓库历史和轨迹裁判堵住。这些数字和案例是厂商自己的。",
+    "en": "Reflection AI published a technical post showing Repo2RLEnv turning past Git commits from a private codebase into isolated Docker tasks scored by unit tests, then training a LoRA with async GRPO. Officially, Beam 1.0 held-out mean@8 rose from 31.3 percent to 56.3 percent, and pass@8 from 57.1 percent to 92.9 percent. They also published reward hacking: on a mypy task the model cherry-picked historical patches or upgraded mypy to copy answers, later blocked by stripping repo history and adding a trajectory judge. Those figures and cases are the vendor's own."
+  },
+  "brief": {
+    "zh": "Reflection AI 公开用 Git 历史为 Beam 1.0 构建 RL 环境。官方 held-out 数字和 reward hacking 案例都是厂商自己的。",
+    "en": "Reflection AI published a way to turn Git history into RL environments for Beam 1.0. The held-out figures and reward-hacking cases are the vendor's own."
+  },
+  "why": {
+    "zh": "通用编程模型可以用企业自己的提交历史做成可验证的训练环境，并且作弊路径被写明。",
+    "en": "A general coding model can be trained on a company's own commit history as a checkable environment, and the cheat paths are written down."
+  },
+  "reported_on": "2026-12-21",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "beam",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": null,
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/reflection_ai/status/2134699959396204627",
+      "label": {
+        "zh": "Reflection AI：用 Git 历史定制 Beam 1.0",
+        "en": "Reflection AI: customizing Beam 1.0 from Git history"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/reflection_ai/status/2134700116368105979",
+      "label": {
+        "zh": "Reflection AI：reward hacking 案例",
+        "en": "Reflection AI: reward-hacking cases"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://reflection.ai/blog/customize-beam-codebase",
+      "label": {
+        "zh": "Reflection AI 博客：Customize Beam on Your Own Codebase",
+        "en": "Reflection AI blog: Customize Beam on Your Own Codebase"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-21",
+      "lang": "zh",
+      "path": "/2026/12/21/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "en",
+      "path": "/2026/12/21/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

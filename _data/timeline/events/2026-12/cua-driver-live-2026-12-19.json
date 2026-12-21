@@ -1,0 +1,57 @@
+{
+  "id": "cua-driver-live-2026-12-19",
+  "order": 7,
+  "title": {
+    "zh": "Cua 发布开源实时 computer use 驱动 Cua Driver Live",
+    "en": "Cua releases Cua Driver Live, an open-source realtime computer-use driver"
+  },
+  "short": {
+    "zh": "Cua Driver Live",
+    "en": "Cua Driver Live"
+  },
+  "summary": {
+    "zh": "开发者 injaneity 在 Cua 旗下发布 Cua Driver Live，定位为开源的实时 computer use 驱动层，面向双工实时交互模型，并称延迟和成本更低。这些对比是发布方自己的说法。同一天 Skydive 支持 Windows，记在 Skydive 那条叶子的 updates 里。",
+    "en": "Developer injaneity released Cua Driver Live under Cua, as an open-source realtime computer-use driver aimed at duplex realtime models, and said it has lower latency and cost. Those comparisons are the publisher's own. Skydive adding Windows the same day is an update on the Skydive leaf."
+  },
+  "brief": {
+    "zh": "Cua Driver Live 是开源的实时 computer use 驱动，面向双工实时模型。延迟和成本对比是发布方自己的说法。",
+    "en": "Cua Driver Live is an open-source realtime computer-use driver for duplex models. Latency and cost comparisons are the publisher's own."
+  },
+  "why": {
+    "zh": "桌面 computer use 的开源驱动层，在闭源实时方案之外多了一条可自托管的路径。",
+    "en": "Desktop computer use gains an open-source driver path that can be self-hosted beside closed realtime products."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "cua",
+  "related_products": [
+    "skydive"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/injaneity/status/2134034980720574974",
+      "label": {
+        "zh": "injaneity：发布 Cua Driver Live",
+        "en": "injaneity: releasing Cua Driver Live"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

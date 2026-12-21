@@ -1,0 +1,73 @@
+{
+  "id": "antigravity-workspace-accounts-2026-12-16",
+  "order": 3,
+  "title": {
+    "zh": "Antigravity 支持 Google Workspace 账号，覆盖应用、CLI 和 IDE 扩展",
+    "en": "Antigravity supports Google Workspace accounts across the app, CLI, and IDE extensions"
+  },
+  "short": {
+    "zh": "Workspace 账号",
+    "en": "Workspace accounts"
+  },
+  "summary": {
+    "zh": "Antigravity 宣布现已支持 Google Workspace 账号，覆盖 Antigravity 应用、CLI 和受支持的 IDE 扩展。管理员可以选择 Gemini Team 套餐获得按用户计算的额度，或者充值预付费额度按量付费。团队成员说，Workspace 账号使用 Antigravity 不再需要配置 Google Cloud。这是账号和计费入口的变化，不是新模型。",
+    "en": "Antigravity said it is now available for Google Workspace accounts, across the Antigravity app, CLI, and supported IDE extensions. Admins can choose a Gemini Team plan for per-user quota, or add prepaid credit and pay as they go. A team member said Workspace accounts no longer need a Google Cloud setup to use Antigravity. This is an account and billing change, not a new model."
+  },
+  "brief": {
+    "zh": "Google Workspace 账号可以使用 Antigravity 应用、CLI 和 IDE 扩展。管理员可选按用户额度，或预付费按量计费。",
+    "en": "Google Workspace accounts can use the Antigravity app, CLI, and IDE extensions. Admins can pick per-user quota or prepaid pay-as-you-go."
+  },
+  "why": {
+    "zh": "使用 Workspace 的团队不用再先配 Google Cloud，就能把 Antigravity 开给组织账号。",
+    "en": "A Workspace team can open Antigravity to org accounts without first setting up Google Cloud."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [
+    "google-workspace"
+  ],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2132979003937968482",
+      "label": {
+        "zh": "Antigravity：支持 Google Workspace 账号",
+        "en": "Antigravity: Google Workspace accounts"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2132978458607411581",
+      "label": {
+        "zh": "Mohan：Workspace 账号不再需要配置 Google Cloud",
+        "en": "Mohan: Workspace accounts no longer need Google Cloud setup"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OfficialLoganK/status/2132981504137744639",
+      "label": {
+        "zh": "Logan Kilpatrick：通过 Workspace 账号注册付费套餐",
+        "en": "Logan Kilpatrick: paid plans through a Workspace account"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

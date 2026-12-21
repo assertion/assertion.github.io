@@ -1,0 +1,59 @@
+{
+  "id": "zed-delta-pi-2026-12-18",
+  "order": 9,
+  "title": {
+    "zh": "Zed 发布 Delta 的 Pi 插件，跨 Pi、Claude Code 和 Delta 同步对话与 worktree",
+    "en": "Zed ships a Delta plugin for Pi, syncing conversations and worktrees across Pi, Claude Code, and Delta"
+  },
+  "short": {
+    "zh": "Delta 的 Pi 插件",
+    "en": "Delta plugin for Pi"
+  },
+  "summary": {
+    "zh": "Zed 宣布为 Pi 推出 Delta 插件，安装命令是 pi install npm:@zed-industries/delta-pi。Delta 用来在不同工具和设备之间同步 agent 对话和 git worktree。接入后，队友可以在同一条线程里协作，无论各自用的是 Pi、Claude Code 还是 Delta。",
+    "en": "Zed announced a Delta plugin for Pi, installed with pi install npm:@zed-industries/delta-pi. Delta syncs agent conversations and git worktrees across tools and devices. After connecting, teammates can work in the same thread whether they use Pi, Claude Code, or Delta."
+  },
+  "brief": {
+    "zh": "Zed 的 Delta 插件让 Pi 与 Claude Code、Delta 同步对话和 git worktree，队友可以在同一条线程里协作。",
+    "en": "Zed's Delta plugin syncs conversations and git worktrees across Pi, Claude Code, and Delta, so teammates can share a thread."
+  },
+  "why": {
+    "zh": "团队里混用不同编码 agent 时，对话和分支可以留在同一层同步，而不是各管各的。",
+    "en": "When a team mixes coding agents, conversations and branches can stay in one sync layer instead of living in separate tools."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "zed",
+  "related_products": [
+    "pi",
+    "claude-code",
+    "delta"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/zeddotdev/status/2133593278859612440",
+      "label": {
+        "zh": "Zed：发布 Delta 的 Pi 插件",
+        "en": "Zed: Delta plugin for Pi"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

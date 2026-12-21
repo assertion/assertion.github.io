@@ -1,0 +1,57 @@
+{
+  "id": "gpt-live-1-2-2026-12-19",
+  "order": 3,
+  "title": {
+    "zh": "OpenAI 发布 GPT-Live-1.2 API：实时视频输入和 10 种新音色",
+    "en": "OpenAI ships the GPT-Live-1.2 API, with live video input and 10 new voices"
+  },
+  "short": {
+    "zh": "GPT-Live-1.2",
+    "en": "GPT-Live-1.2"
+  },
+  "summary": {
+    "zh": "OpenAI Developers 宣布 GPT-Live-1.2 API 支持实时视频输入，并增加 10 种新音色。开发者可以把摄像头画面或共享屏幕接入实时语音 agent。这是 API 能力更新，不是 Skydive 那条叶子。",
+    "en": "OpenAI Developers said the GPT-Live-1.2 API supports live video input and adds 10 new voices. Developers can feed a camera or a shared screen into a realtime voice agent. This is an API capability update, not the Skydive leaf."
+  },
+  "brief": {
+    "zh": "GPT-Live-1.2 API 支持实时视频输入，并增加 10 种新音色，可把摄像头或共享屏幕接入实时语音 agent。",
+    "en": "The GPT-Live-1.2 API adds live video input and 10 new voices, so a camera or shared screen can feed a realtime voice agent."
+  },
+  "why": {
+    "zh": "实时语音 agent 可以看见摄像头或共享屏幕，而不只是听声音。",
+    "en": "A realtime voice agent can see a camera or a shared screen, not only hear audio."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "gpt-live",
+  "related_products": [
+    "openai"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2133961438960185593",
+      "label": {
+        "zh": "OpenAI Developers：GPT-Live-1.2 实时视频与新音色",
+        "en": "OpenAI Developers: GPT-Live-1.2 live video and new voices"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

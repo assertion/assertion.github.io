@@ -1,0 +1,120 @@
+{
+  "id": "skydive-launch-2026-12-15",
+  "order": 1,
+  "title": {
+    "zh": "OpenAI 发布 Skydive：在 ChatGPT 桌面端用语音或文字操作电脑",
+    "en": "OpenAI launches Skydive, which operates your computer by voice or text in the ChatGPT desktop app"
+  },
+  "short": {
+    "zh": "Skydive 发布",
+    "en": "Skydive launch"
+  },
+  "summary": {
+    "zh": "OpenAI 发布 Skydive in ChatGPT。用说话或打字告诉它你想要什么，它会操作你的电脑。首发在 macOS 的 ChatGPT 桌面应用，面向 EEA、英国和瑞士以外的 Pro 用户，以及所有地区的 Business Premium 用户。Tibo Sottiaux 说先覆盖 Pro 和 Business 100，假期会给 Plus 一些名额，并且很耗算力。OpenAI 说用户始终可以看见、引导或停止它。Windows 和上述地区的 Pro 当时还在后续计划里。danshipper 说即使只是在听也会计入用量，按 OpenAI 的说法每天一小时、每周五天会用完整个 Pro 100 额度。这些用量数字是当事人转述。",
+    "en": "OpenAI launched Skydive in ChatGPT. Tell it what you want, by speaking or typing, and it operates your computer. It launched first in the ChatGPT desktop app for macOS, for Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. Tibo Sottiaux said it starts on Pro and Business 100, that Plus would get some access over the holidays, and that it is compute intensive. OpenAI said users can see what it is doing, guide it, or stop it. Windows, and Pro users in those regions, were still a later plan. danshipper said even listening counts against usage, and that an hour a day, five days a week, would use an entire Pro 100 allowance. Those usage figures are his account of OpenAI's description."
+  },
+  "brief": {
+    "zh": "Skydive 进入 macOS 的 ChatGPT 桌面应用，用语音或文字操作电脑。首发面向部分地区以外的 Pro，以及各地的 Business Premium。",
+    "en": "Skydive is in the ChatGPT desktop app on macOS and operates the computer by voice or text. Launch access is Pro outside some regions, and Business Premium everywhere."
+  },
+  "why": {
+    "zh": "computer use 从逐步操作变成实时、以语音为主的桌面能力，并且首发范围和用量成本都写明了。",
+    "en": "Computer use becomes a real-time, voice-first desktop capability, with the first audience and the usage cost both stated."
+  },
+  "reported_on": "2026-12-15",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "skydive",
+  "related_products": [
+    "chatgpt-work",
+    "gpt-6-3",
+    "openai"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2132557293476823050",
+      "label": {
+        "zh": "OpenAI：介绍 Skydive in ChatGPT",
+        "en": "OpenAI: introducing Skydive in ChatGPT"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2132557295125139942",
+      "label": {
+        "zh": "OpenAI：Skydive 是 AI 操作电脑最快的方式",
+        "en": "OpenAI: Skydive is the fastest way for AI to operate a computer"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2132557296790298748",
+      "label": {
+        "zh": "OpenAI：如何开始使用 Skydive",
+        "en": "OpenAI: how to start using Skydive"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thsottiaux/status/2132558049995010532",
+      "label": {
+        "zh": "Tibo：可用套餐和用量",
+        "en": "Tibo: available plans and usage"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2134039628982423836",
+      "label": {
+        "zh": "OpenAI Developers：Skydive 支持 Windows",
+        "en": "OpenAI Developers: Skydive supports Windows"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/sama/status/2134404866571399541",
+      "label": {
+        "zh": "Sam Altman：Windows 与 Plus 假日体验",
+        "en": "Sam Altman: Windows and Plus holiday access"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-15",
+      "lang": "zh",
+      "path": "/2026/12/15/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-15",
+      "lang": "en",
+      "path": "/2026/12/15/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "支持 Windows",
+        "en": "Windows support"
+      },
+      "note": {
+        "zh": "2026-12-19 日报：OpenAI Developers 宣布 Skydive 支持 Windows，演示使用 GPT-6.3 Astra。这是同一产品的平台扩展，不另立叶子。",
+        "en": "2026-12-19 digest: OpenAI Developers said Skydive supports Windows, with a demo on GPT-6.3 Astra. This is the same product reaching another platform, not a second leaf."
+      }
+    },
+    {
+      "label": {
+        "zh": "Plus 假日体验",
+        "en": "Plus holiday access"
+      },
+      "note": {
+        "zh": "2026-12-20 日报：Sam Altman 确认 Skydive 支持 Windows，并将在假期向 ChatGPT Plus 用户开放部分体验名额。12 月 15 日 Tibo 已说过假期会给 Plus 一些名额。这是准入扩大，不是新功能。同日 Codex 额度重置是限期用量安排，不记入这条。",
+        "en": "2026-12-20 digest: Sam Altman confirmed Skydive on Windows and said ChatGPT Plus users would get some holiday access. Tibo had already said on 15 December that Plus would get some access over the holidays. This widens access; it is not a new feature. The same-day Codex quota reset is a limited usage arrangement and stays off this leaf."
+      }
+    }
+  ]
+}

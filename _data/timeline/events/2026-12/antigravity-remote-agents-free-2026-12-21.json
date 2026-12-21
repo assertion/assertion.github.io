@@ -1,0 +1,65 @@
+{
+  "id": "antigravity-remote-agents-free-2026-12-21",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 把云端 Remote Agents 开放给 Free、Plus 和 Pro Trial 用户",
+    "en": "Antigravity opens cloud Remote Agents to Free, Plus, and Pro Trial users"
+  },
+  "short": {
+    "zh": "Remote Agents 开放",
+    "en": "Remote Agents open"
+  },
+  "summary": {
+    "zh": "Varun Mohan 宣布，Antigravity 的云端 Remote Agents 已向所有 Free、Plus 和 Pro Trial 用户开放，此前仅限付费 Pro 与 Ultra。开发者无需本地机器即可用 Helium 发起多智能体并行任务。同一天官方还列出五项客户端更新：重做左侧边栏、会话分叉与 Git worktrees、最大化面板中的悬浮输入框、浏览器元素选择器与 HTML 产物加入聊天，以及把已有会话拖入上下文。这是准入范围的变化，不是 12 月 5 日远程与本地体验对齐那条叶子。",
+    "en": "Varun Mohan said Antigravity cloud Remote Agents are now open to all Free, Plus, and Pro Trial users. They had been limited to paid Pro and Ultra. Developers can start parallel multi-agent tasks with Helium without a local machine. The same day the official account listed five client updates: a redesigned left sidebar, conversation forking and Git worktrees, a floating composer in a maximized pane, a browser element picker and adding HTML artifacts to chat, and dragging an existing session into context. This is an access change, not the 5 December remote-and-local parity leaf."
+  },
+  "brief": {
+    "zh": "Antigravity 云端 Remote Agents 向 Free、Plus 和 Pro Trial 开放。此前仅限付费 Pro 与 Ultra。",
+    "en": "Antigravity cloud Remote Agents are open to Free, Plus, and Pro Trial. They had been limited to paid Pro and Ultra."
+  },
+  "why": {
+    "zh": "无本地环境的云端并行 agent，从高价订阅层下放到免费和试用层。",
+    "en": "Cloud parallel agents that do not need a local environment move from a high paid tier to free and trial users."
+  },
+  "reported_on": "2026-12-21",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [
+    "gemini-4-helium"
+  ],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2134686491343569189",
+      "label": {
+        "zh": "Mohan：Remote Agents 向 Free、Plus 和 Pro Trial 开放",
+        "en": "Mohan: Remote Agents open to Free, Plus, and Pro Trial"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2134741051776565532",
+      "label": {
+        "zh": "Antigravity：五项客户端体验更新",
+        "en": "Antigravity: five client UI updates"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-21",
+      "lang": "zh",
+      "path": "/2026/12/21/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-21",
+      "lang": "en",
+      "path": "/2026/12/21/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "grok-bot-workspace-connectors-2026-12-18",
+  "order": 5,
+  "title": {
+    "zh": "Grok Bot 本月新增 150 多个连接器，并可一键接入 Google Workspace 或 Microsoft 365",
+    "en": "Grok Bot added more than 150 connectors this month, and can connect a Google Workspace or Microsoft 365 account in one step"
+  },
+  "short": {
+    "zh": "Grok Bot 连接器",
+    "en": "Grok Bot connectors"
+  },
+  "summary": {
+    "zh": "Grok Bot 宣布本月已新增超过 150 个连接器，并支持一键接入整个 Google Workspace 或 Microsoft 365 账号。同一天的 1.12.1 包括 PR 实时状态卡片、代码块换行开关和 3D 视图标注，记在这条叶子的说明里，不另开版本叶子。",
+    "en": "Grok Bot said it added more than 150 connectors this month, and can connect a whole Google Workspace or Microsoft 365 account in one step. The same-day 1.12.1 notes, including live PR status cards, a code-block wrap toggle, and 3D view markup, stay on this leaf rather than a separate version leaf."
+  },
+  "brief": {
+    "zh": "Grok Bot 本月新增 150 多个连接器，并可一键接入 Google Workspace 或 Microsoft 365。",
+    "en": "Grok Bot added more than 150 connectors this month, and can connect Google Workspace or Microsoft 365 in one step."
+  },
+  "why": {
+    "zh": "个人 agent 接到整套办公账号，而不只是单个应用。",
+    "en": "A personal agent can attach a whole office account, not only a single app."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "grok-bot",
+  "related_products": [
+    "google-workspace"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2133703414232367600",
+      "label": {
+        "zh": "Grok Bot：本月新增 150+ 连接器",
+        "en": "Grok Bot: 150+ connectors this month"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ericzakariasson/status/2133636293255180403",
+      "label": {
+        "zh": "Eric Zakariasson：Grok Bot 1.12.1 更新",
+        "en": "Eric Zakariasson: Grok Bot 1.12.1 notes"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "codex-approve-for-me-default-2026-12-17",
+  "order": 3,
+  "title": {
+    "zh": "Codex 桌面端把 Approve for me 设为默认审批设置",
+    "en": "Codex desktop makes Approve for me the default approval setting"
+  },
+  "short": {
+    "zh": "Approve for me 默认",
+    "en": "Approve for me default"
+  },
+  "summary": {
+    "zh": "OpenAI Developers 宣布，从当天起 Codex 桌面应用的默认审批设置是 Approve for me。如果用户本人或 ChatGPT Business、Enterprise 管理员已经选过审批设置，设置不会改变。使用 ChatGPT 登录时，auto-review 不计入用量限制。说明文章写，auto-review 用一个单独的 agent 批准或拒绝越过沙箱边界的操作，介于频繁人工批准和 Full Access 之间。",
+    "en": "OpenAI Developers said that starting that day, Approve for me is the default approval setting in the Codex desktop app. If the user or a ChatGPT Business or Enterprise admin already chose an approval setting, it stays. When signed in with ChatGPT, auto-review does not count toward usage limits. The explainer says auto-review uses a separate agent to allow or deny actions that cross the sandbox boundary, between frequent human approval and Full Access."
+  },
+  "brief": {
+    "zh": "Codex 桌面端默认审批改为 Approve for me。已选过设置的用户不受影响。用 ChatGPT 登录时，auto-review 不计入用量。",
+    "en": "Codex desktop defaults approval to Approve for me. Users who already chose a setting keep it. Auto-review does not count toward usage when signed in with ChatGPT."
+  },
+  "why": {
+    "zh": "没有改过设置的用户，越界操作改由另一个 agent 审查，而不是每次都打断本人。",
+    "en": "Users who never changed the setting now have a second agent review sandbox-crossing actions, instead of being interrupted each time."
+  },
+  "reported_on": "2026-12-17",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "codex",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+      "label": {
+        "zh": "OpenAI Developers：Approve for me 成为默认审批设置",
+        "en": "OpenAI Developers: Approve for me is the default approval setting"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/embirico/status/2133269926370849019",
+      "label": {
+        "zh": "embirico：auto-review 成为默认审批设置",
+        "en": "embirico: auto-review is now the default approval setting"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-17",
+      "lang": "zh",
+      "path": "/2026/12/17/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-17",
+      "lang": "en",
+      "path": "/2026/12/17/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

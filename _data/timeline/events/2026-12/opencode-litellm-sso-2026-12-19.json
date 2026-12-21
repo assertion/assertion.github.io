@@ -1,0 +1,65 @@
+{
+  "id": "opencode-litellm-sso-2026-12-19",
+  "order": 5,
+  "title": {
+    "zh": "OpenCode v2.6.0 接入 LiteLLM Enterprise，用公司 SSO 映射团队模型和预算",
+    "en": "OpenCode v2.6.0 connects to LiteLLM Enterprise, mapping team models and budgets through company SSO"
+  },
+  "short": {
+    "zh": "OpenCode 接 LiteLLM",
+    "en": "OpenCode on LiteLLM"
+  },
+  "summary": {
+    "zh": "OpenCode v2.6.0 支持集成 LiteLLM Enterprise，需要 LiteLLM v1.112.0 及以上。开发者用公司 SSO 登录后，LiteLLM 自动映射到个人账号和所属团队，不必手动分发 API key。平台团队可以通过 LiteLLM 下发每个模型的配额、能力和定价，并按 Okta 分组限制可见模型，同时按个人和团队记录开销。",
+    "en": "OpenCode v2.6.0 can integrate with LiteLLM Enterprise, which needs LiteLLM v1.112.0 or later. After a developer signs in with company SSO, LiteLLM maps them to a personal account and team, without handing out API keys by hand. A platform team can push per-model quota, capability, and price through LiteLLM, limit visible models by Okta group, and record spend per person and per team."
+  },
+  "brief": {
+    "zh": "OpenCode v2.6.0 可接 LiteLLM Enterprise。用公司 SSO 登录后自动映射团队模型和预算，不必手动分发 API key。",
+    "en": "OpenCode v2.6.0 can connect to LiteLLM Enterprise. Company SSO maps team models and budgets, without handing out API keys by hand."
+  },
+  "why": {
+    "zh": "开源编码 agent 进企业时，密钥、权限和费用可以走已有的网关，而不是每人一份 key。",
+    "en": "When an open-source coding agent enters a company, keys, access, and spend can go through the existing gateway instead of one key per person."
+  },
+  "reported_on": "2026-12-19",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "opencode",
+  "related_products": [
+    "litellm"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/LiteLLM/status/2133998718181659131",
+      "label": {
+        "zh": "LiteLLM：OpenCode v2.6.0 集成 LiteLLM Enterprise",
+        "en": "LiteLLM: OpenCode v2.6.0 integrates LiteLLM Enterprise"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/thdxr/status/2134001354909909157",
+      "label": {
+        "zh": "Dax：让 OpenCode 兼容团队的 LiteLLM",
+        "en": "Dax: OpenCode should work with a team's LiteLLM"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-19",
+      "lang": "zh",
+      "path": "/2026/12/19/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-19",
+      "lang": "en",
+      "path": "/2026/12/19/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

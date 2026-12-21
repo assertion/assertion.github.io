@@ -1,0 +1,59 @@
+{
+  "id": "claude-code-eval-builder-2026-12-16",
+  "order": 6,
+  "title": {
+    "zh": "Claude Code 推出 /eval-builder，用代码库里修过的 bug 构建审查 eval",
+    "en": "Claude Code ships /eval-builder, which builds review evals from bugs the repo already fixed"
+  },
+  "short": {
+    "zh": "/eval-builder",
+    "en": "/eval-builder"
+  },
+  "summary": {
+    "zh": "ClaudeDevs 宣布更容易构建自己的代码审查 eval。/eval-builder 从代码库中曾经上线又被修复的 bug 出发：找出引入 bug 的 pull request，由你确认，再在这些 PR 上运行 /code-review，显示找出了什么、漏掉了什么。发布帖日期是 12 月 15 日，进入 12 月 16 日日报。addyosmani 随后讲解的 /claude-api build-eval 和 hillclimb 是用法说明，不另立叶子。",
+    "en": "ClaudeDevs said it is easier to build your own code-review evals. /eval-builder starts from bugs that shipped and were later fixed: it finds the pull request that introduced the bug, you confirm it, then /code-review runs on those PRs and shows what it caught and missed. The launch post is dated 15 December and entered the 16 December digest. addyosmani's later walkthrough of /claude-api build-eval and hillclimb is usage guidance, not a second leaf."
+  },
+  "brief": {
+    "zh": "Claude Code 的 /eval-builder 用仓库里曾经上线又被修复的 bug 构建审查 eval，并显示审查找出了什么、漏掉了什么。",
+    "en": "Claude Code /eval-builder builds review evals from bugs that shipped and were later fixed, and shows what review caught and missed."
+  },
+  "why": {
+    "zh": "审查效果可以用自己仓库里真实发生过的 bug 来量，而不是只凭感觉改 prompt。",
+    "en": "Review quality can be measured against bugs that actually shipped in the repo, instead of only judging a prompt by feel."
+  },
+  "reported_on": "2026-12-16",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude-code",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "label": {
+        "zh": "ClaudeDevs：用 /eval-builder 构建代码审查 eval",
+        "en": "ClaudeDevs: build code-review evals with /eval-builder"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-16",
+      "lang": "zh",
+      "path": "/2026/12/16/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-16",
+      "lang": "en",
+      "path": "/2026/12/16/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [],
+  "notes": {
+    "zh": "发布帖在 12 月 15 日，报道日记在 12 月 16 日日报。happened_at 未单独核对到日历日，保持空白。",
+    "en": "The launch post is 15 December; the reporting day is the 16 December digest. happened_at stays empty because that calendar day was not confirmed on its own."
+  }
+}

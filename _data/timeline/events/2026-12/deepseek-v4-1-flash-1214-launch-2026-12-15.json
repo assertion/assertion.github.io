@@ -1,0 +1,108 @@
+{
+  "id": "deepseek-v4-1-flash-1214-launch-2026-12-15",
+  "order": 2,
+  "title": {
+    "zh": "DeepSeek 发布 V4.1-Flash-1214，开放权重，并强调并行工具调用",
+    "en": "DeepSeek releases V4.1-Flash-1214 with open weights and parallel tool calls"
+  },
+  "short": {
+    "zh": "DeepSeek 1214",
+    "en": "DeepSeek 1214"
+  },
+  "summary": {
+    "zh": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，已在网页、App 和 API 上线，API 调用方式不变。官方称通过并行工具调用缩短端到端任务时间，并提升长程 computer use。权重在 Hugging Face 和 ModelScope 开放。官方基准把它放在能与体量大几倍的开源模型相比、但仍落后领先专有模型的位置。Qoder 宣布首日支持，这是分发，不另立叶子。试用新模型需把 DeepSeek Harness 升到 0.3.0-rc2 或更高。",
+    "en": "DeepSeek released DeepSeek-V4.1-Flash-1214 on web, app, and API, with API calls unchanged. Officially, parallel tool calls shorten end-to-end task time, and long-horizon computer use improved. Weights are on Hugging Face and ModelScope. Official benchmarks place it near open models several times its size, still behind leading proprietary models. Qoder announced Day-0 support. That is distribution, not a second leaf. Trying the new model needs DeepSeek Harness 0.3.0-rc2 or later."
+  },
+  "brief": {
+    "zh": "DeepSeek-V4.1-Flash-1214 已在网页、App 和 API 上线，并开放权重。官方强调并行工具调用和更强的 agent 能力。",
+    "en": "DeepSeek-V4.1-Flash-1214 is live on web, app, and API, with open weights. Officially it adds parallel tool calls and stronger agent work."
+  },
+  "why": {
+    "zh": "一次开放权重的模型更新，重点写在任务完成时间和工具调用，而不是只换一个版本号。",
+    "en": "An open-weight model update whose stated change is task time and tool calls, not only a new version name."
+  },
+  "reported_on": "2026-12-15",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "deepseek-v4-1-flash",
+  "related_products": [
+    "qoder"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "label": {
+        "zh": "DeepSeek：发布 DeepSeek-V4.1-Flash-1214",
+        "en": "DeepSeek: releasing DeepSeek-V4.1-Flash-1214"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/deepseek_ai/status/2132452697710457175",
+      "label": {
+        "zh": "DeepSeek：computer use agent",
+        "en": "DeepSeek: computer use agent"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/deepseek_ai/status/2132452707676094917",
+      "label": {
+        "zh": "DeepSeek：开放权重",
+        "en": "DeepSeek: open weights"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/qoder_ai_ide/status/2132469198400147802",
+      "label": {
+        "zh": "Qoder：首日支持",
+        "en": "Qoder: Day-0 support"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/tianyi/status/2132456729032134807",
+      "label": {
+        "zh": "tianyi：升级 DeepSeek Harness",
+        "en": "tianyi: upgrade DeepSeek Harness"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/rauchg/status/2133652411235614906",
+      "label": {
+        "zh": "Guillermo Rauch：适合做子任务委派的模型",
+        "en": "Guillermo Rauch: a model suited to delegated subtasks"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-15",
+      "lang": "zh",
+      "path": "/2026/12/15/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-15",
+      "lang": "en",
+      "path": "/2026/12/15/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Gateway 采用与子任务委派",
+        "en": "Gateway adoption and subtask routing"
+      },
+      "note": {
+        "zh": "2026-12-18 日报：Guillermo Rauch 转发称，该模型发布 48 小时内已被 Vercel AI Gateway 上 3.3% 的团队使用，并把它定位成适合把任务委派出去的模型。采用率是 Vercel 的数字。这是已发布模型的分发和使用，不另立叶子。",
+        "en": "2026-12-18 digest: Guillermo Rauch quoted figures that 3.3 percent of teams on Vercel AI Gateway had used the model within 48 hours of release, and framed it as a model to delegate tasks to. The adoption figure is Vercel's. This is distribution and use of a model already recorded, not a second leaf."
+      }
+    }
+  ]
+}

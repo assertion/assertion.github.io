@@ -1,0 +1,63 @@
+{
+  "id": "claude-quick-write-2026-12-18",
+  "order": 2,
+  "title": {
+    "zh": "Claude 桌面端推出 Quick Write 全局语音输入，面向 Free 到 Ultra",
+    "en": "Claude desktop ships Quick Write, a global voice input, for Free through Ultra"
+  },
+  "short": {
+    "zh": "Quick Write",
+    "en": "Quick Write"
+  },
+  "summary": {
+    "zh": "Claude 宣布桌面端 Quick Write：在电脑上几乎任何应用里，都可以按住快捷键说话来代替打字，或让 Claude 起草回复。公测面向 Free、Pro、Max、Ultra。同一批更新包括 60 种语言的语音听写、50 种语言的语音模式，以及移动端双语实时口译公测。这不是 12 月 16 日 Claude Code 语音对话那条叶子。企业 ZDR 向应用开发者开放，记在 11 月 24 日那条叶子的 updates 里。",
+    "en": "Claude announced Quick Write on desktop: in almost any app, hold a shortcut and speak instead of typing, or have Claude draft a reply. The beta covers Free, Pro, Max, and Ultra. The same batch includes dictation in 60 languages, voice mode in 50 languages, and a mobile bilingual live-interpretation beta. This is not the 16 December Claude Code voice leaf. Opening enterprise ZDR to app developers is an update on the 24 November leaf."
+  },
+  "brief": {
+    "zh": "Claude 桌面端 Quick Write 可在多数应用里按住快捷键说话或让 Claude 起草回复。公测覆盖 Free 到 Ultra。",
+    "en": "Claude desktop Quick Write lets you hold a shortcut in most apps to speak or have Claude draft a reply. The beta covers Free through Ultra."
+  },
+  "why": {
+    "zh": "语音输入从 Claude 自己的窗口，扩到电脑上几乎任何应用。",
+    "en": "Voice input moves from Claude's own window to almost any app on the computer."
+  },
+  "reported_on": "2026-12-18",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2133624240683589660",
+      "label": {
+        "zh": "Claude：桌面端上线 Quick Write",
+        "en": "Claude: Quick Write on desktop"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2133624245741580689",
+      "label": {
+        "zh": "Claude：多语种听写和语音模式",
+        "en": "Claude: multilingual dictation and voice mode"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-18",
+      "lang": "zh",
+      "path": "/2026/12/18/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-18",
+      "lang": "en",
+      "path": "/2026/12/18/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
