@@ -1,0 +1,95 @@
+{
+  "id": "gpt-ada-copilot-preview-2026-12-22",
+  "order": 2,
+  "title": {
+    "zh": "OpenAI 的 GPT-Ada 进入 GitHub Copilot 私有预览，面向长周期编码任务",
+    "en": "OpenAI's GPT-Ada enters GitHub Copilot private preview for long-running coding work"
+  },
+  "short": {
+    "zh": "GPT-Ada 预览",
+    "en": "GPT-Ada preview"
+  },
+  "summary": {
+    "zh": "GitHub 宣布 OpenAI 的 GPT-Ada 面向部分客户开启 GitHub Copilot 私有预览，定位复杂、长周期编码任务：常规方案卡住时会质疑假设、探索替代路径，并协调多个 agent 在大型代码库里追踪故障、对比修复。次日 OpenAI 把它写成 Voyager 计划的首个模型，并开放游戏工作室登记；再次日展示与艺术家协作的可编辑动画。后两步记在 updates，不另立叶子。",
+    "en": "GitHub said OpenAI's GPT-Ada is in private preview in GitHub Copilot for some customers, aimed at complex, long-running coding work. When a usual path stalls, it questions assumptions, tries another route, and coordinates several agents to trace failures and compare fixes in a large codebase. The next day OpenAI described it as the first Voyager model and opened studio registration; the day after, it showed editable animation made with artists. Those later steps stay in updates, not new leaves."
+  },
+  "brief": {
+    "zh": "GPT-Ada 进入 GitHub Copilot 私有预览，面向复杂、长周期的编码任务。",
+    "en": "GPT-Ada is in GitHub Copilot private preview, aimed at complex, long-running coding work."
+  },
+  "why": {
+    "zh": "长周期编码模型第一次以具名预览进入主流编辑器渠道。",
+    "en": "A long-horizon coding model first reaches a mainstream editor channel as a named preview."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "gpt-ada",
+  "related_products": [
+    "github-copilot",
+    "openai"
+  ],
+  "kind": "access",
+  "lifecycle": "beta",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/github/status/2135028538453504349",
+      "label": {
+        "zh": "GitHub：GPT-Ada 进入 Copilot 私有预览",
+        "en": "GitHub: GPT-Ada enters Copilot private preview"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2135495906405532006",
+      "label": {
+        "zh": "OpenAI：Voyager 工作室登记与游戏演示",
+        "en": "OpenAI: Voyager studio signup and game demos"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "label": {
+        "zh": "OpenAI：与 GPT-Ada 协作的可编辑动画",
+        "en": "OpenAI: editable animation with GPT-Ada"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "Voyager 工作室登记",
+        "en": "Voyager studio signup"
+      },
+      "note": {
+        "zh": "2026-12-23 日报：OpenAI 展示用 GPT-Ada 两周做出两款游戏，并把概念图转成可编辑 3D 角色，同时面向游戏工作室开放 Voyager 首轮登记。这是同一预览模型的能力展示和准入扩大，不另立叶子。",
+        "en": "2026-12-23 digest: OpenAI showed two games built with GPT-Ada in two weeks, and concept art turned into editable 3D characters, and opened a first Voyager signup for game studios. This is a capability demo and wider access for the same preview model, not a second leaf."
+      }
+    },
+    {
+      "label": {
+        "zh": "可编辑动画演示",
+        "en": "Editable animation demo"
+      },
+      "note": {
+        "zh": "2026-12-24 日报：OpenAI 与 Greg Brockman 展示艺术家和 GPT-Ada 协作做出的可编辑动画预览。这是同一模型的演示，不另立叶子。",
+        "en": "2026-12-24 digest: OpenAI and Greg Brockman showed an editable animation preview made with artists and GPT-Ada. This is a demo of the same model, not a second leaf."
+      }
+    }
+  ]
+}

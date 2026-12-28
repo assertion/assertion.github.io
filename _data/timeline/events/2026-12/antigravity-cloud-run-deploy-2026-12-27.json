@@ -1,0 +1,63 @@
+{
+  "id": "antigravity-cloud-run-deploy-2026-12-27",
+  "order": 1,
+  "title": {
+    "zh": "Antigravity 向全部用户开放一键把全栈应用发布到 Cloud Run",
+    "en": "Antigravity opens one-step publishing of a full-stack app to Cloud Run for all users"
+  },
+  "short": {
+    "zh": "一键发布 Cloud Run",
+    "en": "One-step Cloud Run deploy"
+  },
+  "summary": {
+    "zh": "Google Antigravity 宣布面向全部用户开放全栈 Web 应用一键发布：可从 Antigravity，包括 Google Cloud 托管的远程 agent，把应用部署到在线的 Cloud Run 域名，底层带托管、Firestore 与 Auth。官方同步给出节日示例。Varun Mohan 称全部用户现可从云端远程 agent 直接部署。这是部署能力，不是 12 月 22 日移动端那条叶子。",
+    "en": "Google Antigravity said one-step publishing of a full-stack web app is open to all users: from Antigravity, including a remote agent hosted on Google Cloud, an app can go to a live Cloud Run host, with hosting, Firestore, and Auth underneath. The official account also posted a holiday sample. Varun Mohan said every user can now deploy from a cloud remote agent. This is a deploy capability, not the 22 December mobile leaf."
+  },
+  "brief": {
+    "zh": "Antigravity 向全部用户开放一键把全栈应用发布到 Cloud Run，底层带托管、Firestore 和 Auth。",
+    "en": "Antigravity lets all users publish a full-stack app to Cloud Run in one step, with hosting, Firestore, and Auth underneath."
+  },
+  "why": {
+    "zh": "编码 agent 的默认动作从写完代码，扩到带上域名、数据库和鉴权的上线。",
+    "en": "A coding agent's default path moves from finishing the code to shipping with a host, a database, and auth."
+  },
+  "reported_on": "2026-12-27",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2136872647807922298",
+      "label": {
+        "zh": "Antigravity：一键发布到 Cloud Run",
+        "en": "Antigravity: one-step publish to Cloud Run"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2136898716070227969",
+      "label": {
+        "zh": "Mohan：全部用户可从远程 agent 部署",
+        "en": "Mohan: all users can deploy from a remote agent"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-27",
+      "lang": "zh",
+      "path": "/2026/12/27/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "en",
+      "path": "/2026/12/27/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

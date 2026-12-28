@@ -1,0 +1,76 @@
+{
+  "id": "claude-opus-sonnet-5-6-launch-2026-12-22",
+  "order": 1,
+  "title": {
+    "zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并同步进入 Devin",
+    "en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, and both reach Devin the same day"
+  },
+  "short": {
+    "zh": "Claude 5.6",
+    "en": "Claude 5.6"
+  },
+  "summary": {
+    "zh": "Anthropic 发布 Claude Opus 5.6 与 Claude Sonnet 5.6，主打编程、分析与视觉设计，并强调高风险领域的安全护栏。Cognition 称两款模型当天进入 Devin；这是这次发布的分发，不另立叶子。Cognition 的 FrontierCode 2.0 分数和 Grok Build 的 BuildBench 4.1 分数都是第三方或渠道自己的数字，不写入 brief。同日 Claude Code 面向符合条件的 Pro、Max、Ultra 与 Team 开放至 1 月 3 日的最高 2 倍用量，这是限期假期安排，不是这次模型发布本身。",
+    "en": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, aimed at coding, analysis, and visual design, with stronger safeguards in high-risk areas. Cognition said both models reached Devin the same day. That is distribution of this launch, not a second leaf. Cognition's FrontierCode 2.0 scores and Grok Build's BuildBench 4.1 scores are third-party or channel figures and stay out of the brief. The same day Claude Code opened up to 2x usage through 3 January for eligible Pro, Max, Ultra, and Team accounts. That is a limited holiday allowance, not the model launch itself."
+  },
+  "brief": {
+    "zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Cognition 称两款模型当天进入 Devin。",
+    "en": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6. Cognition said both models reached Devin the same day."
+  },
+  "why": {
+    "zh": "窗口里一次旗舰编码模型换代，并且当天就铺进另一家的编码 agent。",
+    "en": "A flagship coding-model generation change in this window, and it reached another coding agent the same day."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude-opus-5-6",
+  "related_products": [
+    "claude-sonnet-5-6",
+    "claude",
+    "claude-code",
+    "devin"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "label": {
+        "zh": "Claude：发布 Opus 5.6 与 Sonnet 5.6",
+        "en": "Claude: launching Opus 5.6 and Sonnet 5.6"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2135099163721240932",
+      "label": {
+        "zh": "Cognition：两款模型进入 Devin",
+        "en": "Cognition: both models are in Devin"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bcherny/status/2135104183485501802",
+      "label": {
+        "zh": "Boris Cherny：Claude Code 假期最高 2 倍用量",
+        "en": "Boris Cherny: up to 2x Claude Code holiday usage"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

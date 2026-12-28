@@ -1,0 +1,66 @@
+{
+  "id": "t3-code-0-1-18-2026-12-26",
+  "order": 2,
+  "title": {
+    "zh": "T3 Code 0.1.18：Claude 场景内存下降、Copilot 集成重写，以及托盘后台运行",
+    "en": "T3 Code 0.1.18 lowers Claude-session memory, rewrites the Copilot integration, and can stay in the tray"
+  },
+  "short": {
+    "zh": "T3 Code 0.1.18",
+    "en": "T3 Code 0.1.18"
+  },
+  "summary": {
+    "zh": "Theo 发布 T3 Code 0.1.18，并同步上线 T3 Code Wrapped。他称单版包含大量变更，带来 Claude 场景下内存占用下降、一批性能优化、Copilot 集成重写、最小化到托盘后台运行，以及对接 1Password 的 /secret 密钥传递。变更数量是作者自己的统计。这不是同日 t3os 那条叶子，也不是 12 月 20 日的 0.1.17。",
+    "en": "Theo released T3 Code 0.1.18 and shipped T3 Code Wrapped the same day. He said the release includes a large set of changes: lower memory in Claude sessions, a batch of performance work, a rewritten Copilot integration, minimizing to the tray, and /secret handoff through 1Password. The change count is the author's own. This is not the same-day t3os leaf, and not 0.1.17 on 20 December."
+  },
+  "brief": {
+    "zh": "T3 Code 0.1.18 降低 Claude 场景内存，重写 Copilot 集成，可最小化到托盘，并用 /secret 对接 1Password。",
+    "en": "T3 Code 0.1.18 lowers Claude-session memory, rewrites Copilot integration, can stay in the tray, and hands secrets through 1Password."
+  },
+  "why": {
+    "zh": "多 harness 客户端继续按版本收进后台运行、密钥传递和另一家 agent 的集成。",
+    "en": "A multi-harness client keeps shipping background running, secret handoff, and another agent's integration in a named release."
+  },
+  "reported_on": "2026-12-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "t3-code",
+  "related_products": [
+    "github-copilot",
+    "claude"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2136624883949842679",
+      "label": {
+        "zh": "Theo：发布 T3 Code 0.1.18",
+        "en": "Theo: T3 Code 0.1.18"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2136618120941093268",
+      "label": {
+        "zh": "Theo：T3 Code Wrapped 上线",
+        "en": "Theo: T3 Code Wrapped is out"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-26",
+      "lang": "zh",
+      "path": "/2026/12/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "en",
+      "path": "/2026/12/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

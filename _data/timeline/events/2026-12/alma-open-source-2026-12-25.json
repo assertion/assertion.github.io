@@ -1,0 +1,67 @@
+{
+  "id": "alma-open-source-2026-12-25",
+  "order": 1,
+  "title": {
+    "zh": "Alma 以 MIT 协议全栈开源，把 Claude Code、Codex 与 pi 收成跨平台客户端",
+    "en": "Alma is fully open-sourced under MIT, as a cross-platform client for Claude Code, Codex, and pi"
+  },
+  "short": {
+    "zh": "Alma 开源",
+    "en": "Alma open source"
+  },
+  "summary": {
+    "zh": "开发者 yetone 宣布开源 Alma，仓库为 yetone/alma，采用 MIT 协议，覆盖桌面端、iOS、Android 与服务端。仓库说明把它写成 AI Agent Harness 的跨平台 GUI 客户端：把正在运行的 Claude Code、Codex 与 pi 呈现为聊天会话，提醒哪个 agent 在等待介入，并可从桌面或手机回复。它也带自有 agent，支持多家模型、Skills、MCP、内置浏览器与本地记忆。桌面端用 Go 与 Mygo，搭配无头 Node.js sidecar。",
+    "en": "Developer yetone open-sourced Alma. The repo is yetone/alma, under MIT, covering desktop, iOS, Android, and the server. The repo describes it as a cross-platform GUI client for AI agent harnesses: running Claude Code, Codex, and pi sessions appear as chats, the client flags which agent is waiting, and a reply can come from desktop or phone. It also has its own agent, with several model vendors, Skills, MCP, a built-in browser, and local memory. The desktop uses Go and Mygo, with a headless Node.js sidecar."
+  },
+  "brief": {
+    "zh": "Alma 以 MIT 协议全栈开源，可把 Claude Code、Codex 与 pi 收成桌面和手机上的会话。",
+    "en": "Alma is fully open-sourced under MIT, and can gather Claude Code, Codex, and pi sessions on desktop and phone."
+  },
+  "why": {
+    "zh": "同时跑多家编码 agent 时，统一收件箱和移动端回复有了一份可自托管的完整源码。",
+    "en": "When several coding agents run at once, a shared inbox and phone replies now have a complete self-hostable source tree."
+  },
+  "reported_on": "2026-12-25",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "alma",
+  "related_products": [
+    "claude-code",
+    "codex",
+    "pi"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/yetone/status/2136138336209432857",
+      "label": {
+        "zh": "yetone：Alma 全栈 MIT 开源",
+        "en": "yetone: Alma fully open-sourced under MIT"
+      }
+    },
+    {
+      "kind": "official",
+      "url": "https://github.com/yetone/alma",
+      "label": {
+        "zh": "GitHub：yetone/alma",
+        "en": "GitHub: yetone/alma"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-25",
+      "lang": "zh",
+      "path": "/2026/12/25/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "en",
+      "path": "/2026/12/25/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

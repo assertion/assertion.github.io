@@ -1,0 +1,55 @@
+{
+  "id": "devin-ios-2026-12-23",
+  "order": 6,
+  "title": {
+    "zh": "Devin 登陆 iOS，云端任务可在离开笔记本后继续，并用手机接管",
+    "en": "Devin reaches iOS, so a cloud task can keep running after the laptop closes and be picked up on a phone"
+  },
+  "short": {
+    "zh": "Devin iOS",
+    "en": "Devin iOS"
+  },
+  "summary": {
+    "zh": "Cognition 宣布 Devin 登陆 iOS。因为 Devin 运行在独立的云端环境，合上笔记本或短暂断网后，后台任务仍可继续，并可通过手机接管。这是客户端覆盖的变化，不是 12 月 15 日 Outcomes 或 Business 额度那两条叶子。",
+    "en": "Cognition said Devin is on iOS. Because Devin runs in its own cloud environment, a background task can continue after the laptop closes or the network drops, and can be picked up on a phone. This is a client-coverage change, not the 15 December Outcomes or Business-quota leaves."
+  },
+  "brief": {
+    "zh": "Devin 登陆 iOS。云端任务可在离开笔记本后继续，并用手机接管。",
+    "en": "Devin is on iOS. A cloud task can keep running after the laptop closes, and can be picked up on a phone."
+  },
+  "why": {
+    "zh": "云端编码 agent 的启动和接力，扩到 iPhone。",
+    "en": "Starting and handing off a cloud coding agent reaches the iPhone."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "devin",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/cognition/status/2135408967232991441",
+      "label": {
+        "zh": "Cognition：Devin 登陆 iOS",
+        "en": "Cognition: Devin is on iOS"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

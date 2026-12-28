@@ -1,0 +1,55 @@
+{
+  "id": "grok-build-cli-cloud-vms-2026-12-22",
+  "order": 7,
+  "title": {
+    "zh": "Grok Build CLI 可用 & 前缀把任务交给 macOS、Windows 或 Linux 云端虚拟机",
+    "en": "Grok Build CLI can send a task to a macOS, Windows, or Linux cloud VM with an & prefix"
+  },
+  "short": {
+    "zh": "CLI 云端虚拟机",
+    "en": "CLI cloud VMs"
+  },
+  "summary": {
+    "zh": "Grok Build 宣布 CLI 新增跨平台云端虚拟机派发：在本地终端输入以 & 开头的提示词，即可把任务交给云端的 macOS、Windows 或 Linux 虚拟机；输入 /project 可一次调度一支云端 agent 团队。关闭本地终端后，远端任务仍会继续。这不是 12 月 17 日 Cloud Agents 支持 Windows 虚拟机那条叶子：今天是从 CLI 派发跨平台云端虚拟机。Grok Build 在本树里仍用 cursor 这个产品 id。",
+    "en": "Grok Build said the CLI can dispatch work to cloud VMs: a prompt that starts with & runs on a cloud macOS, Windows, or Linux VM, and /project can start a team of cloud agents at once. Remote work continues after the local terminal closes. This is not the 17 December leaf that added Windows VMs to Cloud Agents: today is dispatching cross-platform cloud VMs from the CLI. Grok Build still uses the cursor product id on this tree."
+  },
+  "brief": {
+    "zh": "Grok Build CLI 可用 & 把任务交给 macOS、Windows 或 Linux 云端虚拟机，并用 /project 调度一支云端团队。",
+    "en": "Grok Build CLI can send a task to a macOS, Windows, or Linux cloud VM with &, and start a cloud team with /project."
+  },
+  "why": {
+    "zh": "跨平台云端构建和测试，可以从本地终端用一条前缀直接派出去。",
+    "en": "Cross-platform cloud build and test work can leave the local terminal with a single prefix."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "cursor",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/build/status/2135142326679019936",
+      "label": {
+        "zh": "Grok Build：CLI 启动跨平台云端虚拟机",
+        "en": "Grok Build: CLI starts cross-platform cloud VMs"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

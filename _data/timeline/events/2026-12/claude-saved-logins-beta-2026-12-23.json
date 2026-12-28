@@ -1,0 +1,57 @@
+{
+  "id": "claude-saved-logins-beta-2026-12-23",
+  "order": 2,
+  "title": {
+    "zh": "Claude 推出 Saved Logins beta：授权后可自动登录网站并继续任务",
+    "en": "Claude launches Saved Logins in beta, so an agent can sign in to a site after approval and continue"
+  },
+  "short": {
+    "zh": "Saved Logins",
+    "en": "Saved Logins"
+  },
+  "summary": {
+    "zh": "Anthropic 推出 Saved Logins beta，面向美区 Pro、Max、Ultra 方案的 Mac、iOS 与 Claude Duet。用户可为常用网站保存登录态；agent 遇到登录墙时可在用户批准后自动登录并继续。默认每次登录都需要用户批准。这不是同日的 3D Builds 那条叶子。",
+    "en": "Anthropic launched Saved Logins in beta for Pro, Max, and Ultra plans in the US, on Mac, iOS, and Claude Duet. Users can save sign-in state for common sites. When an agent hits a login wall, it can sign in after approval and continue. By default each login needs the user's approval. This is not the same-day 3D Builds leaf."
+  },
+  "brief": {
+    "zh": "Claude 推出 Saved Logins beta。保存登录态后，agent 可在用户批准下自动登录并继续任务。",
+    "en": "Claude launched Saved Logins in beta. After a login is saved, an agent can sign in with approval and continue the task."
+  },
+  "why": {
+    "zh": "浏览器和桌面 agent 最常见的登录断点，收成一次可批准的动作。",
+    "en": "The usual login break in a browser or desktop agent becomes an action the user can approve."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [
+    "claude-duet"
+  ],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2135407515081064800",
+      "label": {
+        "zh": "Claude：推出 Saved Logins beta",
+        "en": "Claude: launching Saved Logins beta"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

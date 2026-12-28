@@ -1,0 +1,55 @@
+{
+  "id": "github-gh-secure-2026-12-24",
+  "order": 4,
+  "title": {
+    "zh": "GitHub 发布免费 CLI 扩展 gh secure，一条命令开启多项仓库安全配置",
+    "en": "GitHub releases the free CLI extension gh secure, turning on several repository security settings in one command"
+  },
+  "short": {
+    "zh": "gh secure",
+    "en": "gh secure"
+  },
+  "summary": {
+    "zh": "GitHub 推出 Security Lab 打造的免费 CLI 扩展 gh secure。官方称一条命令即可为仓库开启分支保护、密钥扫描、Dependabot 与 CodeQL 等五项安全配置。同日的 Git 2.98 是底层版本说明，不记入这条。",
+    "en": "GitHub released gh secure, a free CLI extension from GitHub Security Lab. Officially one command turns on five repository security settings, including branch protection, secret scanning, Dependabot, and CodeQL. The same-day Git 2.98 notes are a lower-level release and stay off this leaf."
+  },
+  "brief": {
+    "zh": "GitHub 发布免费 CLI 扩展 gh secure，一条命令可为仓库开启分支保护、密钥扫描、Dependabot 和 CodeQL 等配置。",
+    "en": "GitHub released the free CLI extension gh secure. One command can turn on branch protection, secret scanning, Dependabot, and CodeQL."
+  },
+  "why": {
+    "zh": "仓库安全基线从逐项点选，收成一条可重复执行的命令。",
+    "en": "A repository security baseline moves from clicking through settings to one repeatable command."
+  },
+  "reported_on": "2026-12-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "github",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/github/status/2135891963798765935",
+      "label": {
+        "zh": "GitHub：免费 CLI 扩展 gh secure 上线",
+        "en": "GitHub: the free CLI extension gh secure is out"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-24",
+      "lang": "zh",
+      "path": "/2026/12/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "en",
+      "path": "/2026/12/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "grok-bot-calls-grok-build-2026-12-28",
+  "order": 1,
+  "title": {
+    "zh": "Grok Bot 可以调用 Grok Build，按需拉起多模型并行构建并做验收",
+    "en": "Grok Bot can call Grok Build, start multi-model parallel builds, and check the result"
+  },
+  "short": {
+    "zh": "Bot 调用 Build",
+    "en": "Bot calls Build"
+  },
+  "summary": {
+    "zh": "Elon Musk 转发并确认 Grok Bot 已经可以调用 Grok Build。原帖称 Grok Bot 负责统筹构建与托管，可按需拉起多个并行编程 agent，并混搭模型，例如用一个模型写代码、另一个做测试，再由 Bot 使用刚建好的应用做验收。这些分工描述来自实测帖。Grok Build 在本树里仍用 cursor 这个产品 id。",
+    "en": "Elon Musk quoted and confirmed that Grok Bot can now call Grok Build. The original post said Grok Bot coordinates build and hosting, can start several parallel coding agents, and can mix models, for example one model writing code and another testing, then use the finished app to check it. Those role descriptions come from a hands-on post. Grok Build still uses the cursor product id on this tree."
+  },
+  "brief": {
+    "zh": "Grok Bot 可以调用 Grok Build，拉起多模型并行构建，并验收刚建好的应用。",
+    "en": "Grok Bot can call Grok Build, start multi-model parallel builds, and check the app that was just built."
+  },
+  "why": {
+    "zh": "常驻个人 bot 和云端编码 agent 接成一条链路：上层管意图和验收，下层管仓库和并行执行。",
+    "en": "A resident personal bot and a cloud coding agent join into one path: the bot holds intent and acceptance, and the builder holds the repo and parallel work."
+  },
+  "reported_on": "2026-12-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "grok-bot",
+  "related_products": [
+    "cursor"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/elonmusk/status/2137246492700094800",
+      "label": {
+        "zh": "确认 Grok Bot 可调用 Grok Build",
+        "en": "Confirmation that Grok Bot can call Grok Build"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/adeoressi/status/2137229408713019408",
+      "label": {
+        "zh": "实测 Grok Bot 与 Grok Build 的多模型构建",
+        "en": "A hands-on note on Grok Bot and Grok Build multi-model builds"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-28",
+      "lang": "zh",
+      "path": "/2026/12/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "en",
+      "path": "/2026/12/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

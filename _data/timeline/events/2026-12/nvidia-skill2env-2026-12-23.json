@@ -1,0 +1,55 @@
+{
+  "id": "nvidia-skill2env-2026-12-23",
+  "order": 7,
+  "title": {
+    "zh": "NVIDIA 发布 Skill2Env，把公开 Agent Skills 转成可执行的终端 RL 环境",
+    "en": "NVIDIA releases Skill2Env, turning public Agent Skills into executable terminal RL environments"
+  },
+  "short": {
+    "zh": "Skill2Env",
+    "en": "Skill2Env"
+  },
+  "summary": {
+    "zh": "NVIDIA 发布 Skill2Env 流水线，并开放语料库、SkillHub 索引与人工核验基准。日报转述：从 3,400 条公开 Skills 构建出覆盖 13 个领域的 8,000 个可执行终端环境，每个环境带程序化测试。训练提分是论文或官方实验数字，不写入 brief。来源是解读帖，不是 NVIDIA 自己的产品发布帖。",
+    "en": "NVIDIA released the Skill2Env pipeline, with a corpus, a SkillHub index, and a human-checked benchmark. The digest reports 8,000 executable terminal environments across 13 domains, built from 3,400 public Skills, each with programmatic tests. Training gains are paper or official experiment figures and stay out of the brief. The source is a write-up, not an NVIDIA product-launch post."
+  },
+  "brief": {
+    "zh": "NVIDIA 发布 Skill2Env，把公开 Agent Skills 转成带程序化测试的可执行终端 RL 环境。",
+    "en": "NVIDIA released Skill2Env, turning public Agent Skills into executable terminal RL environments with programmatic tests."
+  },
+  "why": {
+    "zh": "已经公开的 agent 技能说明，被做成可训练、可打分的环境，而不只停留在推理时的说明书。",
+    "en": "Public agent skill write-ups become trainable, scored environments, not only instructions at inference time."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "skill2env",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/omarsar0/status/2135383615899128261",
+      "label": {
+        "zh": "解读 NVIDIA Skill2Env",
+        "en": "A write-up of NVIDIA Skill2Env"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

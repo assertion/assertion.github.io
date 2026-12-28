@@ -2,8 +2,8 @@
   "id": "glm-5-4-launch-2026-11-24",
   "order": 3,
   "title": {
-    "zh": "智谱推出 GLM-5.4：首个 Loop Transformer 旗舰，Coding Plan 可用、权重未放",
-    "en": "Zhipu introduces GLM-5.4, its first Loop Transformer flagship; Coding Plan is first, weights are not out"
+    "zh": "智谱推出 GLM-5.4：首个 Loop Transformer 旗舰，后于 12 月 24 日开源权重",
+    "en": "Zhipu introduces GLM-5.4, its first Loop Transformer flagship; weights later open-sourced on 24 December"
   },
   "short": {
     "zh": "GLM-5.4 发布",
@@ -14,8 +14,8 @@
     "en": "Officially, GLM-5.4 loops the 28 layers of the GLM-5 base twice, is described as a 750B-scale conversion, and has 1M context and 128K max output. Weekly-quota users get 1.5 times the allowance of GLM-5.3. The claim that it matches 2T to 3T-class models is the vendor's wording, not an independent benchmark. The company also said the model can fall into overly long thinking. A Chinese write-up mentioned ZCode, Trae, Qoder, and OpenCode, but those channels should not be recorded as verified distribution without a check."
   },
   "brief": {
-    "zh": "智谱推出 GLM-5.4，称这是首个 Loop Transformer 旗舰，已向 GLM Coding Plan 用户开放；API 待安全评估，权重尚未放出。",
-    "en": "Zhipu launched GLM-5.4, its first Loop Transformer flagship. It is open to GLM Coding Plan users; the API awaits a safety review, and the weights are not out yet."
+    "zh": "智谱推出 GLM-5.4，称这是首个 Loop Transformer 旗舰。12 月 24 日开源权重，并称支持 SGLang、vLLM 等部署。",
+    "en": "Zhipu launched GLM-5.4, its first Loop Transformer flagship. On 24 December the weights were open-sourced, with SGLang, vLLM, and other runtimes listed."
   },
   "why": {
     "zh": "窗口内一次完整的旗舰模型产品化，先走订阅编码套餐，而不是先放权重或开放 API。",
@@ -53,6 +53,14 @@
         "zh": "产品文档",
         "en": "Product docs"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Zai_org/status/2135764857261838341",
+      "label": {
+        "zh": "Z.ai：GLM-5.4 开源权重",
+        "en": "Z.ai: GLM-5.4 weights open-sourced"
+      }
     }
   ],
   "digest_refs": [
@@ -67,5 +75,16 @@
       "path": "/2026/11/24/ai-twitter-hots-en"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "开源权重",
+        "en": "Weights open-sourced"
+      },
+      "note": {
+        "zh": "2026-12-24 日报：Z.ai 宣布开源 GLM-5.4 权重，Hugging Face 上架 zai-org/GLM-5.4 与 GLM-5.4-BF16，并称支持 SGLang、vLLM、TokenSpeed 与 Transformers。这是 11 月 24 日已记录发布的后续，不另立叶子。digest_refs 仍只挂 11 月 24 日。",
+        "en": "2026-12-24 digest: Z.ai open-sourced GLM-5.4 weights, listing zai-org/GLM-5.4 and GLM-5.4-BF16 on Hugging Face, with SGLang, vLLM, TokenSpeed, and Transformers. This continues the launch already recorded on 24 November, not a second leaf. Digest refs stay on 24 November."
+      }
+    }
+  ]
 }

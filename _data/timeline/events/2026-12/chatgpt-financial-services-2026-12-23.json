@@ -1,0 +1,58 @@
+{
+  "id": "chatgpt-financial-services-2026-12-23",
+  "order": 4,
+  "title": {
+    "zh": "OpenAI 升级 ChatGPT for Financial Services，接入 GPT-6.3 Astra 的金融推理",
+    "en": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra financial reasoning"
+  },
+  "short": {
+    "zh": "金融版 ChatGPT",
+    "en": "ChatGPT for finance"
+  },
+  "summary": {
+    "zh": "OpenAI 宣布升级 ChatGPT for Financial Services，把 GPT-6.3 Astra 的金融推理与 Company Screeners、金融检索及内置数据结合，面向投研分析。这是垂直产品升级，不是 GPT-6.3 Astra 发布那条叶子。",
+    "en": "OpenAI said it upgraded ChatGPT for Financial Services, combining GPT-6.3 Astra financial reasoning with Company Screeners, financial retrieval, and built-in data, aimed at research analysis. This is a vertical product upgrade, not the GPT-6.3 Astra launch leaf."
+  },
+  "brief": {
+    "zh": "ChatGPT for Financial Services 升级，接入 GPT-6.3 Astra 的金融推理、筛选器和内置数据。",
+    "en": "ChatGPT for Financial Services was upgraded with GPT-6.3 Astra financial reasoning, screeners, and built-in data."
+  },
+  "why": {
+    "zh": "旗舰模型被装进面向投研的垂直产品，而不只停在通用聊天和编码。",
+    "en": "The flagship model is packed into a research-analysis product, not only general chat and coding."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "chatgpt-work",
+  "related_products": [
+    "gpt-6-3",
+    "openai"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAI/status/2135466129850249397",
+      "label": {
+        "zh": "OpenAI：升级 ChatGPT for Financial Services",
+        "en": "OpenAI: upgrading ChatGPT for Financial Services"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

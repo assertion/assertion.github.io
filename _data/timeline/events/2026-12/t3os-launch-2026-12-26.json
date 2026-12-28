@@ -1,0 +1,68 @@
+{
+  "id": "t3os-launch-2026-12-26",
+  "order": 1,
+  "title": {
+    "zh": "Theo 发布 t3os：面向 agent 的 Ubuntu 无头系统，可接入 T3 Code 远程驱动",
+    "en": "Theo releases t3os, a headless Ubuntu system for agents that T3 Code can drive remotely"
+  },
+  "short": {
+    "zh": "t3os 发布",
+    "en": "t3os launch"
+  },
+  "summary": {
+    "zh": "Theo 发布 t3os，一套给人用是无头、给 agent 用才按需创建桌面的 Ubuntu 定制系统。每个镜像通过 Mac 上的引导脚本按用户环境定制，预置 Claude、Codex、Antigravity 认证、GitHub SSH 密钥与 Tailscale；需要图形界面时用 xfce 为每个线程分配独立屏幕。FAQ 称它不内置默认 skill，也不做强隔离沙箱，目标是装在闲置电脑上并由 T3 Code 远程驱动。错误率和并行度是作者自己的数字，不写入 brief。同日的 T3 Code 0.1.18 另立叶子。",
+    "en": "Theo released t3os, a customized Ubuntu system that is headless for a person and creates a desktop for an agent when needed. Each image is customized on a Mac bootstrap script, with Claude, Codex, and Antigravity auth, GitHub SSH keys, and Tailscale. When a GUI is needed, xfce gives each thread its own screen. The FAQ says it ships no default skills and is not a hard isolation sandbox; the aim is an idle machine driven remotely by T3 Code. Error-rate and parallelism figures are the author's own and stay out of the brief. T3 Code 0.1.18 the same day is a separate leaf."
+  },
+  "brief": {
+    "zh": "t3os 发布。它是面向 agent 的 Ubuntu 无头系统，需要时再创建桌面，并可由 T3 Code 远程驱动。",
+    "en": "t3os launched. It is a headless Ubuntu system for agents, creates a desktop when needed, and can be driven remotely by T3 Code."
+  },
+  "why": {
+    "zh": "给 agent 用的机器，从迁就桌面系统，换成按模型熟悉的默认环境来装。",
+    "en": "A machine for agents is set up around the default environment models already know, rather than a desktop meant for a person."
+  },
+  "reported_on": "2026-12-26",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "t3os",
+  "related_products": [
+    "t3-code",
+    "claude-code",
+    "codex",
+    "antigravity"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2136532744041607632",
+      "label": {
+        "zh": "Theo：t3os 正式上线",
+        "en": "Theo: t3os is out"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/theo/status/2136536844557033622",
+      "label": {
+        "zh": "Theo：t3os FAQ",
+        "en": "Theo: t3os FAQ"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-26",
+      "lang": "zh",
+      "path": "/2026/12/26/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-26",
+      "lang": "en",
+      "path": "/2026/12/26/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
