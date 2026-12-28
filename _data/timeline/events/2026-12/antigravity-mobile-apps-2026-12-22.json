@@ -1,0 +1,100 @@
+{
+  "id": "antigravity-mobile-apps-2026-12-22",
+  "order": 3,
+  "title": {
+    "zh": "Antigravity 推出 Android 与 iOS 原生应用，可在手机上启动远程 agent 并审阅 diff",
+    "en": "Antigravity ships native Android and iOS apps to start remote agents and review diffs from a phone"
+  },
+  "short": {
+    "zh": "Antigravity 移动端",
+    "en": "Antigravity mobile"
+  },
+  "summary": {
+    "zh": "Google Antigravity 推出 Android 与 iOS 原生客户端。开发者可以在手机上发起云端远程 agent 任务，也可以与桌面端和 CLI 配对，查看进度、审阅 plan 与代码 diff。Varun Mohan 称移动端同时支持云端 Remote Agents 与桌面远程控制。次日官方演示在手机上切换云端与本地实例、用语音触发 swarm，以及通过插件部署应用。12 月 28 日官方再拆解移动端的 Needs You 过滤、单手审批和行内 diff。后两步记在 updates。这不是 12 月 21 日 Remote Agents 向免费层开放那条叶子。",
+    "en": "Google Antigravity launched native Android and iOS clients. Developers can start cloud remote-agent tasks from a phone, or pair with the desktop app and CLI to watch progress and review plans and diffs. Varun Mohan said the mobile apps cover both cloud Remote Agents and desktop remote control. The next day the official account showed switching cloud and local instances on the phone, starting a swarm by voice, and deploying through a plugin. On 28 December the official account walked through the Needs You filter, one-handed approval, and inline diffs. Those later steps stay in updates. This is not the 21 December leaf that opened Remote Agents to free users."
+  },
+  "brief": {
+    "zh": "Antigravity 推出 Android 与 iOS 应用，可在手机上启动远程 agent，并审阅 plan 与代码 diff。",
+    "en": "Antigravity shipped Android and iOS apps to start remote agents from a phone and review plans and diffs."
+  },
+  "why": {
+    "zh": "云端编码 agent 的启动和审批，从桌面扩到原生手机客户端。",
+    "en": "Starting and approving a cloud coding agent moves from the desktop to native phone clients."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [],
+  "kind": "access",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2135071849931559109",
+      "label": {
+        "zh": "Antigravity：Android 与 iOS 应用上线",
+        "en": "Antigravity: Android and iOS apps are out"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/_mohansolo/status/2135072489416048738",
+      "label": {
+        "zh": "Mohan：移动端支持远程 agent 与桌面控制",
+        "en": "Mohan: mobile covers remote agents and desktop control"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2135502136100217302",
+      "label": {
+        "zh": "Antigravity：移动端进阶演示",
+        "en": "Antigravity: a deeper mobile demo"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/antigravity/status/2137356588222460088",
+      "label": {
+        "zh": "Antigravity：移动端交互设计说明",
+        "en": "Antigravity: mobile interaction design notes"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": [
+    {
+      "label": {
+        "zh": "移动端进阶演示",
+        "en": "Deeper mobile demo"
+      },
+      "note": {
+        "zh": "2026-12-23 日报：Antigravity 演示在手机上切换云端与本地实例、用语音触发 swarm、跟踪子 agent，并通过插件部署应用。这是同一移动客户端的能力展示，不另立叶子。",
+        "en": "2026-12-23 digest: Antigravity showed switching cloud and local instances on the phone, starting a swarm by voice, tracking sub-agents, and deploying through a plugin. This is a demo of the same mobile client, not a second leaf."
+      }
+    },
+    {
+      "label": {
+        "zh": "移动端交互说明",
+        "en": "Mobile interaction notes"
+      },
+      "note": {
+        "zh": "2026-12-28 日报：官方拆解移动端的 Needs You 过滤、环境切换、单手审批、行内 plan 批注与代码 diff，以及折叠屏和平板分栏。这是已发布客户端的设计说明，不另立叶子。",
+        "en": "2026-12-28 digest: the official account walked through the Needs You filter, environment switching, one-handed approval, inline plan notes and diffs, and split layouts for foldables and tablets. This is a design note on the shipped client, not a second leaf."
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "kimi-k3-2-flash-launch-2026-12-23",
+  "order": 1,
+  "title": {
+    "zh": "月之暗面发布 Kimi K3.2 Flash，并同步进入 Kimi Code 与 OpenCode Go",
+    "en": "Moonshot launches Kimi K3.2 Flash, and it reaches Kimi Code and OpenCode Go"
+  },
+  "short": {
+    "zh": "Kimi K3.2 Flash",
+    "en": "Kimi K3.2 Flash"
+  },
+  "summary": {
+    "zh": "月之暗面发布 Kimi K3.2 Flash，主打速度与成本，支持 1M 上下文以及原生图像、视频输入，并陆续推送到 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App。官方称 API 与开源权重将在未来几周放出。官方也说明，更高难度任务上 K3.1 Pro 仍强于 Flash。同日 OpenCode 宣布该模型进入 OpenCode Go；这是分发，不另立叶子。",
+    "en": "Moonshot launched Kimi K3.2 Flash, aimed at speed and cost, with a 1M context and native image and video input, rolling out across Kimi Work, Kimi Code, Kimi.ai, and the Kimi App. Officially the API and open weights will follow in the coming weeks. The company also said K3.1 Pro is still stronger on harder tasks. The same day OpenCode said the model is on OpenCode Go. That is distribution, not a second leaf."
+  },
+  "brief": {
+    "zh": "Kimi K3.2 Flash 发布，带 1M 上下文和原生图像、视频输入，并进入 Kimi Code 与 OpenCode Go。API 与权重尚未放出。",
+    "en": "Kimi K3.2 Flash launched with a 1M context and native image and video input, and reached Kimi Code and OpenCode Go. The API and weights are not out yet."
+  },
+  "why": {
+    "zh": "日常编码档位换成更快、更便宜的 Flash 模型，并且当天就进入一线编码工具。",
+    "en": "The everyday coding tier moves to a faster, cheaper Flash model, and it reaches working coding tools the same day."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "kimi-k3-2-flash",
+  "related_products": [
+    "kimi",
+    "opencode"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+      "label": {
+        "zh": "Kimi：发布 Kimi K3.2 Flash",
+        "en": "Kimi: launching Kimi K3.2 Flash"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/opencode/status/2135397222821073210",
+      "label": {
+        "zh": "OpenCode：K3.2 Flash 进入 OpenCode Go",
+        "en": "OpenCode: K3.2 Flash is on OpenCode Go"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

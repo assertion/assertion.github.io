@@ -1,0 +1,65 @@
+{
+  "id": "pi-roam-voice-2026-12-28",
+  "order": 2,
+  "title": {
+    "zh": "Pi 演示纯本地、无需 GPU 的 pi-roam-voice 语音插件",
+    "en": "Pi demos pi-roam-voice, a local speech plugin that does not need a GPU"
+  },
+  "short": {
+    "zh": "pi-roam-voice",
+    "en": "pi-roam-voice"
+  },
+  "summary": {
+    "zh": "Mario Zechner 演示 pi-roam-voice 语音对语音插件。整条链路在本地运行、无需 GPU：浏览器端录音与降噪，传到指定机器后由 Parakeet 转写、Supertonic 合成回复，Web 与 PWA 也可用。同日还串起后台跨机 Computer Use 与可复用登录态的浏览器插件。他称这些圣诞插件是试验品，新年会沉淀为官方内置能力。这不是 12 月 27 日 Computer Use 那条叶子。",
+    "en": "Mario Zechner demoed the pi-roam-voice speech-to-speech plugin. The path runs locally and does not need a GPU: the browser records and denoises, a chosen machine transcribes with Parakeet and speaks with Supertonic, and it also works on the Web and as a PWA. The same day he also chained background multi-machine Computer Use and a browser plugin that can reuse a signed-in profile. He said these holiday plugins are experiments and will become official built-ins in the new year. This is not the 27 December Computer Use leaf."
+  },
+  "brief": {
+    "zh": "Pi 演示 pi-roam-voice：纯本地、无需 GPU 的语音对语音插件，浏览器端也可使用。",
+    "en": "Pi demoed pi-roam-voice, a local speech-to-speech plugin that needs no GPU and also works in the browser."
+  },
+  "why": {
+    "zh": "离开桌面驱动个人 agent 时，语音链路可以留在本机，而不必先上云或先备一块 GPU。",
+    "en": "When driving a personal agent away from the desk, the speech path can stay on the machine, without a cloud hop or a GPU."
+  },
+  "reported_on": "2026-12-28",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "pi-roam",
+  "related_products": [
+    "pi"
+  ],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/badlogicgames/status/2137266977248878616",
+      "label": {
+        "zh": "Mario Zechner：发布 pi-roam-voice",
+        "en": "Mario Zechner: pi-roam-voice"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/badlogicgames/status/2137314298531660021",
+      "label": {
+        "zh": "Mario Zechner：语音、Computer Use 与浏览器插件演示",
+        "en": "Mario Zechner: voice, Computer Use, and browser plugin demo"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-28",
+      "lang": "zh",
+      "path": "/2026/12/28/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "en",
+      "path": "/2026/12/28/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

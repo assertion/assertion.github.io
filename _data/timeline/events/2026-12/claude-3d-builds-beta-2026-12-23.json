@@ -1,0 +1,55 @@
+{
+  "id": "claude-3d-builds-beta-2026-12-23",
+  "order": 3,
+  "title": {
+    "zh": "Claude 推出 3D Builds beta：用自然语言描述物体，先仿真再导出制作",
+    "en": "Claude launches 3D Builds in beta: describe an object, simulate it, then export it to make"
+  },
+  "short": {
+    "zh": "Claude 3D Builds",
+    "en": "Claude 3D Builds"
+  },
+  "summary": {
+    "zh": "Anthropic 推出 Claude 3D Builds beta。用户用自然语言描述目标物体，可先在内置仿真环境中验证机械结构，再导出用于 3D 打印或手工制作。官方演示了可扇动翅膀的玩具和立体贺卡。这不是同日 Saved Logins 那条叶子。",
+    "en": "Anthropic launched Claude 3D Builds in beta. A user describes an object in natural language, can check a mechanical structure in a built-in simulation, then export it for 3D printing or hand making. Official demos included a toy that flaps its wings and a pop-up card. This is not the same-day Saved Logins leaf."
+  },
+  "brief": {
+    "zh": "Claude 3D Builds 以 beta 推出：用自然语言描述物体，先在仿真里验证，再导出制作。",
+    "en": "Claude 3D Builds launched in beta: describe an object, check it in simulation, then export it to make."
+  },
+  "why": {
+    "zh": "Claude 从对话和代码，扩到可仿真、可导出的实物构建。",
+    "en": "Claude moves from chat and code to physical builds that can be simulated and exported."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "claude",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/claudeai/status/2135497794446372898",
+      "label": {
+        "zh": "Claude：推出 3D Builds beta",
+        "en": "Claude: launching 3D Builds beta"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

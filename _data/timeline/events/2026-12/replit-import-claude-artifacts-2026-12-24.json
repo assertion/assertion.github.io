@@ -1,0 +1,57 @@
+{
+  "id": "replit-import-claude-artifacts-2026-12-24",
+  "order": 5,
+  "title": {
+    "zh": "Replit 支持一键导入 Claude Artifacts",
+    "en": "Replit can import Claude Artifacts in one step"
+  },
+  "short": {
+    "zh": "导入 Claude Artifacts",
+    "en": "Import Claude Artifacts"
+  },
+  "summary": {
+    "zh": "Replit 宣布支持一键导入 Claude Artifacts。同日披露的内部安全 agent Sherlock 是架构实践，不是这次导入能力。这是跨产品接入，不是新的 Replit 主产品发布。",
+    "en": "Replit said it can import Claude Artifacts in one step. The same-day Sherlock write-up is an internal security-agent architecture note, not this import. This is a cross-product connection, not a new Replit product launch."
+  },
+  "brief": {
+    "zh": "Replit 支持一键导入 Claude Artifacts。",
+    "en": "Replit can import Claude Artifacts in one step."
+  },
+  "why": {
+    "zh": "在 Claude 里做出的产物，可以接到另一家的运行和托管环境里继续改。",
+    "en": "An artifact made in Claude can move into another product's runtime and hosting to keep changing it."
+  },
+  "reported_on": "2026-12-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "replit",
+  "related_products": [
+    "claude"
+  ],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/Replit/status/2135827793313476991",
+      "label": {
+        "zh": "Replit：支持一键导入 Claude Artifacts",
+        "en": "Replit: one-step import of Claude Artifacts"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-24",
+      "lang": "zh",
+      "path": "/2026/12/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "en",
+      "path": "/2026/12/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

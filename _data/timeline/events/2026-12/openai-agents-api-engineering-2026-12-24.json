@@ -1,0 +1,57 @@
+{
+  "id": "openai-agents-api-engineering-2026-12-24",
+  "order": 1,
+  "title": {
+    "zh": "OpenAI Agents API beta 提供三款可定制的内置工程 agent",
+    "en": "OpenAI Agents API beta adds three customizable built-in engineering agents"
+  },
+  "short": {
+    "zh": "Agents API 工程 agent",
+    "en": "Agents API engineering agents"
+  },
+  "summary": {
+    "zh": "OpenAI 开发者团队宣布，Agents API beta 直接提供三款可定制的预构建 agent，分别面向 CI 故障诊断、代码审查与安全审查。官方称这是把内部用于评审 PR、追踪 flaky test 的工程实践产品化。这是 API 能力，不是 Codex 桌面端的一次版本发布。",
+    "en": "OpenAI's developer team said the Agents API beta now offers three customizable prebuilt agents, for CI failure diagnosis, code review, and security review. Officially this productizes internal practice for reviewing PRs and tracking flaky tests. This is an API capability, not a Codex desktop release."
+  },
+  "brief": {
+    "zh": "Agents API beta 提供三款可定制的内置工程 agent：CI 故障诊断、代码审查和安全审查。",
+    "en": "Agents API beta offers three customizable built-in engineering agents: CI diagnosis, code review, and security review."
+  },
+  "why": {
+    "zh": "研发里最高频的三类审查和排障，被做成可直接调用的预构建 agent。",
+    "en": "The three most common review and diagnosis jobs in engineering become prebuilt agents a team can call."
+  },
+  "reported_on": "2026-12-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "openai",
+  "related_products": [
+    "codex"
+  ],
+  "kind": "capability",
+  "lifecycle": "beta",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "label": {
+        "zh": "OpenAI Developers：Agents API 三款工程 agent",
+        "en": "OpenAI Developers: three engineering agents on the Agents API"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-24",
+      "lang": "zh",
+      "path": "/2026/12/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "en",
+      "path": "/2026/12/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

@@ -418,5 +418,77 @@
     "name": "Beam",
     "aliases": ["Beam 1.0", "Reflection Beam"],
     "category": "model"
+  },
+  {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "aliases": ["Opus 5.6", "Claude Opus 5.6"],
+    "category": "model"
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "aliases": ["Sonnet 5.6", "Claude Sonnet 5.6"],
+    "category": "model"
+  },
+  {
+    "id": "gpt-ada",
+    "name": "GPT-Ada",
+    "aliases": ["GPT Ada", "OpenAI Voyager"],
+    "category": "model"
+  },
+  {
+    "id": "pi-roam",
+    "name": "Pi Roam",
+    "aliases": ["pi-roam", "PiRoam"],
+    "category": "ide"
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands",
+    "aliases": ["OpenHands agent"],
+    "category": "agent"
+  },
+  {
+    "id": "micro1",
+    "name": "micro1",
+    "aliases": ["micro1 Cortex"],
+    "category": "platform"
+  },
+  {
+    "id": "shopify-shell",
+    "name": "Shopify Shell",
+    "aliases": ["shell.app", "Shopify shell.app"],
+    "category": "platform"
+  },
+  {
+    "id": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "aliases": ["K3.2 Flash", "Kimi K3.2 Flash"],
+    "category": "model"
+  },
+  {
+    "id": "skill2env",
+    "name": "Skill2Env",
+    "aliases": ["NVIDIA Skill2Env", "S2EBench"],
+    "category": "platform"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "aliases": ["gh secure", "GitHub Security Lab"],
+    "category": "platform"
+  },
+  {
+    "id": "alma",
+    "name": "Alma",
+    "aliases": ["yetone/alma"],
+    "category": "ide"
+  },
+  {
+    "id": "t3os",
+    "name": "t3os",
+    "aliases": ["T3 OS", "t3os Ubuntu"],
+    "category": "platform"
   }
 ]

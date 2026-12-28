@@ -1,0 +1,57 @@
+{
+  "id": "pi-roam-computer-use-2026-12-27",
+  "order": 2,
+  "title": {
+    "zh": "Pi Roam 支持在已连接的 Windows 与 macOS 设备上做后台 Computer Use，并加上远程桌面",
+    "en": "Pi Roam adds background Computer Use on connected Windows and macOS machines, plus remote desktop"
+  },
+  "short": {
+    "zh": "后台 Computer Use",
+    "en": "Background Computer Use"
+  },
+  "summary": {
+    "zh": "Mario Zechner 宣布 Pi Roam 更新：在可挂接多台机器的 Shell 之外，agent 可以在已连接的 Windows 与 macOS 设备上执行后台 Computer Use，不打断当前桌面操作；同时内置跨端远程桌面，便于手动接管已连设备。这不是 12 月 22 日开源发布那条叶子。次日的本地语音插件另立叶子。",
+    "en": "Mario Zechner said Pi Roam now lets an agent run background Computer Use on connected Windows and macOS machines, without interrupting the current desktop, in addition to a Shell that can attach any number of machines. It also adds cross-device remote desktop so a person can take over a connected machine. This is not the 22 December open-source launch leaf. The local voice plugin the next day is a separate leaf."
+  },
+  "brief": {
+    "zh": "Pi Roam 可在已连接的 Windows 与 macOS 上做后台 Computer Use，并提供跨端远程桌面。",
+    "en": "Pi Roam can run background Computer Use on connected Windows and macOS machines, and adds remote desktop."
+  },
+  "why": {
+    "zh": "个人 agent 运行时从本机界面，扩到不抢焦点的多机桌面操控。",
+    "en": "A personal agent runtime moves from the local UI to multi-machine desktop control that does not steal focus."
+  },
+  "reported_on": "2026-12-27",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "pi-roam",
+  "related_products": [
+    "pi"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/badlogicgames/status/2136843424787583429",
+      "label": {
+        "zh": "Mario Zechner：Pi Roam 后台 Computer Use 与远程桌面",
+        "en": "Mario Zechner: Pi Roam background Computer Use and remote desktop"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-27",
+      "lang": "zh",
+      "path": "/2026/12/27/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-27",
+      "lang": "en",
+      "path": "/2026/12/27/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

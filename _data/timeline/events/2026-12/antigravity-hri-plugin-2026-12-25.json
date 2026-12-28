@@ -1,0 +1,57 @@
+{
+  "id": "antigravity-hri-plugin-2026-12-25",
+  "order": 2,
+  "title": {
+    "zh": "Google DeepMind 展示 Antigravity 的 Human-Robot Interaction 插件",
+    "en": "Google DeepMind shows a Human-Robot Interaction plugin for Antigravity"
+  },
+  "short": {
+    "zh": "HRI 插件",
+    "en": "HRI plugin"
+  },
+  "summary": {
+    "zh": "Google DeepMind 展示基于 Gemini Helium 与 Google Antigravity 全新 Human-Robot Interaction 插件的演示：把音轨转成与节拍同步的动作指令，由小型机器人完成编舞。同日的圣诞额度重置是限期用量安排，不记入这条。",
+    "en": "Google DeepMind showed a holiday demo of Gemini Helium with a new Human-Robot Interaction plugin for Google Antigravity: an audio track becomes beat-synced motion commands, and small robots dance. The same-day holiday quota reset is a limited usage arrangement and stays off this leaf."
+  },
+  "brief": {
+    "zh": "Antigravity 出现 Human-Robot Interaction 插件，演示把音轨转成机器人动作指令。",
+    "en": "Antigravity gains a Human-Robot Interaction plugin, shown turning an audio track into robot motion commands."
+  },
+  "why": {
+    "zh": "编码工作台开始接到硬件和具身控制，而不只停在仓库和浏览器。",
+    "en": "The coding workbench starts reaching hardware and embodied control, not only a repo and a browser."
+  },
+  "reported_on": "2026-12-25",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "antigravity",
+  "related_products": [
+    "gemini-4-helium"
+  ],
+  "kind": "capability",
+  "lifecycle": "announced",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "label": {
+        "zh": "Google DeepMind：Helium 与 Antigravity HRI 插件",
+        "en": "Google DeepMind: Helium and the Antigravity HRI plugin"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-25",
+      "lang": "zh",
+      "path": "/2026/12/25/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-25",
+      "lang": "en",
+      "path": "/2026/12/25/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

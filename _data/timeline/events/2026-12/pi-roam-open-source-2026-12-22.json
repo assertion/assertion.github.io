@@ -1,0 +1,73 @@
+{
+  "id": "pi-roam-open-source-2026-12-22",
+  "order": 4,
+  "title": {
+    "zh": "Earendil 开源 Pi Roam：带生成式 UI、本机服务端和角色分享的 Pi 桌面应用",
+    "en": "Earendil open-sources Pi Roam, a Pi desktop app with generative UI, a local server, and role sharing"
+  },
+  "short": {
+    "zh": "Pi Roam 开源",
+    "en": "Pi Roam open source"
+  },
+  "summary": {
+    "zh": "Pi 背后的公司 Earendil 开源 Pi Roam，并称这是面向 Pi 的桌面应用。官方列出三块能力：用自然语言生成 IDE、看板或其他界面；在本机安装服务端后，宿主机开机即可用任意设备的浏览器远程访问；按 viewer / editor 角色分享。整体是插件架构。同日 TechCrunch 报道 Earendil 完成种子轮，融资本身不是这条叶子的产品变化。12 月 27 日的多机后台 Computer Use 和 12 月 28 日的本地语音插件另立叶子。",
+    "en": "Earendil, the company behind Pi, open-sourced Pi Roam and described it as a desktop app for Pi. Officially it has three parts: generative UI that can make an IDE, a board, or another tool from a description; a local server so any device browser can reach the host while it is on; and viewer or editor sharing. The app is plugin-based. TechCrunch reported a seed round the same day; the funding itself is not the product change on this leaf. Multi-machine background Computer Use on 27 December and the local voice plugin on 28 December are separate leaves."
+  },
+  "brief": {
+    "zh": "Pi Roam 开源。它是面向 Pi 的桌面应用，带生成式 UI、本机服务端远程访问，以及按角色分享。",
+    "en": "Pi Roam is open source. It is a desktop app for Pi, with generative UI, remote access to a local server, and role sharing."
+  },
+  "why": {
+    "zh": "开源编码 harness 第一次交出可自托管的桌面操作面，而不只是聊天框或固定 IDE 面板。",
+    "en": "An open coding harness ships a self-hostable desktop surface, not only a chat box or a fixed IDE pane."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "pi-roam",
+  "related_products": [
+    "pi"
+  ],
+  "kind": "launch",
+  "lifecycle": "ga",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/pidotdev/status/2135058615635677524",
+      "label": {
+        "zh": "Pi：发布开源桌面应用 Pi Roam",
+        "en": "Pi: launching the open-source desktop app Pi Roam"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/pidotdev/status/2135086931742728508",
+      "label": {
+        "zh": "Pi：Pi Roam 架构说明",
+        "en": "Pi: Pi Roam architecture notes"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/TechCrunch/status/2135058484546674803",
+      "label": {
+        "zh": "TechCrunch：Earendil 融资并发布 Pi Roam",
+        "en": "TechCrunch: Earendil funding and Pi Roam"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

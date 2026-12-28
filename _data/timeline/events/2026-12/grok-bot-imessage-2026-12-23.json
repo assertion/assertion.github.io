@@ -1,0 +1,63 @@
+{
+  "id": "grok-bot-imessage-2026-12-23",
+  "order": 5,
+  "title": {
+    "zh": "Grok Bot 接入 iMessage，支持私聊以及拉进好友群聊",
+    "en": "Grok Bot reaches iMessage, for a private chat or a group chat with friends"
+  },
+  "short": {
+    "zh": "Grok Bot iMessage",
+    "en": "Grok Bot iMessage"
+  },
+  "summary": {
+    "zh": "Grok Bot 宣布接入 iMessage。用户可以发短信与自己的 Bot 一对一协作，也可以把它拉进与朋友的群聊。同日宣布至 1 月 4 日每周额度翻倍，这是限期假期安排，不作为这条接入本身。",
+    "en": "Grok Bot said it is on iMessage. A user can text their own bot one to one, or add it to a group chat with friends. The same day it doubled weekly quota through 4 January. That is a limited holiday allowance, not this integration itself."
+  },
+  "brief": {
+    "zh": "Grok Bot 接入 iMessage，可私聊，也可拉进好友群聊。",
+    "en": "Grok Bot is on iMessage, for a private chat or a group chat with friends."
+  },
+  "why": {
+    "zh": "常驻个人 agent 从应用内对话，进入系统自带的短信和群聊。",
+    "en": "A resident personal agent moves from in-app chat into the system's own messages and group chats."
+  },
+  "reported_on": "2026-12-23",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "grok-bot",
+  "related_products": [],
+  "kind": "integration",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2135437161763844393",
+      "label": {
+        "zh": "Grok Bot：接入 iMessage",
+        "en": "Grok Bot: now on iMessage"
+      }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "label": {
+        "zh": "Grok Bot：假期每周额度翻倍",
+        "en": "Grok Bot: weekly quota doubled for the holidays"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-23",
+      "lang": "zh",
+      "path": "/2026/12/23/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-23",
+      "lang": "en",
+      "path": "/2026/12/23/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

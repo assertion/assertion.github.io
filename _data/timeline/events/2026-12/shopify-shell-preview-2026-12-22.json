@@ -1,0 +1,55 @@
+{
+  "id": "shopify-shell-preview-2026-12-22",
+  "order": 6,
+  "title": {
+    "zh": "Shopify 预览面向商家的 agentic harness shell.app",
+    "en": "Shopify previews shell.app, an agentic harness for merchants"
+  },
+  "short": {
+    "zh": "shell.app 预览",
+    "en": "shell.app preview"
+  },
+  "summary": {
+    "zh": "Shopify CEO Tobi Lutke 公开预览 shell.app，称之为面向业务的 agentic harness。产品基于 Shopify Sidekick 重建：商家不断描述需求并推进构建时，Shell 会逐步长成贴合该商家流程的软件。他强调底层复用支撑 Shopify Admin 的同一套商业基础设施。这是预览，不是全面开放。",
+    "en": "Shopify CEO Tobi Lutke previewed shell.app and called it an agentic harness for business. It is rebuilt from Shopify Sidekick: as a merchant describes needs and keeps building, Shell grows into software that fits that merchant's process. He said it sits on the same commerce infrastructure as Shopify Admin. This is a preview, not a general opening."
+  },
+  "brief": {
+    "zh": "Shopify 预览 shell.app，把它写成面向商家、会随需求生长的 agentic harness。",
+    "en": "Shopify previewed shell.app as an agentic harness for merchants that grows with the work they describe."
+  },
+  "why": {
+    "zh": "harness 这个概念从开发者 IDE 扩到垂直商业软件的预览产品。",
+    "en": "The harness idea moves from a developer IDE to a preview product for vertical commerce software."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "shopify-shell",
+  "related_products": [],
+  "kind": "launch",
+  "lifecycle": "announced",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/tobi/status/2135028385739080110",
+      "label": {
+        "zh": "Tobi Lutke：预览 shell.app",
+        "en": "Tobi Lutke: previewing shell.app"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

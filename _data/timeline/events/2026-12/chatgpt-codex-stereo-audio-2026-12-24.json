@@ -1,0 +1,58 @@
+{
+  "id": "chatgpt-codex-stereo-audio-2026-12-24",
+  "order": 2,
+  "title": {
+    "zh": "ChatGPT 与 Codex 升级立体声音频生成，覆盖音效、环境音、器乐与语音",
+    "en": "ChatGPT and Codex upgrade stereo audio generation for effects, ambience, instruments, and voice"
+  },
+  "short": {
+    "zh": "立体声音频",
+    "en": "Stereo audio"
+  },
+  "summary": {
+    "zh": "OpenAI Developers 宣布 ChatGPT 与 Codex 升级立体声音频生成，支持分层生成高保真立体声音效、环境音、器乐与语音，面向游戏、视频与交互世界开发。这是生成能力扩展，不是 GPT-Ada 预览那条叶子。",
+    "en": "OpenAI Developers said ChatGPT and Codex upgraded stereo audio generation, with layered high-fidelity effects, ambience, instruments, and voice, aimed at games, video, and interactive worlds. This is a generation-capability change, not the GPT-Ada preview leaf."
+  },
+  "brief": {
+    "zh": "ChatGPT 与 Codex 可分层生成立体声音效、环境音、器乐和语音。",
+    "en": "ChatGPT and Codex can generate layered stereo effects, ambience, instruments, and voice."
+  },
+  "why": {
+    "zh": "编码和聊天产品补上游戏与多媒体开发需要的音频生成。",
+    "en": "Coding and chat products add the audio generation that game and media work needs."
+  },
+  "reported_on": "2026-12-24",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "chatgpt-work",
+  "related_products": [
+    "codex",
+    "openai"
+  ],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "standard",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "label": {
+        "zh": "OpenAI Developers：音频生成升级",
+        "en": "OpenAI Developers: audio generation upgrade"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-24",
+      "lang": "zh",
+      "path": "/2026/12/24/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-24",
+      "lang": "en",
+      "path": "/2026/12/24/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

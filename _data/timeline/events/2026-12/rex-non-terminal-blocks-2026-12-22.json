@@ -1,0 +1,55 @@
+{
+  "id": "rex-non-terminal-blocks-2026-12-22",
+  "order": 8,
+  "title": {
+    "zh": "Rex 展示首批非终端 Block，自定义 Block 通过运行时注册接入",
+    "en": "Rex shows its first non-terminal Blocks, with custom Blocks registered at runtime"
+  },
+  "short": {
+    "zh": "Rex 非终端 Block",
+    "en": "Rex non-terminal Blocks"
+  },
+  "summary": {
+    "zh": "Mitchell Hashimoto 展示 Rex 的首批非终端 Block：演示里的文件系统浏览器和数据查看器基于 Block SDK，没有 pty、shell 或子进程。服务端与客户端事先并不硬编码这些自定义 Block，全部通过运行时动态注册接入。这不是 12 月 4 日公开发布那条叶子。",
+    "en": "Mitchell Hashimoto showed Rex's first non-terminal Blocks. The file browser and data viewer in the demo sit on the Block SDK, with no pty, shell, or child process. The server and client do not hard-code those custom Blocks; they register at runtime. This is not the 4 December public-launch leaf."
+  },
+  "brief": {
+    "zh": "Rex 展示首批非终端 Block。文件系统浏览器和数据查看器走 Block SDK，并在运行时注册。",
+    "en": "Rex showed its first non-terminal Blocks. The file browser and data viewer use the Block SDK and register at runtime."
+  },
+  "why": {
+    "zh": "远程工作台不再只输出终端字符流，文件树和结构化视图可以按同一套 Block 接入。",
+    "en": "A remote workbench is no longer only a terminal character stream; file trees and structured views can join through the same Block surface."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "rex",
+  "related_products": [],
+  "kind": "capability",
+  "lifecycle": "ga",
+  "importance": "medium",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/mitchellh/status/2135139540893577598",
+      "label": {
+        "zh": "Mitchell Hashimoto：Rex 非终端 Block 演示",
+        "en": "Mitchell Hashimoto: Rex non-terminal Block demo"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}

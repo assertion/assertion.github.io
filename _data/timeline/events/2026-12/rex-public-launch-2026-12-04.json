@@ -43,6 +43,14 @@
         "zh": "Rex 产品站点",
         "en": "Rex product site"
       }
+    },
+    {
+      "kind": "tweet",
+      "url": "https://x.com/huacnlee/status/2136410930724651306",
+      "label": {
+        "zh": "上手实测 Rex for Windows",
+        "en": "A hands-on note on Rex for Windows"
+      }
     }
   ],
   "happened_at": null,
@@ -59,5 +67,16 @@
       "path": "/2026/12/04/ai-twitter-hots-en"
     }
   ],
-  "updates": []
+  "updates": [
+    {
+      "label": {
+        "zh": "Windows 客户端出现",
+        "en": "Windows client appears"
+      },
+      "note": {
+        "zh": "2026-12-26 日报：有开发者实测刚装上的 Rex for Windows，并称交互细节与 macOS 版差异明显。12 月 4 日公开发布时 Windows 客户端仍在测试。这是同一产品的平台覆盖，不另立叶子。非终端 Block 是 12 月 22 日的另一条叶子。",
+        "en": "2026-12-26 digest: a developer tried a newly installed Rex for Windows and said the interaction details differ from the macOS client. At the 4 December public launch, Windows clients were still in testing. This is the same product reaching another platform, not a second leaf. Non-terminal Blocks on 22 December are a separate leaf."
+      }
+    }
+  ]
 }

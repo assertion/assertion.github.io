@@ -1,0 +1,57 @@
+{
+  "id": "micro1-acquires-openhands-2026-12-22",
+  "order": 5,
+  "title": {
+    "zh": "micro1 宣布收购开源 agent 平台 OpenHands，含留任方案的估值超过 1 亿美元",
+    "en": "micro1 agrees to acquire the open-source agent platform OpenHands, at a valuation above 100 million dollars including retention"
+  },
+  "short": {
+    "zh": "收购 OpenHands",
+    "en": "OpenHands deal"
+  },
+  "summary": {
+    "zh": "micro1 宣布已达成协议收购开源 AI agent 平台 OpenHands。含留任方案在内的交易估值超过 1 亿美元，这是当事人口径。OpenHands 联合创始人 Robert Brennan、Graham Neubig 以及约 25 名核心成员将加入 micro1。micro1 称收购后会把 OpenHands 的真实执行轨迹用于训练，并与评测平台 Cortex 集成。swyx 的每 Star 估值测算是第三方评论，不写入 brief。",
+    "en": "micro1 said it had agreed to acquire the open-source AI agent platform OpenHands. The valuation, including retention, is above 100 million dollars; that figure is the party's own. OpenHands co-founders Robert Brennan and Graham Neubig, and about 25 core members, will join micro1. micro1 said OpenHands execution traces will be used for training, and that OpenHands will integrate with the Cortex evaluation platform. swyx's per-star valuation math is third-party commentary and stays out of the brief."
+  },
+  "brief": {
+    "zh": "micro1 宣布收购 OpenHands。含留任方案的估值超过 1 亿美元，这是当事人口径。核心团队将加入 micro1。",
+    "en": "micro1 agreed to acquire OpenHands. The valuation including retention is above 100 million dollars, the party's own figure. The core team will join micro1."
+  },
+  "why": {
+    "zh": "一个头部开源编码 harness 被数据和评测公司收编，产品归属立刻改变。",
+    "en": "A leading open-source coding harness joins a data and evaluation company, and the product's owner changes at once."
+  },
+  "reported_on": "2026-12-22",
+  "happened_at": null,
+  "timezone": "Asia/Shanghai",
+  "primary_product": "micro1",
+  "related_products": [
+    "openhands"
+  ],
+  "kind": "launch",
+  "lifecycle": "announced",
+  "importance": "high",
+  "sources": [
+    {
+      "kind": "tweet",
+      "url": "https://x.com/aliansarinik/status/2135055193805144390",
+      "label": {
+        "zh": "Ali Ansari：micro1 收购 OpenHands",
+        "en": "Ali Ansari: micro1 acquires OpenHands"
+      }
+    }
+  ],
+  "digest_refs": [
+    {
+      "date": "2026-12-22",
+      "lang": "zh",
+      "path": "/2026/12/22/ai-twitter-hots"
+    },
+    {
+      "date": "2026-12-22",
+      "lang": "en",
+      "path": "/2026/12/22/ai-twitter-hots-en"
+    }
+  ],
+  "updates": []
+}
